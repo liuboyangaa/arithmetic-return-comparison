@@ -58,3 +58,9 @@ Kummer 标记是正文 1.3 的另行论证。它使用有限扩张、剩余域�
 
 * [Tied、Base 和额外的 Mx 字段](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Model/BaseHypothesis.lean#L12-L40)。弱同余只在至少为五的素数上规定。
 * [逐层共轭与交叉测度](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/CrossingMeasures.lean#L126) 及[有限层的最终非分歧性](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Arithmetic/FrobeniusInertia.lean#L83-L90)。
+
+## 覆盖和组分的原库入口
+
+* [覆盖 Frobenius 与态射](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/LanglandsGroup/Defs.lean#L12-L25)、[紧目标上的 Chebotarev](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/LanglandsGroup/Group/Chebotarev.lean#L70) 和 [TrueFrobenius](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/NumberFields/Statement.lean#L10-L12)。
+* [FiniteOver](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Integers/FinitenessCriterion/Defs.lean#L19)、[FiniteOver.exists_cover](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Integers/Algebraic.lean#L71) 和 [PartialFieldEmb](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Galois/Defs.lean#L13)。
+* [绝对层的存在性定理](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/FiniteCovers/Algebraicity/Main.lean#L11) 和[绝对层的连通核](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/FiniteCovers/Assembly/ArtinRepresentations.lean#L78)。
