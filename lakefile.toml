@@ -1,0 +1,49 @@
+name = "comparison"
+defaultTargets = ["Audit"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "Comparison"
+
+[[lean_lib]]
+name = "Arithmetic"
+
+[[lean_lib]]
+name = "Covers"
+
+[[lean_lib]]
+name = "TraceBridge"
+
+[[lean_lib]]
+name = "ClassMass"
+
+[[lean_lib]]
+name = "Marking"
+
+[[lean_lib]]
+name = "Global"
+
+[[lean_lib]]
+name = "Obstructions"
+
+[[lean_lib]]
+name = "Windows"
+
+[[lean_lib]]
+name = "Profiles"
+
+[[lean_lib]]
+name = "Slopes"
+
+[[lean_lib]]
+name = "Spectral"
+
+[[lean_lib]]
+name = "Audit"
