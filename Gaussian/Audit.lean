@@ -15,6 +15,21 @@ import Gaussian.Closed
 import Gaussian.Inertia
 import Gaussian.Pole
 import Gaussian.Main
+import Gaussian.Density
+import Gaussian.Character
+import Gaussian.Simultaneous
+import Gaussian.Generator
+import Gaussian.Schur
+import Gaussian.Split
+import Gaussian.Quadratic
+import Gaussian.Pair
+import Gaussian.Projection
+import Gaussian.Generation
+import Gaussian.Calibration
+import Gaussian.Base
+import Gaussian.Relabel
+import Gaussian.Ambiguity
+import Gaussian.Profiles
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -120,3 +135,71 @@ import Gaussian.Main
 #print axioms ReturnComparison.Gaussian.gaussian_return
 #print axioms ReturnComparison.Gaussian.zone_criterion
 #print axioms ReturnComparison.Gaussian.compare_at_prime
+#print axioms ReturnComparison.Gaussian.crossing_mean
+#print axioms ReturnComparison.Gaussian.crossing_characters
+#print axioms ReturnComparison.Gaussian.same_character
+#print axioms ReturnComparison.Gaussian.move_open
+#print axioms ReturnComparison.Gaussian.move_fixed
+#print axioms ReturnComparison.Gaussian.transfer_moves
+#print axioms ReturnComparison.Gaussian.moves_conj
+#print axioms ReturnComparison.Gaussian.moves_mul
+#print axioms ReturnComparison.Gaussian.mul_moves
+#print axioms ReturnComparison.Gaussian.align_test
+#print axioms ReturnComparison.Gaussian.simultaneous_level
+#print axioms ReturnComparison.Gaussian.simultaneous
+#print axioms ReturnComparison.Gaussian.simultaneous_unique
+#print axioms ReturnComparison.Gaussian.generator_fix
+#print axioms ReturnComparison.Gaussian.level_generator
+#print axioms ReturnComparison.Gaussian.integral_orbit_finite
+#print axioms ReturnComparison.Gaussian.difference_multiple
+#print axioms ReturnComparison.Gaussian.norm_integer
+#print axioms ReturnComparison.Gaussian.norm_not_unit
+#print axioms ReturnComparison.Gaussian.find_prime
+#print axioms ReturnComparison.Gaussian.affine_smul
+#print axioms ReturnComparison.Gaussian.int_divides_mem
+#print axioms ReturnComparison.Gaussian.split_away
+#print axioms ReturnComparison.Gaussian.split_fixes
+#print axioms ReturnComparison.Gaussian.red_char
+#print axioms ReturnComparison.Gaussian.nonsquare_test
+#print axioms ReturnComparison.Gaussian.square_residue
+#print axioms ReturnComparison.Gaussian.square_moved
+#print axioms ReturnComparison.Gaussian.square_fixed
+#print axioms ReturnComparison.Gaussian.selector_smul
+#print axioms ReturnComparison.Gaussian.selector_fixed
+#print axioms ReturnComparison.Gaussian.selector_zero
+#print axioms ReturnComparison.Gaussian.selector_value
+#print axioms ReturnComparison.Gaussian.selector_off
+#print axioms ReturnComparison.Gaussian.one_test
+#print axioms ReturnComparison.Gaussian.two_tests
+#print axioms ReturnComparison.Gaussian.conjugator_of_fixed
+#print axioms ReturnComparison.Gaussian.conjugator_of_large
+#print axioms ReturnComparison.Gaussian.projection_unique
+#print axioms ReturnComparison.Gaussian.conjugate_matches
+#print axioms ReturnComparison.Gaussian.projection_iff
+#print axioms ReturnComparison.Gaussian.place_alignment
+#print axioms ReturnComparison.Gaussian.projection_and_places
+#print axioms ReturnComparison.Gaussian.large_frobenius_generate
+#print axioms ReturnComparison.Gaussian.all_marks
+#print axioms ReturnComparison.Gaussian.loc_lifts
+#print axioms ReturnComparison.Gaussian.central_at
+#print axioms ReturnComparison.Gaussian.weak_projection_unique
+#print axioms ReturnComparison.Gaussian.tied_residue
+#print axioms ReturnComparison.Gaussian.tied_common
+#print axioms ReturnComparison.Gaussian.tied_unique
+#print axioms ReturnComparison.Gaussian.base_return
+#print axioms ReturnComparison.Gaussian.base_criterion
+#print axioms ReturnComparison.Gaussian.exact_mark
+#print axioms ReturnComparison.Gaussian.relabel_simple
+#print axioms ReturnComparison.Gaussian.relabel_integral
+#print axioms ReturnComparison.Gaussian.relabel_primes
+#print axioms ReturnComparison.Gaussian.relabel_selects
+#print axioms ReturnComparison.Gaussian.relabel_mark
+#print axioms ReturnComparison.Gaussian.relabel_tied
+#print axioms ReturnComparison.Gaussian.another_place
+#print axioms ReturnComparison.Gaussian.no_fixed_marks
+#print axioms ReturnComparison.Gaussian.stable_relabel
+#print axioms ReturnComparison.Gaussian.exact_tied
+#print axioms ReturnComparison.Gaussian.weak_insufficient
+#print axioms ReturnComparison.Gaussian.projectBy_mul
+#print axioms ReturnComparison.Gaussian.stable_profile
+#print axioms ReturnComparison.Gaussian.simultaneous_marks
