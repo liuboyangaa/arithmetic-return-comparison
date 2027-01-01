@@ -103,6 +103,43 @@ import Gaussian.InfinitySupport
 import Gaussian.ArchClasses
 import Gaussian.ArchExistence
 import Gaussian.InfinitePoints
+import Gaussian.Shares
+import Gaussian.ArchDensities
+import Gaussian.Reversal
+import Gaussian.Negative
+import Gaussian.ArchTime
+import Gaussian.PeriodMap
+import Gaussian.LocalCover
+import Gaussian.MeasureDescent
+import Gaussian.InertGraph
+import Gaussian.GeometricRamification
+import Gaussian.RamificationLimit
+import Gaussian.WeilPlace
+import Gaussian.UpperNumbering
+import Gaussian.QuotientProjection
+import Gaussian.LocalQuotient
+import Gaussian.TimeZero
+import Gaussian.ProjectionLaws
+import Gaussian.IntegerTimes
+import Gaussian.LocalMass
+import Gaussian.InfiniteMass
+import Gaussian.UpperStart
+import Gaussian.RamTopology
+import Gaussian.GroupLimit
+import Gaussian.FilteredLimit
+import Gaussian.Punctured
+import Gaussian.TowerBasis
+import Gaussian.TowerMeasure
+import Gaussian.MeasuredLimit
+import Gaussian.RowSpecial
+import Gaussian.EvaluatedMark
+import Gaussian.RowLayers
+import Gaussian.CopyMoments
+import Gaussian.CopyLaw
+import Gaussian.CopyPeriods
+import Gaussian.FieldPeriods
+import Gaussian.GeometricPeriods
+import Gaussian.ExactRow
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -648,3 +685,154 @@ import Gaussian.InfinitePoints
 #print axioms ReturnComparison.Gaussian.infinity_unique
 #print axioms ReturnComparison.Gaussian.infinite_points
 #print axioms ReturnComparison.Gaussian.all_geometric_points
+#print axioms ReturnComparison.Gaussian.share_range
+#print axioms ReturnComparison.Gaussian.trace_share
+#print axioms ReturnComparison.Gaussian.infinity_finite
+#print axioms ReturnComparison.Gaussian.share_integrable
+#print axioms ReturnComparison.Gaussian.share_means
+#print axioms ReturnComparison.Gaussian.share_compact
+#print axioms ReturnComparison.Gaussian.positive_restrict
+#print axioms ReturnComparison.Gaussian.labelled_positive
+#print axioms ReturnComparison.Gaussian.arch_factor
+#print axioms ReturnComparison.Gaussian.positive_colours
+#print axioms ReturnComparison.Gaussian.push_density
+#print axioms ReturnComparison.Gaussian.invert_newton
+#print axioms ReturnComparison.Gaussian.reverse_shape
+#print axioms ReturnComparison.Gaussian.reverses_off
+#print axioms ReturnComparison.Gaussian.reverses_map
+#print axioms ReturnComparison.Gaussian.completion_reverses
+#print axioms ReturnComparison.Gaussian.reversal_slice
+#print axioms ReturnComparison.Gaussian.negative_completion
+#print axioms ReturnComparison.Gaussian.colour_reverse
+#print axioms ReturnComparison.Gaussian.reflects_ext
+#print axioms ReturnComparison.Gaussian.archDensity_reverse
+#print axioms ReturnComparison.Gaussian.archTime_reverse
+#print axioms ReturnComparison.Gaussian.colour_eq
+#print axioms ReturnComparison.Gaussian.completion_colours
+#print axioms ReturnComparison.Gaussian.period_onto
+#print axioms ReturnComparison.Gaussian.period_small
+#print axioms ReturnComparison.Gaussian.valued_extension
+#print axioms ReturnComparison.Gaussian.local_cover
+#print axioms ReturnComparison.Gaussian.disc_descent
+#print axioms ReturnComparison.Gaussian.measure_descent
+#print axioms ReturnComparison.Gaussian.covers_descent
+#print axioms ReturnComparison.Gaussian.descend_off_one
+#print axioms ReturnComparison.Gaussian.pushed_density
+#print axioms ReturnComparison.Gaussian.inert_graph
+#print axioms ReturnComparison.Gaussian.same_tame_graph
+#print axioms ReturnComparison.Gaussian.ramification_image
+#print axioms ReturnComparison.Gaussian.geoRam_mem
+#print axioms ReturnComparison.Gaussian.geoRam_compact
+#print axioms ReturnComparison.Gaussian.geoRam_image
+#print axioms ReturnComparison.Gaussian.geoRam_unique
+#print axioms ReturnComparison.Gaussian.presents_completions
+#print axioms ReturnComparison.Gaussian.Layer.images_compatible
+#print axioms ReturnComparison.Gaussian.Layer.compact_lift
+#print axioms ReturnComparison.Gaussian.Layer.layer_ram
+#print axioms ReturnComparison.Gaussian.Layer.ram_onto
+#print axioms ReturnComparison.Gaussian.Layer.ram_record_eq
+#print axioms ReturnComparison.Gaussian.Layer.ram_lie
+#print axioms ReturnComparison.Gaussian.Layer.ram_finite
+#print axioms ReturnComparison.Gaussian.padic_abs
+#print axioms ReturnComparison.Gaussian.fixed_res
+#print axioms ReturnComparison.Gaussian.detects_padic
+#print axioms ReturnComparison.Gaussian.usual_place
+#print axioms ReturnComparison.Gaussian.padicRam_compact
+#print axioms ReturnComparison.Gaussian.padicRam_normal
+#print axioms ReturnComparison.Gaussian.padicMark_comp
+#print axioms ReturnComparison.Gaussian.upper_embedding
+#print axioms ReturnComparison.Gaussian.upper_eq
+#print axioms ReturnComparison.Gaussian.descends_galois
+#print axioms ReturnComparison.Gaussian.quotient_galois
+#print axioms ReturnComparison.Gaussian.quotient_presentation
+#print axioms ReturnComparison.Gaussian.period_quotient
+#print axioms ReturnComparison.Gaussian.bijective_arithmetic
+#print axioms ReturnComparison.Gaussian.local_quotient
+#print axioms ReturnComparison.Gaussian.local_upper
+#print axioms ReturnComparison.Gaussian.intrinsic_upper
+#print axioms ReturnComparison.Gaussian.local_faithful
+#print axioms ReturnComparison.Gaussian.shift_breaks
+#print axioms ReturnComparison.Gaussian.zero_meas
+#print axioms ReturnComparison.Gaussian.zero_avoids
+#print axioms ReturnComparison.Gaussian.plain_arithmetic
+#print axioms ReturnComparison.Gaussian.zero_plain
+#print axioms ReturnComparison.Gaussian.zero_upper
+#print axioms ReturnComparison.Gaussian.kernel_projection
+#print axioms ReturnComparison.Gaussian.positive_projection
+#print axioms ReturnComparison.Gaussian.negative_projection
+#print axioms ReturnComparison.Gaussian.zero_projection
+#print axioms ReturnComparison.Gaussian.clock_meas
+#print axioms ReturnComparison.Gaussian.degree_support
+#print axioms ReturnComparison.Gaussian.stamp_injective
+#print axioms ReturnComparison.Gaussian.total_by_degree
+#print axioms ReturnComparison.Gaussian.finite_measure_formula
+#print axioms ReturnComparison.Gaussian.label_contribution
+#print axioms ReturnComparison.Gaussian.arch_measure_formula
+#print axioms ReturnComparison.Gaussian.unique_conjugation
+#print axioms ReturnComparison.Gaussian.all_arch_measures
+#print axioms ReturnComparison.Gaussian.mark_embedding
+#print axioms ReturnComparison.Gaussian.upper_compact
+#print axioms ReturnComparison.Gaussian.upper_decreasing
+#print axioms ReturnComparison.Gaussian.upper_deep
+#print axioms ReturnComparison.Gaussian.upper_inertia
+#print axioms ReturnComparison.Gaussian.quotient_span
+#print axioms ReturnComparison.Gaussian.Layer.profile_eq
+#print axioms ReturnComparison.Gaussian.Layer.same_clock
+#print axioms ReturnComparison.Gaussian.Layer.lift_closed
+#print axioms ReturnComparison.Gaussian.Layer.proper_profile
+#print axioms ReturnComparison.Gaussian.Layer.quotient_profile
+#print axioms ReturnComparison.Gaussian.Layer.lie_isomorphism
+#print axioms ReturnComparison.Gaussian.Layer.finite_isomorphism
+#print axioms ReturnComparison.Gaussian.Layer.limit_periods
+#print axioms ReturnComparison.Gaussian.Layer.limit_ram
+#print axioms ReturnComparison.Gaussian.Layer.lie_filtered
+#print axioms ReturnComparison.Gaussian.Layer.finite_filtered
+#print axioms ReturnComparison.Gaussian.PuncturedBasis.pi
+#print axioms ReturnComparison.Gaussian.PuncturedBasis.generates
+#print axioms ReturnComparison.Gaussian.PuncturedBasis.determines
+#print axioms ReturnComparison.Gaussian.Layer.obs_open
+#print axioms ReturnComparison.Gaussian.Layer.obs_inter
+#print axioms ReturnComparison.Gaussian.Layer.observation_basis
+#print axioms ReturnComparison.Gaussian.Layer.reads_outside
+#print axioms ReturnComparison.Gaussian.Layer.unique_outside
+#print axioms ReturnComparison.Gaussian.Layer.lie_measures
+#print axioms ReturnComparison.Gaussian.Layer.finite_measures
+#print axioms ReturnComparison.Gaussian.Layer.arithmetic_measures
+#print axioms ReturnComparison.Gaussian.Layer.measures_unique
+#print axioms ReturnComparison.Gaussian.row_special
+#print axioms ReturnComparison.Gaussian.row_graph
+#print axioms ReturnComparison.Gaussian.row_periods
+#print axioms ReturnComparison.Gaussian.evaluates_iff
+#print axioms ReturnComparison.Gaussian.evaluates_periods
+#print axioms ReturnComparison.Gaussian.periodic_evaluation
+#print axioms ReturnComparison.Gaussian.row_tag
+#print axioms ReturnComparison.Gaussian.row_detects
+#print axioms ReturnComparison.Gaussian.evaluation_mark
+#print axioms ReturnComparison.Gaussian.is_evaluation
+#print axioms ReturnComparison.Gaussian.ae_evaluation
+#print axioms ReturnComparison.Gaussian.reads_unique
+#print axioms ReturnComparison.Gaussian.reads_at
+#print axioms ReturnComparison.Gaussian.reads_below
+#print axioms ReturnComparison.Gaussian.Layer.reads_layer
+#print axioms ReturnComparison.Gaussian.Layer.row_family
+#print axioms ReturnComparison.Gaussian.Layer.lie_row
+#print axioms ReturnComparison.Gaussian.Layer.finite_row
+#print axioms ReturnComparison.Gaussian.Transfer.on_copy
+#print axioms ReturnComparison.Gaussian.Transfer.rank_dist
+#print axioms ReturnComparison.Gaussian.Transfer.product_rank
+#print axioms ReturnComparison.Gaussian.Transfer.mean_rank
+#print axioms ReturnComparison.Gaussian.Transfer.measurable_samples
+#print axioms ReturnComparison.Gaussian.Transfer.encode_moment
+#print axioms ReturnComparison.Gaussian.Transfer.eventual_moment
+#print axioms ReturnComparison.Gaussian.Transfer.sample_law
+#print axioms ReturnComparison.Gaussian.Transfer.copy_law
+#print axioms ReturnComparison.Gaussian.Transfer.compact_copy
+#print axioms ReturnComparison.Gaussian.Transfer.misses_le
+#print axioms ReturnComparison.Gaussian.Transfer.compact_hits
+#print axioms ReturnComparison.Gaussian.Transfer.periods_ae
+#print axioms ReturnComparison.Gaussian.field_period_of_special
+#print axioms ReturnComparison.Gaussian.field_period_of_geometric
+#print axioms ReturnComparison.Gaussian.spread_law
+#print axioms ReturnComparison.Gaussian.exact_row_periods
+#print axioms ReturnComparison.Gaussian.exact_evaluation
+#print axioms ReturnComparison.Gaussian.base_exact_evaluation
