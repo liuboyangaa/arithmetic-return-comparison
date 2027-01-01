@@ -30,6 +30,28 @@ import Gaussian.Base
 import Gaussian.Relabel
 import Gaussian.Ambiguity
 import Gaussian.Profiles
+import Gaussian.Sparse
+import Gaussian.Cover
+import Gaussian.Datum
+import Gaussian.TrueCover
+import Gaussian.Domination
+import Gaussian.Descent
+import Gaussian.Hits
+import Gaussian.Observation
+import Gaussian.Minimum
+import Gaussian.Profinite
+import Gaussian.Interval
+import Gaussian.Arrows
+import Gaussian.Transport
+import Gaussian.Embedding
+import Gaussian.Finite
+import Gaussian.Normal
+import Gaussian.Sheets
+import Gaussian.Joint
+import Gaussian.FirstTest
+import Gaussian.Coherence
+import Gaussian.Components
+import Gaussian.Classification
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -203,3 +225,106 @@ import Gaussian.Profiles
 #print axioms ReturnComparison.Gaussian.projectBy_mul
 #print axioms ReturnComparison.Gaussian.stable_profile
 #print axioms ReturnComparison.Gaussian.simultaneous_marks
+#print axioms ReturnComparison.Gaussian.positive_law
+#print axioms ReturnComparison.Gaussian.samples_of_matches
+#print axioms ReturnComparison.Gaussian.small_inertia
+#print axioms ReturnComparison.Gaussian.matches_of_samples
+#print axioms ReturnComparison.Gaussian.samples_iff
+#print axioms ReturnComparison.Gaussian.matches_of_cover
+#print axioms ReturnComparison.Gaussian.good_witness
+#print axioms ReturnComparison.Gaussian.pullback_test
+#print axioms ReturnComparison.Gaussian.cover_iff
+#print axioms ReturnComparison.Gaussian.pullback_match
+#print axioms ReturnComparison.Gaussian.cover_projection_iff
+#print axioms ReturnComparison.Gaussian.on_morphism
+#print axioms ReturnComparison.Gaussian.datum_continuous
+#print axioms ReturnComparison.Gaussian.datum_comparison
+#print axioms ReturnComparison.Gaussian.datum_on_base
+#print axioms ReturnComparison.Gaussian.cover_onto
+#print axioms ReturnComparison.Gaussian.true_cover
+#print axioms ReturnComparison.Gaussian.ascend
+#print axioms ReturnComparison.Gaussian.absolute_above
+#print axioms ReturnComparison.Gaussian.over_quotient
+#print axioms ReturnComparison.Gaussian.over_components
+#print axioms ReturnComparison.Gaussian.unique_descent
+#print axioms ReturnComparison.Gaussian.gal_open
+#print axioms ReturnComparison.Gaussian.lift_compact
+#print axioms ReturnComparison.Gaussian.finite_one_way
+#print axioms ReturnComparison.Gaussian.hits_self
+#print axioms ReturnComparison.Gaussian.hits_core
+#print axioms ReturnComparison.Gaussian.hits_congr
+#print axioms ReturnComparison.Gaussian.tests_symm
+#print axioms ReturnComparison.Gaussian.transfers_of_tests
+#print axioms ReturnComparison.Gaussian.conjugator_of_tests
+#print axioms ReturnComparison.Gaussian.hits_conj
+#print axioms ReturnComparison.Gaussian.hits_clopen
+#print axioms ReturnComparison.Gaussian.one_of_cover
+#print axioms ReturnComparison.Gaussian.frob_hit
+#print axioms ReturnComparison.Gaussian.tests_of_one
+#print axioms ReturnComparison.Gaussian.one_iff
+#print axioms ReturnComparison.Gaussian.common_cover
+#print axioms ReturnComparison.Gaussian.restriction_morphism
+#print axioms ReturnComparison.Gaussian.one_ascent
+#print axioms ReturnComparison.Gaussian.over_true
+#print axioms ReturnComparison.Gaussian.minimal_true
+#print axioms ReturnComparison.Gaussian.one_iff_of_true
+#print axioms ReturnComparison.Gaussian.contains_iff
+#print axioms ReturnComparison.Gaussian.true_field_unique
+#print axioms ReturnComparison.Gaussian.image_disconnected
+#print axioms ReturnComparison.Gaussian.quotient_disconnected
+#print axioms ReturnComparison.Gaussian.kill_component
+#print axioms ReturnComparison.Gaussian.maximal_of_components
+#print axioms ReturnComparison.Gaussian.holder_iff
+#print axioms ReturnComparison.Gaussian.holders_held
+#print axioms ReturnComparison.Gaussian.held_holders
+#print axioms ReturnComparison.Gaussian.interval_iff
+#print axioms ReturnComparison.Gaussian.interval_fixing
+#print axioms ReturnComparison.Gaussian.arrow_ext
+#print axioms ReturnComparison.Gaussian.travel_mul
+#print axioms ReturnComparison.Gaussian.travel_one
+#print axioms ReturnComparison.Gaussian.travel_mem
+#print axioms ReturnComparison.Gaussian.extends_arrow
+#print axioms ReturnComparison.Gaussian.layer_mem
+#print axioms ReturnComparison.Gaussian.layer_fixing
+#print axioms ReturnComparison.Gaussian.travel_eq
+#print axioms ReturnComparison.Gaussian.scalar_mem
+#print axioms ReturnComparison.Gaussian.travel_into
+#print axioms ReturnComparison.Gaussian.extends_scalar
+#print axioms ReturnComparison.Gaussian.to_gaussian
+#print axioms ReturnComparison.Gaussian.from_gaussian
+#print axioms ReturnComparison.Gaussian.comparison_injective
+#print axioms ReturnComparison.Gaussian.arrow_spec
+#print axioms ReturnComparison.Gaussian.compare_id
+#print axioms ReturnComparison.Gaussian.compare_comp
+#print axioms ReturnComparison.Gaussian.finite_layer
+#print axioms ReturnComparison.Gaussian.atZero_surjective
+#print axioms ReturnComparison.Gaussian.atGal_open
+#print axioms ReturnComparison.Gaussian.finite_subfield
+#print axioms ReturnComparison.Gaussian.finite_iff
+#print axioms ReturnComparison.Gaussian.normal_layer
+#print axioms ReturnComparison.Gaussian.layer_invariant
+#print axioms ReturnComparison.Gaussian.normal_iff
+#print axioms ReturnComparison.Gaussian.full_target
+#print axioms ReturnComparison.Gaussian.restrict_sheet
+#print axioms ReturnComparison.Gaussian.on_element
+#print axioms ReturnComparison.Gaussian.sheet_action
+#print axioms ReturnComparison.Gaussian.sheet_action_iff
+#print axioms ReturnComparison.Gaussian.joint_of_at
+#print axioms ReturnComparison.Gaussian.joint_orbits
+#print axioms ReturnComparison.Gaussian.orbits_on_cover
+#print axioms ReturnComparison.Gaussian.detect_by_fields
+#print axioms ReturnComparison.Gaussian.first_compact
+#print axioms ReturnComparison.Gaussian.first_test_iff
+#print axioms ReturnComparison.Gaussian.first_to_joint
+#print axioms ReturnComparison.Gaussian.stable_test
+#print axioms ReturnComparison.Gaussian.aligns_comp
+#print axioms ReturnComparison.Gaussian.layer_change
+#print axioms ReturnComparison.Gaussian.true_projection
+#print axioms ReturnComparison.Gaussian.unique_alignment
+#print axioms ReturnComparison.Gaussian.cover_components
+#print axioms ReturnComparison.Gaussian.maximal_true
+#print axioms ReturnComparison.Gaussian.base_components
+#print axioms ReturnComparison.Gaussian.base_descent
+#print axioms ReturnComparison.Gaussian.candidate_components
+#print axioms ReturnComparison.Gaussian.all_finite
+#print axioms ReturnComparison.Gaussian.base_classification
