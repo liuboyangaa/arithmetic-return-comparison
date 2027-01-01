@@ -28,6 +28,9 @@ name = "ClassMass"
 name = "Marking"
 
 [[lean_lib]]
+name = "Rigidity"
+
+[[lean_lib]]
 name = "Global"
 
 [[lean_lib]]

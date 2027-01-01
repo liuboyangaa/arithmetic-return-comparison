@@ -4,6 +4,7 @@ import Covers
 import TraceBridge
 import ClassMass
 import Marking
+import Rigidity
 import Global
 import Obstructions
 import Windows
@@ -77,6 +78,27 @@ import Spectral
 #print axioms ReturnComparison.weakMark_twist
 #print axioms ReturnComparison.separates_weak
 #print axioms ReturnComparison.weakMark_iff
+#print axioms ReturnComparison.BranchMap.one_point
+#print axioms ReturnComparison.common_probe
+#print axioms ReturnComparison.BranchMap.global_element
+#print axioms ReturnComparison.same_branches
+#print axioms ReturnComparison.BranchMap.same_map
+#print axioms ReturnComparison.BranchMap.carries
+#print axioms ReturnComparison.BranchMap.classify
+#print axioms ReturnComparison.inertia_antichain
+#print axioms ReturnComparison.carries_place
+#print axioms ReturnComparison.movePlace_realizes
+#print axioms ReturnComparison.transport_step
+#print axioms ReturnComparison.transport_bijective
+#print axioms ReturnComparison.branch_rigidity
+#print axioms ReturnComparison.branch_parametrization
+#print axioms ReturnComparison.independent_mark_test
+#print axioms ReturnComparison.finite_branch_witness
+#print axioms ReturnComparison.square_criterion
+#print axioms ReturnComparison.forced_by_step
+#print axioms ReturnComparison.common_observation
+#print axioms ReturnComparison.finite_power
+#print axioms ReturnComparison.no_branch_map
 #print axioms ReturnComparison.discrete_descent
 #print axioms ReturnComparison.flat_vanishes
 #print axioms ReturnComparison.trivial_quotient

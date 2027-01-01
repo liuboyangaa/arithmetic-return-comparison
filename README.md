@@ -16,6 +16,19 @@ Here $r_w$ is the residue exponent in the profinite completion of the integers. 
 
 To reconstruct the subgroup we use permutation traces and cyclotomic characters, separate different prolongations by Kummer characters after taking powers into their domain, then apply a finite conjugacy-cover argument. An independent mark specified only modulo the **normal closure** of all inertia groups is determined up to the orbit of that closure. The paper proves this precision is sharp for that test.
 
+## Rigidity of natural maps
+
+Keep only the functor $A\mapsto I_w\backslash A$ on finite continuous Galois sets and all equivariant maps. In [Theorem A′, Section 2.3](Comparison.zh.md) we classify **all** natural transformations between two such functors.
+
+$$
+\operatorname{Nat}(I_w\backslash -, I_v\backslash -)
+\simeq I_v\backslash\{a\in\Gamma : aw=v\}.
+$$
+
+Even without assuming invertibility or Frobenius compatibility, every such map is an isomorphism and intertwines Frobenius. There are no maps across distinct rational primes. The automorphism group is the profinite completion of the integers. A common integer power of Frobenius suffices on any prescribed finite list of covers.
+
+A single finite cover detects the obstruction to aligning two different marks with one target while respecting both quotient maps from the same sheets. This does not assert that the two marks differ in either original construction. The arithmetic input separating distinct inertia groups is proved in writing by a quadratic extension ramified at one place and split at the other. The Lean theorem isolates this input as a hypothesis. An alternative argument assuming compatibility with the first return avoids this extra hypothesis.
+
 ## Further results and limits
 
 * **Global and local groups.** Finite representations descend when the common quotient is the component group. A conditional lifting theorem removes a central defect given the appropriate upstream isogeny. Transferring the full Langlands data remains an additional task. A faithful six-point example separates individual conjugacy tests from simultaneous conjugacy.
@@ -42,6 +55,7 @@ Python 3.10 or newer is sufficient. The first command may use substantial disk s
 | [TraceBridge](TraceBridge.lean) | `SliceInput.toTrace` and `measured_comparison` |
 | [ClassMass](ClassMass.lean) | A single permutation character detects each finite class on the scalar fibre |
 | [Marking](Marking.lean) | `weakMark_iff` and `fixed_mark` |
+| [Rigidity](Rigidity.lean) | `branch_parametrization`, `branch_rigidity`, `square_criterion`, `forced_by_step`, `finite_power`, `no_branch_map` |
 | [Global](Global.lean) | Discrete descent, central defect, simultaneous conjugacy |
 | [Obstructions](Obstructions.lean) | Finite joint-test and invisible-isotropy countermodels |
 | [Windows](Windows.lean) | `raw_tensor_no_map`, degree obstruction, order recovery and distance |

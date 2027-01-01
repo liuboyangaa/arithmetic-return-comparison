@@ -22,6 +22,10 @@ G 固定为 [constantterm/gln 的 9924a35](https://github.com/constantterm/gln/t
 
 Kummer 标记是正文 1.3 的另行论证。它使用有限扩张、剩余域、单位根、惯性和中国剩余定理的通常性质，参见 [Stacks Project 关于分解群与惯性的章节](https://stacks.math.columbia.edu/tag/09E3)。Lean 从 `ResidueInput` 开始，`restriction`、约化映射、根和中国剩余条件的数域实例没有作为已形式化的构造宣称。`LocalData.residue` 来自剩余群的拓扑循环性。开放子群由有限扩张给出的对应使用无限 Galois 基本定理。
 
+### A′，自然比较的额外输入
+
+[自然映射分类](Rigidity.lean) 在共同的有限连续作用集范畴上进行。一般紧群部分只要求目标惯性紧且有限商分离点。公式 (3a) 的算术化另用不同延拓的惯性群互不包含。正文 2.3 用中国剩余定理、Eisenstein 判别和强形式 Hensel 引理构造一个二次扩张，利用 [Stacks Project 引理 0BU7](https://stacks.math.columbia.edu/tag/0BU7) 在有限 Galois 塔中提升惯性，再由紧性取得绝对惯性元素。这里的 `HasSplitWitnesses` 在抽象层面与惯性群的互不包含等强。该数域实例是独立的文字论证，不能仅由 Lean 检查这一接口就视为已实现。`forced_by_step` 给出保持首次返回时不需要此输入的证明。`finite_power` 验证给定有限组的共同指数，整个自同构群与完备整数群的识别另使用分解群的标准剩余正合列。
+
 ## B，群
 
 * G 的 [Datum 与 Laws](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L9804-L9890)、[Compact](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L21741-L21745)、[绝对性](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L13707)、[Same 和 Carries](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L23242-L23278) 区分几种数据的逻辑强度。`Same.ker` 指 `Datum.gal`。不能因此假设它和 `Base.E.galois` 在每个点上相等。
