@@ -1,0 +1,1736 @@
+{
+  "revision": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "configuration": {
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "lakefile.toml": "e9a33c946218844c0e298d9003b24b16bc49a1dce4712fbdc1ddfb83f10ebb62",
+    "lake-manifest.json": "204a869a4f504fc120c8a0a5d3634062f7e1f058826c0095786987bf63ad762e"
+  },
+  "comparison": [
+    "Gaussian.Places",
+    "Gaussian.Local",
+    "Gaussian.Cyclotomic",
+    "Gaussian.Zones",
+    "Gaussian.Positive",
+    "Gaussian.Transfer"
+  ],
+  "upstream": {
+    "GaussianModel.Foundations.Classes.DirectSums": {
+      "sha256": "33b6d24a5a9da6028600e94f2a553109bda14c06ea8d540d9cffc0c65830b91d",
+      "imports": [
+        "GaussianModel.Foundations.Classes.IntegerMatrices"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.Extension": {
+      "sha256": "19265f0c0c1d38096419bfb0199951452e30c70e0890aaeaf55c573a767b64c5",
+      "imports": [
+        "GaussianModel.Foundations.Classes.NormalForm"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.GeneratedClasses": {
+      "sha256": "9f2e0c34a9ba7f289b81c9390b6d5479e610b69144214da5b05618b5b17e1547",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.GraphMaps": {
+      "sha256": "b9075fd0710cdafa42f0f77977400e1f4862a272b50953c1fc3e926799747330",
+      "imports": [
+        "GaussianModel.Foundations.Classes.LinearRelations"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.IntegerMatrices": {
+      "sha256": "2ed8fad43fe262703f26167228d4312a0a7a34f5bd7de454c7c36f89d8fc336a",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.LinearEmbeddings": {
+      "sha256": "bae8c653116d0c6402cb5946c7a1c5f8284105931c1acd7d6f3f44672c3bc78e",
+      "imports": [
+        "GaussianModel.Foundations.Classes.PartialEmbeddings",
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.LinearRelations": {
+      "sha256": "432fe2199690eaef19c951e0326f47e7ceda6f8adf5f94ec5d0282d910edcb14",
+      "imports": [
+        "GaussianModel.Foundations.Classes.PartialEmbeddings"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.Metric": {
+      "sha256": "c88532b57521d6d9264b20b1cd9888680d791a2d1caeeaada21b112fc60aa9a5",
+      "imports": [
+        "GaussianModel.Foundations.Classes.DirectSums",
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.NormalForm": {
+      "sha256": "f528a70335e215af2be87d260de9e254f7834e1962bd5709b298a9e41db36713",
+      "imports": [
+        "GaussianModel.Foundations.Classes.LinearRelations"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.PartialEmbeddings": {
+      "sha256": "f7838b8eac5db2f858d4d00cd005533e406b9413dd3d0baa7f7ce9e9bdfce58d",
+      "imports": [
+        "GaussianModel.Foundations.Classes.GeneratedClasses",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel.Foundations.Classes.Transport": {
+      "sha256": "160ccfe86b5a70b6f254e12c264a5e841ac366164c677355f2c54eee11750407",
+      "imports": [
+        "GaussianModel.Foundations.Classes.GraphMaps"
+      ]
+    },
+    "GaussianModel.Foundations.CodesAndCurves.CellsAndCentres": {
+      "sha256": "e302a62ae673c42d494609aa9ed30e673cb69d880a801a956030bbecdaf9f818",
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.CodesAndCurves.Defs": {
+      "sha256": "211e67144b6ead469fae8ea6062ea87fdb211ad2986b9e100ec8942c83e70963",
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Length",
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel.Foundations.CodesAndCurves.Length": {
+      "sha256": "c115c4786ba3311ec6caa94e7dfd1a6e0eb5f77d0aed839b014b32b3b4a136bc",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Main",
+        "GaussianModel.Foundations.Sheaves.Reduction.Length",
+        "GaussianModel.Foundations.Sheaves.Reduction.Main"
+      ]
+    },
+    "GaussianModel.Foundations.CodesAndCurves.PrimeEquidistribution": {
+      "sha256": "9a2172f0135a2f4b34f6cbe2b0834b6fffb31cb36fe0e08e054d247616d85884",
+      "imports": [
+        "GaussianModel.Foundations.Defs.Code"
+      ]
+    },
+    "GaussianModel.Foundations.CodesAndCurves.Symmetry.Liouville": {
+      "sha256": "4063f9c988b9c68e2856766a3ea139ed277aab345d8b9f99ad3b684849d84a1d",
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Translation",
+        "GaussianModel.Foundations.Integers.LocalDistance",
+        "GaussianModel.Foundations.Integers.PrimeIntervals"
+      ]
+    },
+    "GaussianModel.Foundations.CodesAndCurves.Translation": {
+      "sha256": "00dcac2a93d6396ca7f0bf4879ed76388328157823a386c1b797efe27bb9eb7d",
+      "imports": [
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.CodesAndCurves.CellsAndCentres",
+        "GaussianModel.Foundations.CodesAndCurves.PrimeEquidistribution"
+      ]
+    },
+    "GaussianModel.Foundations.CurveSquare.Convexity.Convolution": {
+      "sha256": "12510fadc6823aa4c5768172823078e4551955c3fac963f61fae805b86eb177d",
+      "imports": [
+        "GaussianModel.Foundations.CurveSquare.Profile"
+      ]
+    },
+    "GaussianModel.Foundations.CurveSquare.Defs": {
+      "sha256": "9e042e6f094a6336d04d9ef6dffbe940b42e61d9c427cd4ceb0a969e92cbb89d",
+      "imports": [
+        "GaussianModel.Foundations.Classes.PartialEmbeddings",
+        "GaussianModel.Foundations.CurveSquare.Smoothing.Basic",
+        "GaussianModel.Foundations.Graphs.Boxes.ThinBoxBounds",
+        "GaussianModel.Foundations.Sites.PermutationStableClasses"
+      ]
+    },
+    "GaussianModel.Foundations.CurveSquare.Profile": {
+      "sha256": "9f52ed01dcbf0ab0daec63fe0f70301570fdcb4af894e69fe87cb2cf027644f7",
+      "imports": [
+        "GaussianModel.Foundations.CurveSquare.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.CurveSquare.Smoothing.Basic": {
+      "sha256": "fe51d570f8bc2dc4b6ff44cde5e7151bb11a008ee73c53f7fedef373a7275700",
+      "imports": [
+        "GaussianModel.Foundations.CurveSquare.Smoothing.SupermodularMaxima",
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes"
+      ]
+    },
+    "GaussianModel.Foundations.CurveSquare.Smoothing.SupermodularMaxima": {
+      "sha256": "46c35a0753dfce6bcf024da115ea9384393e90d23d4a47d2fa17dfe92285f01c",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel.Foundations.Defs.Code": {
+      "sha256": "5f142bd3538d7686b1431b26a4babb59d6d56368652d5b08f358af26b4bc8e91",
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms",
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel.Foundations.Defs.FactorExchange": {
+      "sha256": "e5578d012de55183d351048b3e3f05daff01110cfddde200a01b34c777ffdee2",
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+      ]
+    },
+    "GaussianModel.Foundations.Defs.TensorSubobjectAxioms": {
+      "sha256": "32b17fa08ec5bdd2d1a2ea53bf284c6d29fa160c47b6fff2e474224b1ca3d312",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.CompleteLattice": {
+      "sha256": "8cabaf40606fff924257419de5f5354c2f65983af146c94c81c933059c7a1f34",
+      "imports": [
+        "GaussianModel.Foundations.Flag.MonotoneFunctions"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Defs": {
+      "sha256": "c9226da900764e3e1435471fecb4a821c458f997b2eeaa1a1b77294f3a4b0038",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.EuclideanFlags": {
+      "sha256": "8109133644738567e5f0261256bba8d3b84767a1110c80e2bd400f65d9bf7226",
+      "imports": [
+        "GaussianModel.Foundations.Flag.Subquotient"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Finite": {
+      "sha256": "78a04a692e72b5b9c193c453f05733f7d0cb1dd32a88264626f275aa59c78e2e",
+      "imports": [
+        "GaussianModel.Foundations.Flag.Subquotient"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Integrals": {
+      "sha256": "8dfee55df076d051611b3df6cc1ccf60361307c18139737b4098a56a0fbde181",
+      "imports": [
+        "GaussianModel.Foundations.Flag.MonotoneFunctions"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.JointLaw": {
+      "sha256": "ae29d7858a7be08f3e2938e9648e5187eeb5861b9f103b709c71b82ae7b35be5",
+      "imports": [
+        "GaussianModel.Foundations.Flag.Defs",
+        "GaussianModel.Foundations.Flag.Tails"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Limit": {
+      "sha256": "f5655accf0e6eb29e3e1b3782247522c45de7a2b0d0598f7ae4d18020a76c697",
+      "imports": [
+        "GaussianModel.Foundations.Flag.Steps",
+        "GaussianModel.Foundations.Flag.Subquotient"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Main": {
+      "sha256": "12d13b84c0d55bfd4f51f579280aae4cbed4f2518e223c68152a1542a87f202b",
+      "imports": [
+        "GaussianModel.Foundations.Flag.Finite",
+        "GaussianModel.Foundations.Flag.Limit",
+        "GaussianModel.Foundations.Flag.Opposite",
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Map": {
+      "sha256": "526843dbeb0b3bd5d7b46f6b965fab4dfb25b5e43402cdb4051e8d021f4ce232",
+      "imports": [
+        "GaussianModel.Foundations.Flag.Integrals"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.MonotoneFunctions": {
+      "sha256": "32493f927f65e5f7b4a88ac2e241fc13900c4e228af5b444a68cd55f85e52757",
+      "imports": [
+        "GaussianModel.Foundations.Flag.JointLaw"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Opposite": {
+      "sha256": "c38f95948ec42396e9f315df4fd50a47c78436b41c134390ce7ea5da365f8610",
+      "imports": [
+        "GaussianModel.Foundations.Flag.EuclideanFlags",
+        "GaussianModel.Foundations.Flag.Steps",
+        "GaussianModel.Foundations.Flag.TriangleInequality"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Steps": {
+      "sha256": "c2272af24dd1ab336308a04c8f456ef0c22ad8c9056110efa2ce202973b7a359",
+      "imports": [
+        "GaussianModel.Foundations.Flag.CompleteLattice"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Subquotient": {
+      "sha256": "f89bc0064cbf6f1fb82308963a0e00dd2e979f1319d48771e73e29cd3285aa33",
+      "imports": [
+        "GaussianModel.Foundations.Flag.Sum"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Sum": {
+      "sha256": "7faf443cc41072cf6bfcaca30cb7919571a9a6b8622791317e48feaefc2c7e68",
+      "imports": [
+        "GaussianModel.Foundations.Flag.CompleteLattice",
+        "GaussianModel.Foundations.Flag.Map"
+      ]
+    },
+    "GaussianModel.Foundations.Flag.Tails": {
+      "sha256": "2bf1750223f49074e4c2f3cd7c6bac589976c03a5cfbb1885729a8a76fb6c96a",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Flag.TriangleInequality": {
+      "sha256": "f4e14e282256e4efcfed8697ab17ddbcf745e034d33e8efcdf730afb3c76b74d",
+      "imports": [
+        "GaussianModel.Foundations.Flag.Subquotient"
+      ]
+    },
+    "GaussianModel.Foundations.Flow.Constructions": {
+      "sha256": "d74bc759c5a1b8c10b2b9bc192d460ff98d911111d722051f4e1baac41988231",
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel.Foundations.Flow.Defs": {
+      "sha256": "d3efad3b929ff7f51bb65dc8b3655ad14b2d5a63df7614bc99351f8431b19b64",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Flow.HaarVolume": {
+      "sha256": "c894925d6201887f00f05d25a3af59c33ebf165b94416bcb0b1019a53a29af00",
+      "imports": [
+        "GaussianModel.Foundations.Flow.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.Galois.Action": {
+      "sha256": "c7a3178fe6e800f6bd2272098fa653eec457298a46ce97cb9db6fc0b43e6c1ef",
+      "imports": [
+        "GaussianModel.Foundations.Galois.Field"
+      ]
+    },
+    "GaussianModel.Foundations.Galois.CompactGroups.Defs": {
+      "sha256": "1a73932cb0474651262c3eb8ef0ab4b6f5ab78e5827046adb7774ccc7e6c1de2",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Galois.CompactGroups.Main": {
+      "sha256": "8708ca1fb1904e33c3f835b87883f6af26063256677d68523e3c99611dea0584",
+      "imports": [
+        "GaussianModel.Foundations.Galois.Action",
+        "GaussianModel.Foundations.Galois.CompactGroups.Defs",
+        "GaussianModel.Foundations.Galois.CompactGroups.SplitExtension"
+      ]
+    },
+    "GaussianModel.Foundations.Galois.CompactGroups.NearlyInnerAutomorphisms": {
+      "sha256": "be0def0e1a015e2e4fb64e9324e0dcd1682db53712970ae82914da0a9c0ee2c2",
+      "imports": [
+        "GaussianModel.Foundations.Galois.CompactGroups.PeterWeyl"
+      ]
+    },
+    "GaussianModel.Foundations.Galois.CompactGroups.PeterWeyl": {
+      "sha256": "c971b10fd8ab93ecc03cc70fc4d37221878ce25a280eb5736d892390981a2a81",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Galois.CompactGroups.SplitExtension": {
+      "sha256": "35e88cbf263160b4c9e683b485a962cfe115aa953c74614e9ff14e3803f96a59",
+      "imports": [
+        "GaussianModel.Foundations.Galois.CompactGroups.NearlyInnerAutomorphisms",
+        "GaussianModel.Foundations.Hecke.CompactDual"
+      ]
+    },
+    "GaussianModel.Foundations.Galois.ConstantFieldAxioms": {
+      "sha256": "9228aac9bf2010748ef544667d9ec4f497e33ae50040f6afb12fae8694050217",
+      "imports": [
+        "GaussianModel.Foundations.Defs.FactorExchange",
+        "GaussianModel.Foundations.Galois.Action",
+        "GaussianModel.Foundations.Sites.Packing"
+      ]
+    },
+    "GaussianModel.Foundations.Galois.Defs": {
+      "sha256": "5a11f4e456091d8fc3c6deb5213f88ce242ec240bfdc0b8412e8434277cf3037",
+      "imports": [
+        "GaussianModel.Foundations.Classes.LinearRelations",
+        "GaussianModel.Foundations.Galois.ConstantFieldAxioms",
+        "GaussianModel.Foundations.Galois.Label.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.Galois.Field": {
+      "sha256": "49ccc1bf46a0b65b5cfa2fa4bb13cace1241c35eeaaa0f0f0e3156efe3bda98e",
+      "imports": [
+        "GaussianModel.Foundations.Classes.GeneratedClasses",
+        "GaussianModel.Foundations.Classes.LinearEmbeddings",
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Ultralimits.SiteAction"
+      ]
+    },
+    "GaussianModel.Foundations.Galois.Label.Defs": {
+      "sha256": "82b5eb5b0f985a0a619ce1f46de1d779eadbceea1a80ee85f98db2ac75276e2f",
+      "imports": [
+        "GaussianModel.Foundations.Galois.Action"
+      ]
+    },
+    "GaussianModel.Foundations.Graphs.Boxes.AdditiveContent": {
+      "sha256": "6cf73a8660fcfd63f88c2a559bb27140e44a6eab596cba2e80bfa391f7b5dd83",
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.Profile"
+      ]
+    },
+    "GaussianModel.Foundations.Graphs.Boxes.BoxRules": {
+      "sha256": "a77b4df4938c8f3fcf9087aaa53ebf80f9bb3cf9c97f6ee044978d2cf20a7cd8",
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.AdditiveContent"
+      ]
+    },
+    "GaussianModel.Foundations.Graphs.Boxes.LimitFormula": {
+      "sha256": "247986ba0d9b929ff51700cdc3a19eb049e548cfe1551d8a8f09244a17e9c308",
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.LimitFunction"
+      ]
+    },
+    "GaussianModel.Foundations.Graphs.Boxes.LimitFunction": {
+      "sha256": "1b05e810744c6ab88268b80659846291904d6fde17829c168e68bbeb943aaeb7",
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.BoxRules"
+      ]
+    },
+    "GaussianModel.Foundations.Graphs.Boxes.Profile": {
+      "sha256": "1de62a9aaf848be171f2fe4c2b32473603129d1574253534335fc253a47db33f",
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel.Foundations.Graphs.Boxes.ThinBoxBounds": {
+      "sha256": "65cdc975b09ff5acd5b3648cd73495a737852c216464be03c251dbd61385c1ff",
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.LimitFormula"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.CompactDual": {
+      "sha256": "f35d79098077d487d75a9340446b64f992275a34087cc8e2172dec4216e37192",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.Basic": {
+      "sha256": "d5531fa40ab5b757c411e5ad5962e0e6c45e8c10aaec04259eb8c260b6a44c12",
+      "imports": [
+        "GaussianModel.Foundations.Statement.HeckeRiemannHypothesis"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.Continuation": {
+      "sha256": "4e3ed0de73d4beee2ff56af8b6d2e004b9800cd453ba2bdd5bc6202297780ed2",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.ExponentialGrowth",
+        "GaussianModel.Foundations.Hecke.LFunctions.FunctionalEquation"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.EulerProduct": {
+      "sha256": "b2baf5615473ae42f7af831fd0df229fe731885045b8cec00d5d9c87f8736465",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.PrimePowers"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.ExponentialGrowth": {
+      "sha256": "7148ebfb458b7e38ffb0fb128a270f1dfec24143ddace689c5449a6e284dfb53",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.FunctionalEquation": {
+      "sha256": "812f0627d3f2889e70c7d2b7a6f98b5c1c92f8ee2a88f2ff84f02fda84b578db",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Unfolding"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.GammaKernel": {
+      "sha256": "2a5e35bdb9c562183151e364ec808af50c5ccf3fb3877345baf48cb89717b10b",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Laplace",
+        "GaussianModel.Foundations.Hecke.LFunctions.Theta"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.Growth": {
+      "sha256": "69e1ba6c8700c6c9788d86d3460f50319c56b75c3bf53a162fb71d8b21389172",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.HigherPrimePowers"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.HigherPrimePowers": {
+      "sha256": "5f2c7a534a0cd459fdf112e4bfdd571b81ba48ff30f80786185258990605e0e9",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Continuation"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.IdealLatticePoisson": {
+      "sha256": "3de27ef83ced10d5ececc5ee8f7b6deda9793a23a9f8ce8a36d63a7b429eb737",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Poisson"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.Laplace": {
+      "sha256": "d3398614a54d760c7549dbebc7317d2dd2ca2e54e56c801465881e29ebec03fe",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.RapidDecay"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.Poisson": {
+      "sha256": "5747875b385b03ead338ebd6c407221591ea21b873247f948c59278524a74a17",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.RapidDecay"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.PrimePowers": {
+      "sha256": "8b47d7e4a509a155f1eb622012c3791386893c48c2ed9633826d28674d20a532",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.Primitive": {
+      "sha256": "0dd637ec739d44b6bec0348e42de1208a83ada0ded912f2dc1555ec7027d9a3d",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.RapidDecay": {
+      "sha256": "65df9a66028ec5c995b8d3a07ea559d11c073c4827aff49a1a9c139e202a7030",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.Theta": {
+      "sha256": "fc6cd235d03040c6ba6e0cc4d8e12195f342c91b386a74e02b92c1a3889ff633",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.IdealLatticePoisson",
+        "GaussianModel.Foundations.Hecke.LFunctions.Primitive"
+      ]
+    },
+    "GaussianModel.Foundations.Hecke.LFunctions.Unfolding": {
+      "sha256": "b7cd4e6e52ea60576d36ad2dc5ca33eaf15a60dd208bcb0deb92cd37f2678ea3",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.EulerProduct",
+        "GaussianModel.Foundations.Hecke.LFunctions.GammaKernel"
+      ]
+    },
+    "GaussianModel.Foundations.Integers.Basic": {
+      "sha256": "84dd06897eb428615efec5887b926d659033778c81760c2f9d7064046a879f2f",
+      "imports": [
+        "GaussianModel.Foundations.Classes.Extension",
+        "GaussianModel.Foundations.LargeExtensions.TransferFromExtension",
+        "GaussianModel.Foundations.Sites.PermutationStableClasses",
+        "GaussianModel.Foundations.Statement.Codes"
+      ]
+    },
+    "GaussianModel.Foundations.Integers.Covers": {
+      "sha256": "5faa46e12405f6d8487777a227a33092520b12d8456610cacecec695acc19643",
+      "imports": [
+        "GaussianModel.Foundations.Flow.Constructions",
+        "GaussianModel.Foundations.Integers.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Integers.LocalDistance": {
+      "sha256": "162ece3ce851fffa8eba2f386fe84ed48b02ce34f3b0191251186c11413e5475",
+      "imports": [
+        "GaussianModel.Foundations.Statement.Codes"
+      ]
+    },
+    "GaussianModel.Foundations.Integers.PrimeIntervals": {
+      "sha256": "1068c5ba51641b8223b265cecf14afd63a92d1ec967655ebad2237770896bdb5",
+      "imports": [
+        "GaussianModel.Foundations.Statement.Codes"
+      ]
+    },
+    "GaussianModel.Foundations.LargeExtensions.Defs": {
+      "sha256": "b28fe12dc32dd0df19fd8cca79c9c6e31c030497f7e5a6b29cb466b17df16b69",
+      "imports": [
+        "GaussianModel.Foundations.Classes.PartialEmbeddings",
+        "GaussianModel.Foundations.Defs.FactorExchange",
+        "GaussianModel.Foundations.Limit.Defs",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel.Foundations.LargeExtensions.TransferFromExtension": {
+      "sha256": "90ef2835a150f239b756cbbbceb42c1cd35e4376cf886d7df8f898737285af7a",
+      "imports": [
+        "GaussianModel.Foundations.LargeExtensions.Defs",
+        "GaussianModel.Foundations.Limit.TiltedDegreeBounds"
+      ]
+    },
+    "GaussianModel.Foundations.Limit.Defs": {
+      "sha256": "37534e071e827a9c4e7c0d5ceafb4bc535471411bf2b0d0b756ff95d73935c20",
+      "imports": [
+        "GaussianModel.Foundations.Defs.FactorExchange",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel.Foundations.Limit.TiltedDegreeBounds": {
+      "sha256": "5a59bc0a333d143f9206dd05e76fcf7cf81a891bde530aae0715a4f3538a1ee3",
+      "imports": [
+        "GaussianModel.Foundations.Flag.CompleteLattice",
+        "GaussianModel.Foundations.Limit.Defs",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel.Foundations.LinearAlgebra.Basic": {
+      "sha256": "142f9168b9eec5e31011e1f05f830d6cd19f8fd343011f6eaf4b3e1b175c5ff3",
+      "imports": []
+    },
+    "GaussianModel.Foundations.LinearAlgebra.Homomorphisms": {
+      "sha256": "6cb8ba1d3ed124ce17a66fcea3f6bc073277fafaca60cbee7fab7e769cceb9cf",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Rank"
+      ]
+    },
+    "GaussianModel.Foundations.LinearAlgebra.Lattice": {
+      "sha256": "9640ce798ed09ff0e79042d3ab78cba0da1daf26ce6db95d0b702c2b1441c235",
+      "imports": []
+    },
+    "GaussianModel.Foundations.LinearAlgebra.Rank": {
+      "sha256": "98462bdf0aa876088cd50d5f31fc5ec9422ff672d0dae2f6cd86017292ff7374",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Basic",
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Arithmetic.FrobeniusInertia": {
+      "sha256": "fa130389055dffde93628af55cb886ebde3119760c199207c5259ffcdd3c5838",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Arithmetic.GaloisFrobenius"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Arithmetic.GaloisFrobenius": {
+      "sha256": "41b330b7a95640a060cf1980540230bb2f425f770fc348488ad83fa710f0f490",
+      "imports": [
+        "GaussianModel.Foundations.Statement.GaloisSystems"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Basic": {
+      "sha256": "8775796e35bfec63d4c2ee0e0249e514949a1266857258f1d15ae8f52e23d66e",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Averages.Marks",
+        "GaussianModel.Foundations.Motives.FlagGeometry.Height",
+        "GaussianModel.Foundations.Motives.FlagGeometry.Moments",
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Bundle": {
+      "sha256": "94fe4583f37d0d93f2dace8aceb80e992502fb082521dae00b6649ad15d4e358",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Averages.Properties",
+        "GaussianModel.Foundations.Sheaves.Slopes.Product"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Definition": {
+      "sha256": "64f481c67a1ed3b9e501df2fd19e60e1678e0be7431bf8d1abd0ebf32f6d5a56",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Defs",
+        "GaussianModel.Foundations.Statement.Towers"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Defs": {
+      "sha256": "1f3d42590d7dd0543215cd5e2c7cf7203974b52a9e31b94df31e80947262119c",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Averages.Definition",
+        "GaussianModel.Foundations.Motives.Ramps.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Degree": {
+      "sha256": "72f084d183cd6dd431b66cb41a0a0487b21dbc79807cd37bc1e065903a240190",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Averages.Marks",
+        "GaussianModel.Foundations.Motives.Averages.Steps",
+        "GaussianModel.Foundations.Motives.Ramps.Sheaf",
+        "GaussianModel.Foundations.Motives.Ramps.Sum",
+        "GaussianModel.Foundations.Motives.Reductions.Liouville"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Main": {
+      "sha256": "c4ad9c6f464607362fbd9ba5eff93f5a3a923d3eacddafcec470f798db45b1bd",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Averages.Basic",
+        "GaussianModel.Foundations.Motives.Averages.Bundle",
+        "GaussianModel.Foundations.Motives.Ramps.Main"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Marks": {
+      "sha256": "f45efb3cb8ae96038ce08099f323317ba1b12707e1d6bf4861d6c3094e2d285e",
+      "imports": [
+        "GaussianModel.Foundations.Integers.PrimeIntervals",
+        "GaussianModel.Foundations.Motives.Averages.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Properties": {
+      "sha256": "8a45449d6c973e03199c4247cfc14f8ad1d794e41f0ad437cce44387c94372aa",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Averages.Degree",
+        "GaussianModel.Foundations.Motives.Reductions.Automorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Averages.Steps": {
+      "sha256": "1f765ffed2fecfeb8496b818bb50719088886d8ce375cfedecd6f59560fc0dbe",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Ramps.Means",
+        "GaussianModel.Foundations.Slopes.HarderNarasimhanSteps"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Conductors.CrossingMeasures": {
+      "sha256": "cd41f8b00227bcd97b67fabcb6adf24c6aa05e8b83b2f868f1ea88efc7e71376",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Conductors.EulerFactors",
+        "GaussianModel.Foundations.Motives.Conductors.GaloisCharacters",
+        "GaussianModel.Foundations.Motives.Conductors.HeckeDedekindZeros"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Conductors.EulerFactors": {
+      "sha256": "c67a6201b7f942c5cb2855976687b5d52cb0b1bb0720f642933ad1ace8c345d7",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Continuation",
+        "GaussianModel.Foundations.Motives.Arithmetic.FrobeniusInertia"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Conductors.FunctionalEquationRigidity": {
+      "sha256": "37c7b319cc74107e0ebc975932e6077e670e9c506b9b6a02efaa12f39e85d7be",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.Main"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Conductors.GaloisCharacters": {
+      "sha256": "3cfa214318d25e7dab123143d9c7b26dde25082d62641dadb181281ca74238f5",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Arithmetic.FrobeniusInertia"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Conductors.HeckeDedekindZeros": {
+      "sha256": "81a378090794e9cf7c6759315d001869d959619cfdf6aafcd40ac7f0c4c27aee",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Growth",
+        "GaussianModel.Foundations.Motives.Conductors.FunctionalEquationRigidity"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagAutomorphisms": {
+      "sha256": "9bb8f17521310f9e51f0accb550a978b3e494f0c231f8103e4b5f4f6aaa52999",
+      "imports": [
+        "GaussianModel.Foundations.Classes.Transport",
+        "GaussianModel.Foundations.Flag.Main",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.Barycentres": {
+      "sha256": "368495bad33d3d591a41513aadfa61f665cfc3af43433b57a099d487e2ebf14d",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Height",
+        "GaussianModel.Foundations.Motives.FlagGeometry.NonpositiveCurvature"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.Basic": {
+      "sha256": "c248f1749f9be6a1cbb20861d618846895a1ae0c035985b29de7c80aafbae7f7",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.Completeness": {
+      "sha256": "c323564f73874fa7965d05d706805c4faf3a651bc38f8e556c54b027c728cf86",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Moments"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.Defs": {
+      "sha256": "5562527343a74551674a10bb453f26328a04ab002fd9969782e59c48f0a621d6",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagAutomorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.FiniteFlagDensity": {
+      "sha256": "f6e5f714f1f0232fd019ee39ed80b4657914e4f76ce66b3122cd6e6b547d9b2f",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Height"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.Height": {
+      "sha256": "f9bac4ef35128ca4ae41aa05b3b6810502b55847c485838cbe1ffe76b1b5b429",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Completeness"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.Moments": {
+      "sha256": "0a4ee020b0f081ceaf1b2a35edce41a6da26c76176202e9f66f7dbeb9bec8c59",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Basic",
+        "GaussianModel.Foundations.Motives.FlagGeometry.YoungConvexFunctions"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.NonpositiveCurvature": {
+      "sha256": "5b303f6b1c79c3b5e128340abd891659f91b0aca584f0190d5d4bf6864927d77",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.Symmetry": {
+      "sha256": "34908122f379092539cb42e466830bdfbb8e6667ca5b5ed6ff9184d410870f3e",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.FiniteFlagDensity",
+        "GaussianModel.Foundations.Motives.FlagGeometry.TensorFactors",
+        "GaussianModel.Foundations.Slopes.Morphism"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.TensorFactors": {
+      "sha256": "a60fc27f68243ab70750874aabddc6db7ce048c32a931bc6f87a579056820637",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Barycentres",
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.FlagGeometry.YoungConvexFunctions": {
+      "sha256": "3b3d089e30fbc51e70ac84c4619e1513512e7315dcdeb609f34ab009d1a0aa65",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Defs": {
+      "sha256": "6b1e692401b28be6701ee74a2d3c5dabc091546adaa5006fa9d874f5f9f99f2c",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Ramps.DistancePairing"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.DistancePairing": {
+      "sha256": "cd59cbba184f8fef9dce2ff01303c605f3b7ea2768b7c813c3b8bc5219a710d6",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Ramps.Flags",
+        "GaussianModel.Foundations.Motives.Reductions.Main"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Flags": {
+      "sha256": "bd741374926fc392b087e0d5cd3dfe5eb68e55575263eebdf4c1a8da10fc8533",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.TensorFactors",
+        "GaussianModel.Foundations.Motives.Reductions.Layer"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Lattice": {
+      "sha256": "6a160266363e7aed4ba718f9bbd32b407081b6ad43395c255e6d1d8a3048846d",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Ramps.Flags"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Limit": {
+      "sha256": "f860987635e44692c852b6bcfba6642c15d067b9ca38fd932191cb43042c52fd",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.FiniteFlagDensity",
+        "GaussianModel.Foundations.Motives.Ramps.DistancePairing",
+        "GaussianModel.Foundations.Motives.Ramps.Lattice"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Main": {
+      "sha256": "5f67f4bc057698ffd1e17d85f1a8e1647c6bfb58b0d5e99d2ac421b57275f1cc",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Ramps.Properties",
+        "GaussianModel.Foundations.Motives.Ramps.Sheaf"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Means": {
+      "sha256": "324e14999b4cc611c0c34ea323452d7e61b2291699628395553bfac7cb45f255",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagGeometry.Moments"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Measurable": {
+      "sha256": "5ea7b22e843da7be82b74c9ab0ea7b194e48ad351ba5dc0bc227b8d5df867b79",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Ramps.Flags",
+        "GaussianModel.Foundations.Motives.Reductions.Measurable"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Properties": {
+      "sha256": "027fa5028736593715f996c454bc1d429e66fd86ab51034e418abaf714872449",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Ramps.Defs",
+        "GaussianModel.Foundations.Motives.Ramps.Limit",
+        "GaussianModel.Foundations.Motives.Ramps.Means",
+        "GaussianModel.Foundations.Motives.Ramps.Measurable",
+        "GaussianModel.Foundations.Motives.Reductions.ConstantMaps"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Sheaf": {
+      "sha256": "54cb91d195dae3c59c4d0eb65b63d319fc1e59b90372ab1114e440eccc881c11",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Averages.Definition",
+        "GaussianModel.Foundations.Motives.FlagGeometry.Symmetry",
+        "GaussianModel.Foundations.Motives.Ramps.Limit"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Ramps.Sum": {
+      "sha256": "ccfcbed10e7c8c3a1b9b0be0fc48f15bd10c5647cc6051d3e48335e27b352ac6",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Ramps.Properties"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Automorphisms": {
+      "sha256": "e43113a20fce73119c3f65ffea96b80393176e94a7451cb7f9c751b8d8c8cf19",
+      "imports": [
+        "GaussianModel.Foundations.Integers.LocalDistance",
+        "GaussianModel.Foundations.Motives.FlagGeometry.Height",
+        "GaussianModel.Foundations.Motives.Reductions.Defs",
+        "GaussianModel.Foundations.Motives.Reductions.Diagonal",
+        "GaussianModel.Foundations.Sheaves.Slopes.Steps",
+        "GaussianModel.Foundations.Slopes.MorphismSlopes"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Basic": {
+      "sha256": "6e611416ca66debf874229e9d00ff04c7b252df7c60f62e5644de4b500d4540e",
+      "imports": [
+        "GaussianModel.Foundations.Integers.LocalDistance",
+        "GaussianModel.Foundations.Motives.Reductions.Order",
+        "GaussianModel.Foundations.Sheaves.Reduction.Specialisation"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.ConstantMaps": {
+      "sha256": "221a4809658fcf1465556d42a6b21fbc21e5d0f733e602382aadba3e9c5dceda",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Layer"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Curve": {
+      "sha256": "d33abd55387159f15f46a9bca0cb1daf4dfa9cda5ae633f3ffb155501338aa0e",
+      "imports": [
+        "GaussianModel.Foundations.CurveSquare.Convexity.Convolution",
+        "GaussianModel.Foundations.Integers.LocalDistance",
+        "GaussianModel.Foundations.Integers.PrimeIntervals",
+        "GaussianModel.Foundations.Statement.Towers"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Defs": {
+      "sha256": "445950e76ce84b5713d0ded89b7aa74d805dfe9bb544946961b69a7ded759670",
+      "imports": [
+        "GaussianModel.Foundations.Motives.FlagAutomorphisms",
+        "GaussianModel.Foundations.Statement.Towers"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Diagonal": {
+      "sha256": "91e1a9f93f28a4afc70a09ff0731cb00f6e197843b10ddb545d21afcc9730f90",
+      "imports": [
+        "GaussianModel.Foundations.Classes.Transport",
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.FlagDistance": {
+      "sha256": "cf80d6e8642a077b0b468071124f790ec0ecfcc95268b6c6f17de3d89e147c65",
+      "imports": [
+        "GaussianModel.Foundations.Integers.LocalDistance",
+        "GaussianModel.Foundations.Motives.Reductions.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Layer": {
+      "sha256": "8524fa3fb689a92be977172375eb9012afc5452fd236f3bc928ec6542b45021d",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Liouville": {
+      "sha256": "82d24af77dcf2c4573f254b840b815f5e6bc73f3d3995b746107dd57163820fa",
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Symmetry.Liouville",
+        "GaussianModel.Foundations.Motives.Reductions.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.LocalVolume": {
+      "sha256": "d1330e8d6bdd381dd937e94d140259ce31eb1f4a2831fa04bc5fb12231cbf844",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Layer"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Main": {
+      "sha256": "81c42e3aa5e31ff5269193e1fbafdef8c8523a635e5f1bd6d532494a9c0b58ff",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Stalks.RegularStalk",
+        "GaussianModel.Foundations.Motives.Reductions.Stalks.TrivialValuation"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Means": {
+      "sha256": "f148c9ca98c296bcb47d7bcb8b3d4f3f1bda92f78f08f8292ffb62e35507a027",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Basic",
+        "GaussianModel.Foundations.Ultralimits.Product"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Measurable": {
+      "sha256": "19772c8f22b4ca6c8d8f44475ad9ac844e7bcaad7345fee38070fc9657a26cf6",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.LocalVolume",
+        "GaussianModel.Foundations.Ultralimits.Product"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Order": {
+      "sha256": "34f1dd8837419a919438fd96f112329d028b0e1bc9bb8227c540205d98758829",
+      "imports": [
+        "GaussianModel.Foundations.Integers.PrimeIntervals",
+        "GaussianModel.Foundations.Motives.Reductions.Defs",
+        "GaussianModel.Foundations.Places.QuotientProducts"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Reductions": {
+      "sha256": "4d8318b223fdcc63b619d16c1a384df2925838d44b88d4f3c528fbfa98d95b47",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Curve",
+        "GaussianModel.Foundations.Motives.Reductions.FlagDistance",
+        "GaussianModel.Foundations.Motives.Reductions.Main",
+        "GaussianModel.Foundations.Motives.Reductions.Means",
+        "GaussianModel.Foundations.Motives.Reductions.Measurable",
+        "GaussianModel.Foundations.Motives.Reductions.Symmetry",
+        "GaussianModel.Foundations.Motives.Reductions.Tower",
+        "GaussianModel.Foundations.Motives.Reductions.TypicalPlaces"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Stalks.Completion": {
+      "sha256": "c552ab9eb1a111fbf143cdf6a6fa163510f2b1371d39fb39f77fad9024f06b82",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Stalks.Stalk"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Stalks.GrowingFamilies": {
+      "sha256": "b6ad4f68aa2aed72adf815abd8914210c06f69fa5ce10e91bb3dbe771a64b810",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.MonoidAction",
+        "GaussianModel.Foundations.Ultralimits.Product",
+        "GaussianModel.Foundations.Ultralimits.SiteAction"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Stalks.LaxMaps": {
+      "sha256": "84351c91b3deb368cb79e491e309eb7ba695e38e33edc4e29f165e66a4148706",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Reduction.Main",
+        "GaussianModel.Foundations.Ultralimits.Sites"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Stalks.RegularStalk": {
+      "sha256": "f9ae23e903b4a67f4834023b217c88ee312b8515a5994f574b97eba7721b77dc",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Order",
+        "GaussianModel.Foundations.Motives.Reductions.Stalks.Completion",
+        "GaussianModel.Foundations.Motives.Reductions.Stalks.GrowingFamilies"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Stalks.Stalk": {
+      "sha256": "54e4e434efb288cd2016821f5ecfaf2de4fa5ae02e0c07862a9599b92c4e3127",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Defs",
+        "GaussianModel.Foundations.Motives.Reductions.Stalks.LaxMaps",
+        "GaussianModel.Foundations.Ultralimits.Quotient"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Stalks.TrivialValuation": {
+      "sha256": "c2643914762d04697584ce631cde5a9ec7d71c2511f4ff3f593cb12955a18a17",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Stalks.Completion",
+        "GaussianModel.Foundations.Motives.Reductions.Stalks.GrowingFamilies"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Symmetry": {
+      "sha256": "fb172750034250c83a1518e4eb6efa10e63c92ac9b80321959373e5c302e0efa",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Automorphisms",
+        "GaussianModel.Foundations.Motives.Reductions.ConstantMaps",
+        "GaussianModel.Foundations.Motives.Reductions.LocalVolume"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.Tower": {
+      "sha256": "9d9a41395b748c6a9c742b709ef4697259efcb90f5310eef242892eeb9638034",
+      "imports": [
+        "GaussianModel.Foundations.CurveSquare.Profile",
+        "GaussianModel.Foundations.Galois.CompactGroups.Main",
+        "GaussianModel.Foundations.Integers.Covers",
+        "GaussianModel.Foundations.Statement.Towers"
+      ]
+    },
+    "GaussianModel.Foundations.Motives.Reductions.TypicalPlaces": {
+      "sha256": "e44137860f3266c034f92973567c99888f6930f206d8b4e932f99b25c30a5aae",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Reductions.Liouville"
+      ]
+    },
+    "GaussianModel.Foundations.Places.Basic": {
+      "sha256": "39d8f53f16e1dfa3422abc04bcf757226d0112b346a3d2bffd8e9296d13653d7",
+      "imports": [
+        "GaussianModel.Foundations.Places.Length",
+        "GaussianModel.Foundations.Places.WordSheaves"
+      ]
+    },
+    "GaussianModel.Foundations.Places.Defs": {
+      "sha256": "4f04aca68bd699b7b7bd253cf28468a268c34b22d79fb73face15a5b319d182b",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Defs",
+        "GaussianModel.Foundations.Sites.Binomial",
+        "GaussianModel.Foundations.Sites.SortedChain"
+      ]
+    },
+    "GaussianModel.Foundations.Places.Length": {
+      "sha256": "088ca521f8b5aa38840015caaea895f627b9c7db6c519150194196ec6b7a8f29",
+      "imports": [
+        "GaussianModel.Foundations.Places.Tail"
+      ]
+    },
+    "GaussianModel.Foundations.Places.QuotientProducts": {
+      "sha256": "9b5b74009b04b2bf4f43cf7062e5882ef762f3ccd90c7665b055017040a10406",
+      "imports": [
+        "GaussianModel.Foundations.Places.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Places.Tail": {
+      "sha256": "70aa9514fc4bc2699e02d37c40955ae1be93e8b0205bd813180d16d5c81a5fb9",
+      "imports": [
+        "GaussianModel.Foundations.Places.Defs",
+        "GaussianModel.Foundations.Sheaves.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Places.Values": {
+      "sha256": "998c89c5abdb205883a6863ba2d1a6895d4ae2189be31349e94f30a22aaae172",
+      "imports": [
+        "GaussianModel.Foundations.Places.Basic",
+        "GaussianModel.Foundations.Sheaves.Reduction.Length",
+        "GaussianModel.Foundations.Sheaves.Reduction.TorsionSheaves"
+      ]
+    },
+    "GaussianModel.Foundations.Places.WordSheaves": {
+      "sha256": "2e965bd853c639b0eefd87067b3cec08af23411674b81fc7c81e984592b87b3f",
+      "imports": [
+        "GaussianModel.Foundations.Places.Defs",
+        "GaussianModel.Foundations.Sheaves.MonoidAction"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Basic": {
+      "sha256": "c63c74460eea22a4ecf82ea10f2d69fe06d7f00fc4425dae85aa274c8b9fac69",
+      "imports": [
+        "GaussianModel.Foundations.Classes.DirectSums",
+        "GaussianModel.Foundations.Sheaves.Defs",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Construction.Embeddings": {
+      "sha256": "b202058790dbb1630aac4b63d294a67aea33dc163163758f59b3e6cf726b11b8",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Construction.FormalImages"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Construction.EulerDegree": {
+      "sha256": "c861e57a53385576391a57ae0181e157c391c31a26107bef3c8705a52c30ff5b",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Presentations",
+        "GaussianModel.Foundations.Ultralimits.Henkin"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Construction.Existence": {
+      "sha256": "f79a90297ef6b7b88a95b8873f558c5338b64f20849fe61dccb1f6a2f31e14c7",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Construction.FormalImages"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Construction.FormalImages": {
+      "sha256": "2cc138282efb04aafbc3691ef696b85217062c0bc3e0ab603d8f56e2c6d02a45",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Construction.EulerDegree"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Construction.Tensor": {
+      "sha256": "f434fb4a2a934618a6263630fd28b750998c0bd6b21ffacd2daf63a36f5aacb7",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Supports"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Defs": {
+      "sha256": "ecd847e77623b8ddf619309230e8ffd143c8a4ff1f995609a44b08a701aee4e3",
+      "imports": [
+        "GaussianModel.Foundations.Classes.IntegerMatrices",
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.ExactTensor": {
+      "sha256": "be901117e053e73886e809b7c7acb80d24901c15e1487986ca7a92de067e4349",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Supports"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Main": {
+      "sha256": "bf29983420f86216b450791179d7ad15f61fd024e5fe1ab2bc39be8325049c13",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Construction.Embeddings",
+        "GaussianModel.Foundations.Sheaves.Construction.Existence",
+        "GaussianModel.Foundations.Sheaves.Construction.Tensor"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.MonoidAction": {
+      "sha256": "1769115b6992e322fb87caa639b3ab9fea24f63136c22b1db95ce0dcee6012d4",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.ExactTensor"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Presentations": {
+      "sha256": "54a50b51869fbeae0168fd2c8c803da9071df16c1c4634b12df0036b8db0d780",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Reduction.Defs": {
+      "sha256": "b14a6b5c763c9adccb316329f615bdc2ccb376c87fc430789ff15ddedff93f7b",
+      "imports": [
+        "GaussianModel.Foundations.Classes.GeneratedClasses",
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Reduction.Length": {
+      "sha256": "27716438e4760bad74c6807799f1b673b62cb9b0c60fdb78c8b63c4c67129baf",
+      "imports": [
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Reduction.Main": {
+      "sha256": "c8cd278dcf83b76f4bc8eb043f638333ae51af16adfdc9bbba3963a55ed8c0c9",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Reduction.Defs",
+        "GaussianModel.Foundations.Sheaves.Reduction.Specialisation",
+        "GaussianModel.Foundations.Sheaves.Reduction.TorsionSheaves",
+        "GaussianModel.Foundations.Sites.Supports",
+        "GaussianModel.Foundations.Ultralimits.Completeness",
+        "GaussianModel.Foundations.Ultralimits.SubquotientRank"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Reduction.Specialisation": {
+      "sha256": "6c3e67720bbd504ef2b3ed959c39014d8d910826f2d8467498f8adf4b2139270",
+      "imports": [
+        "GaussianModel.Foundations.Classes.LinearRelations"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Reduction.TorsionSheaves": {
+      "sha256": "c0a4a9a3097685f61ca8f35065171ee425d016c0ffc8ab080365bdac4786064f",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Basic",
+        "GaussianModel.Foundations.Sheaves.Reduction.Length"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Slopes.Basic": {
+      "sha256": "a86c41351791c25b6a6624f76ea30375e98e94e45f93431d1adf2bd0a903e788",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Basic",
+        "GaussianModel.Foundations.Slopes.RankDegreeLattice"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Slopes.Bundles": {
+      "sha256": "127bd795ef8d3eef133a64c014418388e56eafa1936b2cb4683f31c832d0c343",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Slopes.Steps",
+        "GaussianModel.Foundations.Sheaves.Supports",
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Slopes.Product": {
+      "sha256": "7240506c573e62643f50040b534a9a4253351264aa15d7cf0b753f84166e4cf9",
+      "imports": [
+        "GaussianModel.Foundations.Classes.DirectSums",
+        "GaussianModel.Foundations.Sheaves.MonoidAction",
+        "GaussianModel.Foundations.Sheaves.Slopes.Bundles",
+        "GaussianModel.Foundations.Slopes.TensorSlopes02"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Slopes.Steps": {
+      "sha256": "f90bfab28f879a3b4e613af263f6ee6be5120bfa781bf0924b21c3c6fd8c0bc3",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Presentations",
+        "GaussianModel.Foundations.Sheaves.Slopes.Basic",
+        "GaussianModel.Foundations.Slopes.Degree",
+        "GaussianModel.Foundations.Slopes.HarderNarasimhanSteps"
+      ]
+    },
+    "GaussianModel.Foundations.Sheaves.Supports": {
+      "sha256": "ee5a4a0ee5f6da0268d5dad8e5ef8fea9ad33d1392bfed0526fefd3898602549",
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Presentations",
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel.Foundations.Sites.Binomial": {
+      "sha256": "a55198b3d84aef6507ed4d2bc6b847283e8fb2f3b795235cc35f27b59ff40dc2",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Sites.Independence": {
+      "sha256": "8af0eaa853e364d65820b20648098e5f5bcb45ece3eb2bbc09b99747b2f85c83",
+      "imports": [
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.Sites.Product",
+        "GaussianModel.Foundations.Sites.Supports"
+      ]
+    },
+    "GaussianModel.Foundations.Sites.Packing": {
+      "sha256": "29140cd1b053fcbbb7e326ffce358f1b4a0d5aae7a654a5e1d86b979b9a7611b",
+      "imports": [
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel.Foundations.Sites.PermutationStableClasses": {
+      "sha256": "731b051f26929100c66fe5d598de5264ac4107271019ed1458a5c1bb45dfcfc7",
+      "imports": [
+        "GaussianModel.Foundations.Sites.Packing",
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel.Foundations.Sites.Product": {
+      "sha256": "0f5bbfd0896ee5137475cc7d64b955f39267cbf0f6829aceb55f8fa8702c69b3",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel.Foundations.Sites.SortedChain": {
+      "sha256": "33fa9e1eefbf09b6f41ced0b9850f580bdfeff432b102bea2644014b88509c65",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel.Foundations.Sites.Supports": {
+      "sha256": "85f6b0c5511942b8aaff4564f11d2e3f400c56248fc2b91e3774ffa3799356d6",
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+      ]
+    },
+    "GaussianModel.Foundations.Sites.Words": {
+      "sha256": "4d1ec6e8c7818968a6d9abf8d33cfe3c8d1e116a8bd35fdda8269aef6885f1e1",
+      "imports": [
+        "GaussianModel.Foundations.Sites.Binomial",
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Sites.SortedChain"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.ConvexAnalysis": {
+      "sha256": "ca1f9af74c2bd602dee80381f8c174d3a45b3015bb4496630c54a8e082690f3e",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Slopes.Degree": {
+      "sha256": "1b4212957dee0b0e6b5edbfb3122c6eeff0c4569e68f7a47a9d549a97f5a56b5",
+      "imports": [
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.HarderNarasimhanSteps": {
+      "sha256": "d36f89b018d997d9993f99d26c4084614f3ce2d1c1d6c71524a13f064f7aac26",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Lattice",
+        "GaussianModel.Foundations.Slopes.RankDegreeLattice"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.Height": {
+      "sha256": "6fd64a3901a58491f5fad88f8e8a61a48a90a778146d3084b286f443f76b0908",
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.Morphism": {
+      "sha256": "2c14af958726d8e09c7cdcb60e85b52c6bfa4a0416f3442e2d8e907385e17625",
+      "imports": [
+        "GaussianModel.Foundations.Classes.GraphMaps",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.MorphismSlopes": {
+      "sha256": "b20f466d338f9b5eeff1e15ee34264a13693f85958d2204d479f872e4c950b59",
+      "imports": [
+        "GaussianModel.Foundations.Slopes.Morphism",
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.RankDegreeLattice": {
+      "sha256": "63a7305bde7d564be97f81f842984b8fe31fcf74185263f090578aa266301554",
+      "imports": [
+        "GaussianModel.Foundations.Slopes.ConvexAnalysis"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.StepsUnderIsomorphisms": {
+      "sha256": "3de728fb2624d13458789224808aa1239c6b510499eb68cc26c7453de974ae81",
+      "imports": [
+        "GaussianModel.Foundations.Slopes.HarderNarasimhanSteps"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.SubquotientSlopes": {
+      "sha256": "8c398f7cf8f8e63f10b2fc977ff77b8f4c368c1c0aa086f363b0d35aa155cdfe",
+      "imports": [
+        "GaussianModel.Foundations.Slopes.TwistedSlopes"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.TensorSlopes": {
+      "sha256": "36ec988fc8f3eea7a5ba44859a5ee6dc53d0e094a87f87c084ef6e221bfa2d3f",
+      "imports": [
+        "GaussianModel.Foundations.Slopes.StepsUnderIsomorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.TensorSlopes02": {
+      "sha256": "ff31869e995fdb22e6641ba012bbac86ed91235dc30d918e13afdd022cb6f0a0",
+      "imports": [
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes",
+        "GaussianModel.Foundations.Slopes.TensorSlopes"
+      ]
+    },
+    "GaussianModel.Foundations.Slopes.TwistedSlopes": {
+      "sha256": "637ac53322cace7310cbc507a07923c4b112152b441710ff14060e17e9c3e773",
+      "imports": [
+        "GaussianModel.Foundations.Classes.DirectSums",
+        "GaussianModel.Foundations.Slopes.Degree",
+        "GaussianModel.Foundations.Slopes.StepsUnderIsomorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Statement.Codes": {
+      "sha256": "45d6867b7efd6c5e62ea725d1840e48e05b98f7ed93e516aa11258c952ca9c5d",
+      "imports": [
+        "GaussianModel.Foundations.Defs.Code",
+        "GaussianModel.Foundations.Galois.Defs",
+        "GaussianModel.Foundations.Places.Values",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel.Foundations.Statement.GaloisSystems": {
+      "sha256": "10d14ae9bdbc353f010bb88ca606cfb89f3e48b1c5104c26a555c27c8da61b0c",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Statement.HeckeRiemannHypothesis": {
+      "sha256": "45daf3ab2093571e1253bf7f35c72aed9e92ec25d2813dbb2e8fbe72fa5d29d9",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Statement.Towers": {
+      "sha256": "ae4b5bfdf111c4272a4b1e3de015aced7266cfdd52212f11a8adcb1b6341259b",
+      "imports": [
+        "GaussianModel.Foundations.CurveSquare.Defs",
+        "GaussianModel.Foundations.Statement.Codes",
+        "GaussianModel.Foundations.Statement.GaloisSystems"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.Basic": {
+      "sha256": "eb9a38d2ae78b8e01b12f055f70247515aa32d56aca70f6afe3b4fb775c5372a",
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.Completeness": {
+      "sha256": "16d805e7a0d3ba76005b0f58b949fde5ef5a44bc7ec3b4e3281ab3ab72c0011c",
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Defs",
+        "GaussianModel.Foundations.Ultralimits.Diagonal",
+        "GaussianModel.Foundations.Ultralimits.Quotient"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.Defs": {
+      "sha256": "a0411ac6aac24bb28639419cda9ad41079ae00a4052387339c67c30d3ddf3704",
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Product"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.Diagonal": {
+      "sha256": "189984787484c381657c341e3774c200c483b1acf0871fc6ab449213257e4d93",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Ultralimits.Henkin": {
+      "sha256": "b009ea77664a526aa1cc9f345e398118cf85041eca28aead80361731d57b3c94",
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.Product": {
+      "sha256": "83fb83034b3dd6bd0dbecff3071b56f627fb1015285c702ca099d2b5bb0d9213",
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.Quotient": {
+      "sha256": "60e0ca9dbb94acb2e14a4d1baeb9878cf69a864c54cba1b4ce8497489aaa7efa",
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Henkin"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.SiteAction": {
+      "sha256": "749894fd9308ef595ebb07d281a903648a781a2cceea52ea43701b6104a4db36",
+      "imports": [
+        "GaussianModel.Foundations.Sites.Supports",
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.Sites": {
+      "sha256": "ea843be243b742f11829a98327a7d1db29f90daac1d1f5859a0f6f8654d68739",
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Completeness",
+        "GaussianModel.Foundations.Ultralimits.SiteAction"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.Subquotient": {
+      "sha256": "513547d57bf390fb63628b1354a2ef7859d86d8f00aa35839202f1f3293a639d",
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel.Foundations.Ultralimits.SubquotientRank": {
+      "sha256": "873f528e020f75f5ec398414e87d1539cc8cd6578871b6292c9f1fcce29434b6",
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Subquotient"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.AnalyticHypotheses": {
+      "sha256": "1ba6ca25e8730c705026f1a324c3073660b482841f2bab3c70343272d5067f7d",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.Energy",
+        "GaussianModel.Foundations.Zeros.Statement"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.Energy": {
+      "sha256": "977f4f3b795250e2c812ae6146658cad571bcf2074d92bb5d09fa7956b1105af",
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.Chebotarev": {
+      "sha256": "8b2618a08056a4072207e6db2d0a2bb6f2e7e9b00eb6c9138827ea04ba260e69",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.TestFunctions",
+        "GaussianModel.Foundations.Zeros.RiemannZeta.PrimeCounting"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.ClassicalFactors": {
+      "sha256": "27e681a0fe817ce150de181565bb9bef7c41937ca6bd42cad1cfa74dcc66ca24",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.FactorLogarithms"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.ExplicitFormula": {
+      "sha256": "72900136cb2914af51af1479304e2cb1e06777356f72e7c54cf5b1a251b4dd6a",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.ExplicitFormula.Mollifiers",
+        "GaussianModel.Foundations.Zeros.Margin.PositiveTrace",
+        "GaussianModel.Foundations.Zeros.RiemannZeta.Polarization"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.FactorLogarithms": {
+      "sha256": "35c490670e3b1916944e22b305f4e72bb59034c4ee7e7c4d9d22d7dd0e5e9ada",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.Statement"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.IntegratedFormula": {
+      "sha256": "57d939c80f743f066163e297110e89a0fba7acd929fb5c9db02a397126b39450",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.FactorLogarithms",
+        "GaussianModel.Foundations.Zeros.EulerProduct.ProductOverZeros"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.LFunction": {
+      "sha256": "dc8fafdeedd16992f185724e598963eadfb12375049d9e973747acdc38c9f81b",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.OrderOne"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.Laplace": {
+      "sha256": "bdd3749d7797efddace7deb61ed1a1b0ec525e3f0a46d2eab7aa1b8630796048",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.RiemannZeta.ExplicitFormula",
+        "GaussianModel.Foundations.Zeros.RiemannZeta.PrimeCounting"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.LocalCoefficients": {
+      "sha256": "ac85397d8839c8365de5bda9bf7d0143fe10deb6462b1dc41747307df7e2d996",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.ExplicitFormula",
+        "GaussianModel.Foundations.Zeros.RiemannZeta.PrimeCounting"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.Main": {
+      "sha256": "cd040a6db2340709a662d7ab19d07320e54ecd08a0ee6fdb6c8ff6a8caa06a55",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.Chebotarev",
+        "GaussianModel.Foundations.Zeros.EulerProduct.LFunction",
+        "GaussianModel.Foundations.Zeros.EulerProduct.Laplace",
+        "GaussianModel.Foundations.Zeros.EulerProduct.LocalCoefficients",
+        "GaussianModel.Foundations.Zeros.EulerProduct.UnitaryEulerFactor"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.OrderOne": {
+      "sha256": "e5479a308c6c92819faef88543a9d8aa314c745d3c9ed4d7310597046f0c9b03",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.IntegratedFormula"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.ProductOverZeros": {
+      "sha256": "d4a1349eaceefb3dbaf20eea1a67488baae1c3865d6934a77a8fad055c6b94f3",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Zeros.EulerProduct.UnitaryEulerFactor": {
+      "sha256": "ba65aa513fb242e93798be708e2693b0c37d088ef75524e71ac092c316ae93d0",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.ClassicalFactors"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.ExplicitFormula.Mollifiers": {
+      "sha256": "2029813df38051f391002c61d299e99dbe0948f83c070dac9d0cf0a0e397f62c",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.FourierTransform",
+        "GaussianModel.Foundations.Zeros.TameProfiles"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.HarmonicAnalysis.CompleteReducibility": {
+      "sha256": "c3cbb157d35b0ef483730b2d9138ee31cd96b48e56c6f85a77ed32a16ff3db9f",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.SchurOrthogonality"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.HarmonicAnalysis.Convolution": {
+      "sha256": "3778ed16e78213dd60c566dc4b2747e8a2c5625431ab68acef9a8fb1fb011518",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.Energy"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.HarmonicAnalysis.FourierTransform": {
+      "sha256": "fa5de1b50fd27dd53234d919483feb7570971b1b1f76e09500a047807be43b61",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.Convolution",
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.SchurOrthogonality"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.HarmonicAnalysis.Haar": {
+      "sha256": "1dd1ade41884917779825bc6d89e4442102cd12c66861c8fb0006357de13785a",
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.HarmonicAnalysis.PeterWeyl": {
+      "sha256": "e2c127724efddb1d53fa44b1694765d5a962fdfee5a236f90842324391a54083",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.CompleteReducibility"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.HarmonicAnalysis.SchurOrthogonality": {
+      "sha256": "ed3c5c19cbafd63d500a6d5b0f2617bd5317800ffb0dc28650752704076b9968",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.AnalyticHypotheses",
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.Haar"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.HarmonicAnalysis.TestFunctions": {
+      "sha256": "e9b5017bb41ce747b73d395d5851703068b3292cac61c3f8ea20bcf809130574",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.FourierTransform",
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.PeterWeyl"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.Margin.PositiveTrace": {
+      "sha256": "3c0524f5f76b65c32e1348decfa706e26d9069a2d0ca0d7c5de6eae6636ed3be",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.TestFunctions",
+        "GaussianModel.Foundations.Zeros.ThetaDivisor.Defs"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.RiemannZeta.ExplicitFormula": {
+      "sha256": "8cb75a7e2a7235b8480ff920e2fa7ce64a305a9e590ff8ad428ac8898fba3601",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.RiemannZeta.ExponentialTestFunction"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.RiemannZeta.ExponentialTestFunction": {
+      "sha256": "6cf0259108101ddda3d520ae214cf5ce1a9f0083a1cf9ade6be2807c5ba4431f",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.IntegratedFormula",
+        "GaussianModel.Foundations.Zeros.RiemannZeta.Mertens"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.RiemannZeta.Mertens": {
+      "sha256": "1401c5270f1c55e6f37ff63505ae05f1df519dd9f2c35a41253e147d727a6a58",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.AnalyticHypotheses"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.RiemannZeta.Polarization": {
+      "sha256": "11176ebd688af1f0afe5f0eeea27109b2c841df07d590cf7853c55c293b1922c",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.Convolution"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.RiemannZeta.PrimeCounting": {
+      "sha256": "83d33cb120a3e6b169c80044ad9df6e63532d97cce8f5e2185ce49628c4124e6",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.RiemannZeta.ExponentialTestFunction"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.Statement": {
+      "sha256": "3ee20fea479776252459db25c9bbe6828750f8f75571260eacd2fc3c377c172f",
+      "imports": []
+    },
+    "GaussianModel.Foundations.Zeros.TameProfiles": {
+      "sha256": "adefd5339518b50d00c8f620a86d7b98e40574c97abd670a0acd8411cbac31b3",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.HarmonicAnalysis.Convolution"
+      ]
+    },
+    "GaussianModel.Foundations.Zeros.ThetaDivisor.Defs": {
+      "sha256": "7e1f57d3b4c64f5f8a6170b82b7ac56b14071aa65a0b90568fdf274a57805e82",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.AnalyticHypotheses"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.GL3.ConverseTheorem.Weights.NumberField.Places": {
+      "sha256": "560d50d9d487941bcbec777c425a8368534ec357d84e31e0af1f5a9f5cd977d1",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.GL3.ConverseTheorem.Weights.Statement"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.GL3.ConverseTheorem.Weights.Statement": {
+      "sha256": "85c5ea288c75361ca91f2df05e315bbaabebc9142236c6b22b6e41c9b3b522e0",
+      "imports": []
+    },
+    "Motives.AbelianVarieties.Model.Places": {
+      "sha256": "2b1e759032d42c2d884aaf07d5ddc092c2fe99fb00122822096fb603e1d417d8",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Averages.Main",
+        "GaussianModel.Foundations.Motives.Reductions.Reductions"
+      ]
+    },
+    "Motives.AbelianVarieties.Model.PrimeDivisors": {
+      "sha256": "ab50596f2c0487e232da0006a39b1fd9b8667176a46424c78b9d28f5173ccc4c",
+      "imports": [
+        "Motives.AbelianVarieties.Model.Places",
+        "Motives.AbelianVarieties.Model.PrimeMeasureSpace",
+        "Motives.AbelianVarieties.Shtukas.Galois.AlgebraicPrimes"
+      ]
+    },
+    "Motives.AbelianVarieties.Model.PrimeMeasureSpace": {
+      "sha256": "44b4e9c74ad4ffba1f70869ab7ae65c2d05d84ee06d2de0aea3988a5ebed49e4",
+      "imports": [
+        "Motives.AbelianVarieties.Shtukas.Galois.AlgebraicPrimes"
+      ]
+    },
+    "Motives.AbelianVarieties.Shtukas.Abelian.ReferenceVariety.ResidueFrobeniusFixedNumbers": {
+      "sha256": "be27fb9c465cbe9f64c94d55c03afeea8944f248a3c97a7ddc0d6ce7288a1ba7",
+      "imports": [
+        "Motives.AbelianVarieties.Shtukas.Galois.Frobenius"
+      ]
+    },
+    "Motives.AbelianVarieties.Shtukas.Galois.AlgebraicPrimes": {
+      "sha256": "4aa5d5a2ac2a665b69cfd6aabc7e41c120d8e145b239c654f65759a55b8d04de",
+      "imports": [
+        "Motives.AbelianVarieties.Shtukas.PrimesAndReadings.AlgebraicPrimes"
+      ]
+    },
+    "Motives.AbelianVarieties.Shtukas.Galois.Frobenius": {
+      "sha256": "7e5a4345fe973f0bdc97522e7ee6ed2285f4c161c7a58c12c6a57d9d74fe3e9d",
+      "imports": [
+        "Motives.AbelianVarieties.Shtukas.Galois.AlgebraicPrimes",
+        "Motives.AbelianVarieties.Weights.NumberField.GaloisGroup"
+      ]
+    },
+    "Motives.AbelianVarieties.Shtukas.PrimesAndReadings.AlgebraicPrimes": {
+      "sha256": "dddfe1dea55864fd3dc28f7cdd39af99a4cae04ccf1cf1383653e6529e985a0a",
+      "imports": []
+    },
+    "Motives.AbelianVarieties.Weights.NumberField.GaloisGroup": {
+      "sha256": "345f0d061b869067d22e95211d77cbcaf10a7d6dfb16ea43fd02f589389ea8a3",
+      "imports": [
+        "Motives.AbelianVarieties.Weights.NumberField.Places"
+      ]
+    },
+    "Motives.AbelianVarieties.Weights.NumberField.Places": {
+      "sha256": "48eb31270cf86704b0174047b5c7a71c7017a989a121a54914f93854fffc2e80",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.GL3.ConverseTheorem.Weights.NumberField.Places",
+        "Motives.Weights.Statement"
+      ]
+    },
+    "Motives.SquareRootCancellation.Statement": {
+      "sha256": "629d9f99f00d7fcc50deb1089e9077d5f2431600ede60c8304c95664158854cc",
+      "imports": []
+    },
+    "Motives.Weights.Statement": {
+      "sha256": "04ce8ec969ad5f1a811c980eb0b5dd84b9a81b608dd857ffe304ec09ed77fb1f",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.GL3.ConverseTheorem.Weights.Statement",
+        "Motives.SquareRootCancellation.Statement"
+      ]
+    }
+  }
+}

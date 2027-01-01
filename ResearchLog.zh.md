@@ -72,3 +72,7 @@ $$
 | 从初次返回的唯一处所推出惯性群已满 | 正次数覆盖测试与有限群计数仍必需 |
 
 原库的 [Base 存在性证明](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/BaseExistence/Main.lean#L12-L36) 在最后包装前保留了比公开的 [Tied 条件](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Model/BaseHypothesis.lean#L12-L17) 更强的中间数据。这给出一条证明某个共同构造满足首次返回条件的路线。即使这条路线通过，也不能把存在量词改成对每个 Base 成立。后续工作还需核对这个构造能否同时携带全局朗兰兹数据。
+
+## 第二轮 · 直接使用 Gaussian 源码
+
+[完整证明与核查](SourceBridge.zh.md)给出了第一批 37 条源码定理。改用绝对处所及逐点惯性谓词后，圆分特征、局部分解、Haar 推前、非正规域中分歧素理想的正性和从原库系数公式到单向测试已经接通。这里通过的是条件定理，仍须消去曲线的解析条件与支撑输入，并检验独立标记。
