@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Closed extensions, marked data and global groups
+
+[Closed extensions](ClosedExtensions.zh.md) compares two independently charted closed extensions of one Gaussian translation system, including Galois readouts and conjugacy at each place. A first realization of the final Langlands laws is still needed. The same note gives an absolute base with exact first returns at all primes, audits the hypothesis on independently marked zones and proves a categorical obstruction for models retaining specified ambient endomorphisms.
+
+[One group map for all fields](GlobalLabels.zh.md) upgrades the original central isogeny using a separation condition on one derived group. A twisted induction argument then gives one map preserving the time splitting and every applicable Attached predicate. The two source models still require independent verification of the correspondence and group inputs.
+
 ## Character comparisons and scalar heights
 
 [Characters](Characters.zh.md) proves recovery of represented spectra from degree-one traces and naturality on arbitrary open subgroups of the same absolute Galois group. For two data sets satisfying the separate representation correspondences from the original final interface, the positive character semirings agree, including restrictions, duals and exterior and symmetric powers. The correspondence still needs to be supplied on the two proposed geometric realizations.

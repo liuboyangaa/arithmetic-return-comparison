@@ -87,3 +87,9 @@ Kummer 标记是正文 1.3 的另行论证。它使用有限扩张、剩余域�
 * [LanglandsGroupTheory 的绝对性、Frobenius 与态射](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/LanglandsGroup/Defs.lean)、[素处标记](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/LanglandsGroup/PrimeLabels/Defs.lean)。
 * [最终 Datum、Unr、Attached 和 Laws](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Reciprocity/LocalLanglands/Compatibility/Interface.lean#L14-L92)。
 * [原始 Mx 及其 D² 大小条件](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Model/UltraMatrices.lean)、[Zones 和 Selects](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Model/PrimeDivisors.lean#L61-L105)。
+
+## 闭扩张与中心同源
+
+* [算子环的 CField 及常数部分](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/Foundations/ValuedField.lean)、[p 进 Weil 群](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/Statement/WeilGroup.lean)。
+* [中心同源核的原始定义](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/LanglandsGroupIsogeny/Statement.lean)、[群唯一性接口](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/LanglandsGroupUniqueness/Statement.lean)。
+* [群与数域覆盖的接口](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/LanglandsGroupCovers/Statement.lean) 和 [Tensor X 的固定 Weil 投影](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex#L406-L472) 用于核查适用条件。

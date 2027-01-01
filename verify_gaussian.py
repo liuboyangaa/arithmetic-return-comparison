@@ -69,6 +69,10 @@ def compile_original(name):
     obj.parent.mkdir(parents=True, exist_ok=True)
     command = ["lean", "-j2", "-DautoImplicit=false", "-Dlinter.all=false",
                "-o", str(obj), str(relative(name, ".lean"))]
+    if name.startswith("Motives.AbelianVarieties.BaseExistence."):
+        # Use the s8_L1 inference depth specified in the pinned lakefile.
+        command[1:4] = ["-j2", "-DautoImplicit=false", "-Dlinter.unusedSectionVars=false",
+                        "-DmaxSynthPendingDepth=3"]
     subprocess.run(command, cwd=source, env=env, check=True)
 
 
@@ -99,12 +103,17 @@ names = re.findall(r"(?m)^import (Gaussian\.\w+)$", audit)
 targets = re.findall(r"(?m)^#print axioms (\S+)$", audit)
 check(names == lock["comparison"], "Module list differs from the source manifest")
 check(targets and len(set(targets)) == len(targets), "Missing or duplicate audit declarations")
+check(len({n.casefold() for n in names}) == len(names), "Duplicate module name")
+seen = set()
 decls = []
 for n in names + ["Gaussian.Audit"]:
     f = relative(n, ".lean")
     body = f.read_text(encoding="utf-8-sig")
     check(not re.search(r"\b(sorry|admit|axiom|unsafe|native_decide|sorryAx|extern|opaque)\b", body),
           "Forbidden proof shortcut in " + n)
+    imports = set(re.findall(r"(?m)^import (Gaussian\.\w+)$", body))
+    check(imports <= seen, "Out of order or cyclic imports in " + n)
+    seen.add(n)
     ns = []
     for line in body.splitlines():
         words = line.split()

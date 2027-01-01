@@ -197,6 +197,123 @@ import Gaussian.ReadingsOrder
 import Gaussian.HeightCriterion
 import Gaussian.IntrinsicGap
 import Gaussian.ExactPrice
+import Gaussian.ClosureMaps
+import Gaussian.ClosureTopology
+import Gaussian.ClosureIso
+import Gaussian.ClosureFunctor
+import Gaussian.ClosureLocal
+import Gaussian.ClosureLevels
+import Gaussian.ClosureGround
+import Gaussian.LocalCoordinates
+import Gaussian.ClosureEmbeddings
+import Gaussian.ClosurePeriods
+import Gaussian.ClosureTime
+import Gaussian.ClosureStabilisers
+import Gaussian.ClosureProper
+import Gaussian.ClosureFactors
+import Gaussian.ClosureTraces
+import Gaussian.ClosureEquation
+import Gaussian.ClosureComparison
+import Gaussian.ClosureLabels
+import Gaussian.Reparametrize
+import Gaussian.LocalChange
+import Gaussian.WeilAutomorphisms
+import Gaussian.LocalSigns
+import Gaussian.CircleSign
+import Gaussian.SpinAxis
+import Gaussian.SpinInner
+import Gaussian.IntrinsicRotation
+import Gaussian.LocalModelChange
+import Gaussian.ProductNormalization
+import Gaussian.NoSign
+import Gaussian.HatScale
+import Gaussian.GermChange
+import Gaussian.ScaleCover
+import Gaussian.ShiftTower
+import Gaussian.AllModels
+import Gaussian.PinLift
+import Gaussian.AllFinite
+import Gaussian.AllReal
+import Gaussian.PadicConjugator
+import Gaussian.CompactImplement
+import Gaussian.CancelWeil
+import Gaussian.ArithmeticCharts
+import Gaussian.NumberLevel
+import Gaussian.LocalPointwise
+import Gaussian.LevelTests
+import Gaussian.LevelSetting
+import Gaussian.PairedLevel
+import Gaussian.ReadoutUnique
+import Gaussian.ChartIndependence
+import Gaussian.AlignReadout
+import Gaussian.PointedComparison
+import Gaussian.SignedWeil
+import Gaussian.DecodeWeil
+import Gaussian.RealGenerators
+import Gaussian.ArchReadout
+import Gaussian.RealizeDatum
+import Gaussian.GeometryFrames
+import Gaussian.Similar
+import Gaussian.FramePrimes
+import Gaussian.ReverseCharts
+import Gaussian.LocalTransport
+import Gaussian.PullDatum
+import Gaussian.PullFactors
+import Gaussian.LawsTransport
+import Gaussian.SeparatingForm
+import Gaussian.DistinguishInfinity
+import Gaussian.ForcedOrientation
+import Gaussian.ExactOrientation
+import Gaussian.TwoOrientations
+import Gaussian.UniqueOrientation
+import Gaussian.SourceLayers
+import Gaussian.AbsoluteExact
+import Gaussian.IdealCut
+import Gaussian.PriceOfFits
+import Gaussian.PackedAction
+import Gaussian.SlotMatrices
+import Gaussian.PackedPair
+import Gaussian.DiagonalAction
+import Gaussian.FreshOperators
+import Gaussian.AwayActions
+import Gaussian.KeepFlags
+import Gaussian.UnitTest
+import Gaussian.AmbientObstruction
+import Gaussian.CompareFrames
+import Gaussian.CanonicalDatum
+import Gaussian.OverData
+import Gaussian.OneSuffices
+import Gaussian.CentralCut
+import Gaussian.MaximalCut
+import Gaussian.AdjointCut
+import Gaussian.CentralTest
+import Gaussian.Subdirect
+import Gaussian.CancelKernel
+import Gaussian.KeepCofinite
+import Gaussian.Adapted
+import Gaussian.OriginalLift
+import Gaussian.RankOneTwists
+import Gaussian.KummerTwists
+import Gaussian.ClipTwists
+import Gaussian.DetectSheet
+import Gaussian.IsolateTerm
+import Gaussian.DetectFunction
+import Gaussian.FiniteInduction
+import Gaussian.ActualSheets
+import Gaussian.TotalCharacter
+import Gaussian.RationalRead
+import Gaussian.PulledCharacters
+import Gaussian.ReturnWeights
+import Gaussian.AllFields
+import Gaussian.RationalCollapse
+import Gaussian.Clock
+import Gaussian.SupplyTime
+import Gaussian.KeepsRational
+import Gaussian.PullOnFields
+import Gaussian.SameAutomorphic
+import Gaussian.SimultaneousFields
+import Gaussian.ForgetsTime
+import Gaussian.FromModulus
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -1101,3 +1218,275 @@ import Gaussian.ExactPrice
 #print axioms ReturnComparison.Gaussian.Scalars.unstable_gap
 #print axioms ReturnComparison.Gaussian.Scalars.readings_split
 #print axioms ReturnComparison.Gaussian.Scalars.exact_price
+#print axioms ReturnComparison.Gaussian.ClosureComparison.lift_field
+#print axioms ReturnComparison.Gaussian.ClosureComparison.onto_field
+#print axioms ReturnComparison.Gaussian.ClosureComparison.lifts
+#print axioms ReturnComparison.Gaussian.ClosureComparison.induced
+#print axioms ReturnComparison.Gaussian.ClosureComparison.observation
+#print axioms ReturnComparison.Gaussian.ClosureComparison.induced_continuous
+#print axioms ReturnComparison.Gaussian.ClosureComparison.inverse_field
+#print axioms ReturnComparison.Gaussian.ClosureComparison.unique_transport
+#print axioms ReturnComparison.Gaussian.ClosureComparison.comparison
+#print axioms ReturnComparison.Gaussian.ClosureComparison.canonical_outer
+#print axioms ReturnComparison.Gaussian.ClosureComparison.trans
+#print axioms ReturnComparison.Gaussian.ClosureComparison.compare_local
+#print axioms ReturnComparison.Gaussian.ClosureComparison.simultaneous_levels
+#print axioms ReturnComparison.Gaussian.ClosureComparison.base_ground
+#print axioms ReturnComparison.Gaussian.ClosureComparison.base_closure
+#print axioms ReturnComparison.Gaussian.ClosureComparison.coordinates
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.choices
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.local_infinite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.local_finite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.faithful
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.orbit_image
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.orbit_large
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.specified
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.periodic
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.orbit_time
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.orbit_infinite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.orbit_finite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.orbit_iff
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.unique_label
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.stabilisers
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.time_at
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.proper_at
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.closed_images
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.time_degree
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.positive_degree
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.degree_one
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.factors_exist
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.trace_at
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.trace_finite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.trace_infinite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.equation
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.decomposes
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.strict
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.independent
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.simultaneous
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.relabel_image
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.zero_conjugates
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.label_infinite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.label_finite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.reparametrize
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.real_change
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.finite_change
+#print axioms ReturnComparison.Gaussian.LocalRigidity.weil_disconnected
+#print axioms ReturnComparison.Gaussian.LocalRigidity.trivial_on_spin
+#print axioms ReturnComparison.Gaussian.LocalRigidity.factors
+#print axioms ReturnComparison.Gaussian.LocalRigidity.sign_twist
+#print axioms ReturnComparison.Gaussian.LocalRigidity.normal_form
+#print axioms ReturnComparison.Gaussian.LocalRigidity.of_sign
+#print axioms ReturnComparison.Gaussian.LocalRigidity.circle_exponent
+#print axioms ReturnComparison.Gaussian.LocalRigidity.spin_minus
+#print axioms ReturnComparison.Gaussian.LocalRigidity.axis
+#print axioms ReturnComparison.Gaussian.LocalRigidity.circle_action
+#print axioms ReturnComparison.Gaussian.LocalRigidity.circle_real
+#print axioms ReturnComparison.Gaussian.LocalRigidity.spin_inner
+#print axioms ReturnComparison.Gaussian.LocalRigidity.classify
+#print axioms ReturnComparison.Gaussian.ClosureComparison.local_tower
+#print axioms ReturnComparison.Gaussian.ClosureComparison.intrinsic_rotation
+#print axioms ReturnComparison.Gaussian.ClosureComparison.scaled_iso
+#print axioms ReturnComparison.Gaussian.ClosureComparison.model_change
+#print axioms ReturnComparison.Gaussian.ClosureComparison.product_form
+#print axioms ReturnComparison.Gaussian.ClosureComparison.absorb
+#print axioms ReturnComparison.Gaussian.ClosureComparison.no_sign
+#print axioms ReturnComparison.Gaussian.ClosureComparison.hat_near
+#print axioms ReturnComparison.Gaussian.ClosureComparison.germ_shift
+#print axioms ReturnComparison.Gaussian.ClosureComparison.germ_change
+#print axioms ReturnComparison.Gaussian.ClosureComparison.transfer_cover
+#print axioms ReturnComparison.Gaussian.ClosureComparison.move_tower
+#print axioms ReturnComparison.Gaussian.ClosureComparison.change_all
+#print axioms ReturnComparison.Gaussian.ClosureComparison.pin_lift
+#print axioms ReturnComparison.Gaussian.ClosureComparison.all_finite
+#print axioms ReturnComparison.Gaussian.ClosureComparison.real_factor
+#print axioms ReturnComparison.Gaussian.ClosureComparison.all_real
+#print axioms ReturnComparison.Gaussian.ClosureComparison.arithmetic_conjugator
+#print axioms ReturnComparison.Gaussian.ClosureComparison.implements_closed
+#print axioms ReturnComparison.Gaussian.ClosureComparison.implement_all
+#print axioms ReturnComparison.Gaussian.ClosureComparison.cancel_arithmetic
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.normalize
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.arithmetic_charts
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.number_level
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.reads_of_level
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.real_pointwise
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.finite_pointwise
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.degree_frob
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.level_tests
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.tests_at_quotient
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.tests_large
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.common_level
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.time_trivial
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.paired_level
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.readout_unique
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.transfer_readout
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.readout_exists
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.normalized_comparison
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.readout_onto
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.adjust
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.pointed
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.every_transport
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.all_diagrams
+#print axioms ReturnComparison.Gaussian.Realization.positive_deg
+#print axioms ReturnComparison.Gaussian.Realization.inv_deg
+#print axioms ReturnComparison.Gaussian.Realization.signed_degree
+#print axioms ReturnComparison.Gaussian.Realization.res_inj
+#print axioms ReturnComparison.Gaussian.Realization.decode_res
+#print axioms ReturnComparison.Gaussian.Realization.decodes
+#print axioms ReturnComparison.Gaussian.Realization.decode_mul
+#print axioms ReturnComparison.Gaussian.Realization.finite_control
+#print axioms ReturnComparison.Gaussian.Realization.complex_value
+#print axioms ReturnComparison.Gaussian.Realization.complex_cont
+#print axioms ReturnComparison.Gaussian.Realization.j_value
+#print axioms ReturnComparison.Gaussian.Realization.j_sq
+#print axioms ReturnComparison.Gaussian.Realization.j_conj
+#print axioms ReturnComparison.Gaussian.Realization.on_complex
+#print axioms ReturnComparison.Gaussian.Realization.real_cases
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.arch_witness
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.arch_trivial
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.arch_conj
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.frames
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.framed_closure
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.oriented
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.field
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.weil
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.at_weil
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.adjust
+#print axioms ReturnComparison.Gaussian.Realization.Relates.padic
+#print axioms ReturnComparison.Gaussian.Realization.Relates.mark
+#print axioms ReturnComparison.Gaussian.Realization.Relates.prime
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.oriented_symm
+#print axioms ReturnComparison.Gaussian.Realization.Relates.invariant_decode
+#print axioms ReturnComparison.Gaussian.Realization.Relates.local_eq
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.rep
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.unr
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.attached
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.rep_iff
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.unr_iff
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.attached_iff
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.factor
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.signs
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.laws
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.laws_iff
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.langlands_iff
+#print axioms ReturnComparison.Gaussian.Parameters.sep_form
+#print axioms ReturnComparison.Gaussian.Parameters.distinguish
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.forced
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.criterion
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.alignment
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.exact_criterion
+#print axioms ReturnComparison.Gaussian.Parameters.conjugate_ne
+#print axioms ReturnComparison.Gaussian.Parameters.either_orientation
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.target_law
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.correct
+#print axioms ReturnComparison.Gaussian.Parameters.Similar.unique_orientation
+#print axioms ReturnComparison.Gaussian.Construction.from_layers
+#print axioms ReturnComparison.Gaussian.Construction.exact_all
+#print axioms ReturnComparison.Gaussian.Construction.exact_base
+#print axioms ReturnComparison.Gaussian.Construction.absolute_exact
+#print axioms ReturnComparison.Gaussian.Construction.clopen_fibre
+#print axioms ReturnComparison.Gaussian.Construction.lies_over
+#print axioms ReturnComparison.Gaussian.Construction.ideal_cut
+#print axioms ReturnComparison.Gaussian.Construction.recovered_ideal
+#print axioms ReturnComparison.Gaussian.Construction.recovered_part
+#print axioms ReturnComparison.Gaussian.Construction.fits_iff
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.packed_action
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.first_acts
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.switch_acts
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.mat_rotation
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.packed_pair
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.diagonal_apply
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.diagonal_integral
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.diagonal_preserves
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.neutral_pair
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.bracket_diagonal
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.away
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.block
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.HasBlock.map
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.HasBlock.not_comm
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.scalars
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.no_full
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.universal
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.any_interval
+#print axioms ReturnComparison.Gaussian.MatrixObstruction.no_equivalence
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.Presents.reads
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.compare_frames
+#print axioms ReturnComparison.Gaussian.Realization.res_eq
+#print axioms ReturnComparison.Gaussian.Realization.datum_eq
+#print axioms ReturnComparison.Gaussian.Realization.over_iff
+#print axioms ReturnComparison.Gaussian.Realization.unique_datum
+#print axioms ReturnComparison.Gaussian.ClosureComparison.Coordinates.one_suffices
+#print axioms ReturnComparison.Gaussian.CentralKernel.cut_mem
+#print axioms ReturnComparison.Gaussian.CentralKernel.cut_closed
+#print axioms ReturnComparison.Gaussian.CentralKernel.cut_lt
+#print axioms ReturnComparison.Gaussian.CentralKernel.maximal_cut
+#print axioms ReturnComparison.Gaussian.CentralKernel.fibre
+#print axioms ReturnComparison.Gaussian.CentralKernel.vanish
+#print axioms ReturnComparison.Gaussian.CentralKernel.test
+#print axioms ReturnComparison.Gaussian.CentralKernel.kernel_bot
+#print axioms ReturnComparison.Gaussian.CentralKernel.subdirect
+#print axioms ReturnComparison.Gaussian.CentralKernel.product
+#print axioms ReturnComparison.Gaussian.CentralKernel.cancel
+#print axioms ReturnComparison.Gaussian.CentralKernel.down_equiv
+#print axioms ReturnComparison.Gaussian.CentralKernel.push_keeps
+#print axioms ReturnComparison.Gaussian.CentralKernel.adapted_iff
+#print axioms ReturnComparison.Gaussian.CentralKernel.lift
+#print axioms ReturnComparison.Gaussian.Twisted.positive_iff
+#print axioms ReturnComparison.Gaussian.Twisted.Line.factor
+#print axioms ReturnComparison.Gaussian.Twisted.Line.mul
+#print axioms ReturnComparison.Gaussian.Twisted.Line.norm
+#print axioms ReturnComparison.Gaussian.Twisted.Line.conj
+#print axioms ReturnComparison.Gaussian.Twisted.small
+#print axioms ReturnComparison.Gaussian.Twisted.clipped_on
+#print axioms ReturnComparison.Gaussian.Twisted.Line.bound
+#print axioms ReturnComparison.Gaussian.Twisted.Line.translate
+#print axioms ReturnComparison.Gaussian.Twisted.Line.pull
+#print axioms ReturnComparison.Gaussian.Twisted.out_iff
+#print axioms ReturnComparison.Gaussian.Twisted.detects
+#print axioms ReturnComparison.Gaussian.Twisted.one_term
+#print axioms ReturnComparison.Gaussian.Twisted.branch_mul
+#print axioms ReturnComparison.Gaussian.Twisted.estimate
+#print axioms ReturnComparison.Gaussian.Twisted.detected
+#print axioms ReturnComparison.Gaussian.Twisted.finite_induction
+#print axioms ReturnComparison.Gaussian.Parameters.base_mem
+#print axioms ReturnComparison.Gaussian.Parameters.fixing_open
+#print axioms ReturnComparison.Gaussian.Parameters.at_field
+#print axioms ReturnComparison.Gaussian.Parameters.field_open
+#print axioms ReturnComparison.Gaussian.Parameters.finite_sheets
+#print axioms ReturnComparison.Gaussian.Twisted.total_repr
+#print axioms ReturnComparison.Gaussian.Twisted.character_continuous
+#print axioms ReturnComparison.Gaussian.Parameters.restriction_positive
+#print axioms ReturnComparison.Gaussian.Parameters.rational_separation
+#print axioms ReturnComparison.Gaussian.Parameters.rational_bridge
+#print axioms ReturnComparison.Gaussian.Parameters.zero_char
+#print axioms ReturnComparison.Gaussian.Parameters.zero_off
+#print axioms ReturnComparison.Gaussian.Parameters.lies_iff
+#print axioms ReturnComparison.Gaussian.Parameters.pulled_char
+#print axioms ReturnComparison.Gaussian.Parameters.continuous_zero
+#print axioms ReturnComparison.Gaussian.Parameters.rational_returns
+#print axioms ReturnComparison.Gaussian.Parameters.pulled_weight
+#print axioms ReturnComparison.Gaussian.Parameters.weighted_transfer
+#print axioms ReturnComparison.Gaussian.Parameters.all_fields
+#print axioms ReturnComparison.Gaussian.Parameters.rational_norm
+#print axioms ReturnComparison.Gaussian.Parameters.first_test
+#print axioms ReturnComparison.Gaussian.Parameters.first_degree
+#print axioms ReturnComparison.Gaussian.Parameters.collapse
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.onto
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.open_map
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.first
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.lifted
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.over_gal
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.conj
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.tr_eq
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.first_conj
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.rational
+#print axioms ReturnComparison.Gaussian.Parameters.RationalComparison.rep
+#print axioms ReturnComparison.Gaussian.Parameters.RationalComparison.rep_iff
+#print axioms ReturnComparison.Gaussian.Parameters.RationalComparison.on_fields
+#print axioms ReturnComparison.Gaussian.Parameters.RationalComparison.all_unr
+#print axioms ReturnComparison.Gaussian.Parameters.RationalComparison.same_attached
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.of_keeps
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.simultaneous
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.forgets_time
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.forgets_first
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.from_modulus
+#print axioms ReturnComparison.Gaussian.Parameters.Clock.forced_readout
