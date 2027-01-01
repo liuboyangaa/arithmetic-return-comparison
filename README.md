@@ -1,6 +1,6 @@
 # Arithmetic return comparison
 
-[中文证明与五阶段结论](Comparison.zh.md) · [原文依据](Sources.md) · [Verification record](Verification.md)
+[中文证明与五阶段结论](Comparison.zh.md) · [研究续记与反向核查](ResearchLog.zh.md) · [原文依据](Sources.md) · [Verification record](Verification.md)
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** The two upstream theories are not imported into Lean.
 
@@ -9,20 +9,26 @@ A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://gith
 Fix an algebraic closure of the rationals, a prime $p$, arithmetic Frobenius and the time coordinate $\log p$. Given the source results listed in [Sources.md](Sources.md), for almost every Gaussian place with respect to its curve weight at $p$ there is a unique prolongation $w$ such that the image of its stabilizer under time and Galois is
 
 $$
-\{(j\log p,\sigma): j\in\mathbf Z,\ \sigma\in\Gamma_w,\ r_w(\sigma)=j\}.
+\lbrace (j\log p,\sigma): j\in\mathbf Z,\ \sigma\in\Gamma_w,\ r_w(\sigma)=j\rbrace .
 $$
 
 Here $r_w$ is the residue exponent in the profinite completion of the integers. This is also the image at every tensor-curve point marked by $w$. Dividing each orbit by the kernel of its motion projection gives a unique pointed equivariant homeomorphism. The equality precedes passage to finite covers. It gives simultaneous inertia actions, the arithmetic Frobenius on their orbits and the labelled arrows of every finite sheet system, including ramified and non-normal covers.
 
 To reconstruct the subgroup we use permutation traces and cyclotomic characters, separate different prolongations by Kummer characters after taking powers into their domain, then apply a finite conjugacy-cover argument. An independent mark specified only modulo the **normal closure** of all inertia groups is determined up to the orbit of that closure. The paper proves this precision is sharp for that test.
 
+## An independently selected place
+
+[Disjoint.lean](Disjoint.lean) proves that a nonidentity Galois element cannot preserve two inequivalent nontrivial absolute values on an algebraic closure of the rationals. A direct proof interpolates monic polynomials and uses the count of distinct roots. This classical separation statement also applies to nonidentity inertia elements.
+
+[Anchored.lean](Anchored.lean) proves a second reconstruction theorem. Given first-slice containment at the chosen mark, it needs only one direction of the open-subgroup tests at one positive multiple of each finite observation's order. The local clock and conjugator properties refer only to the reference group. No Kummer marker family appears in this route. [The research log](ResearchLog.zh.md) details the proof, dependencies and limits of the reduction.
+
 ## Rigidity of natural maps
 
 Keep only the functor $A\mapsto I_w\backslash A$ on finite continuous Galois sets and all equivariant maps. In [Theorem A′, Section 2.3](Comparison.zh.md) we classify **all** natural transformations between two such functors.
 
 $$
-\operatorname{Nat}(I_w\backslash -, I_v\backslash -)
-\simeq I_v\backslash\{a\in\Gamma : aw=v\}.
+\mathrm{Nat}(I_w\backslash -, I_v\backslash -)
+\simeq I_v\backslash\lbrace a\in\Gamma : aw=v\rbrace .
 $$
 
 Even without assuming invertibility or Frobenius compatibility, every such map is an isomorphism and intertwines Frobenius. There are no maps across distinct rational primes. The automorphism group is the profinite completion of the integers. A common integer power of Frobenius suffices on any prescribed finite list of covers.
@@ -62,6 +68,8 @@ Python 3.10 or newer is sufficient. The first command may use substantial disk s
 | [Profiles](Profiles.lean) | `profileIso` and its uniqueness, composition and rank laws |
 | [Slopes](Slopes.lean) | All widths versus nonnegative widths, with a sharp counterexample |
 | [Spectral](Spectral.lean) | `match_waves`, `regular_and_cost`, `modification_pairing` and polarization |
+| [Disjoint](Disjoint.lean) | Two independent absolute values and normalized-place uniqueness |
+| [Anchored](Anchored.lean) | One-sided cofinal tests and recovery at an exact independent mark |
 | [Audit](Audit.lean) | Explicit axiom queries for every theorem |
 
 The main analytic inputs are the [Gaussian positive-time formula](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Zeros/EulerProduct/ExplicitFormula.lean#L104-L122) and the [tensor-curve wave formula](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L17607-L17618). The text explains the deduction of the Lean hypotheses from these statements. This independent comparison makes no claim of endorsement by either source.

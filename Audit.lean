@@ -11,6 +11,8 @@ import Windows
 import Profiles
 import Slopes
 import Spectral
+import Disjoint
+import Anchored
 
 /-! Dependency audit for every theorem in this package. -/
 
@@ -151,3 +153,14 @@ import Spectral
 #print axioms ReturnComparison.regular_and_cost
 #print axioms ReturnComparison.modification_pairing
 #print axioms ReturnComparison.norm_transpose
+#print axioms ReturnComparison.TwoPlaces.root_near
+#print axioms ReturnComparison.TwoPlaces.separated
+#print axioms ReturnComparison.TwoPlaces.all_roots_fixed
+#print axioms ReturnComparison.TwoPlaces.fixed_separator
+#print axioms ReturnComparison.TwoPlaces.fixed_parameters
+#print axioms ReturnComparison.TwoPlaces.perturb
+#print axioms ReturnComparison.TwoPlaces.disjoint
+#print axioms ReturnComparison.TwoPlaces.normalized
+#print axioms ReturnComparison.cofinal_full_level
+#print axioms ReturnComparison.recover_selected
+#print axioms ReturnComparison.selected_comparison

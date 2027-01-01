@@ -14,12 +14,12 @@
 
 ## 1. 共同观测与定理 A
 
-令 $\Gamma=\operatorname{Gal}(\overline{\mathbf Q}/\mathbf Q)$，$P=\mathbf R\times\Gamma$。取 $T_p=\log p$。在 $p$ 的延拓 $w$ 处，写 $\Gamma_w$ 为分解群，$I_w$ 为惯性群，$r_w:\Gamma_w\to\widehat{\mathbf Z}$ 为剩余作用，令 $x\mapsto x^p$ 对应 $1$。定义
+令 $\Gamma=\mathrm{Gal}(\overline{\mathbf Q}/\mathbf Q)$，$P=\mathbf R\times\Gamma$。取 $T_p=\log p$。在 $p$ 的延拓 $w$ 处，写 $\Gamma_w$ 为分解群，$I_w$ 为惯性群，$r_w:\Gamma_w\to\widehat{\mathbf Z}$ 为剩余作用，令 $x\mapsto x^p$ 对应 $1$。定义
 
 $$
 S_w(j)=r_w^{-1}(j),\qquad
-S_w=\{(j,g):g\in S_w(j)\}\leq\mathbf Z\times\Gamma,\qquad
-\widetilde S_w=\{(jT_p,g):(j,g)\in S_w\}.
+S_w=\lbrace (j,g):g\in S_w(j)\rbrace \leq\mathbf Z\times\Gamma,\qquad
+\widetilde S_w=\lbrace (jT_p,g):(j,g)\in S_w\rbrace .
 $$
 
 $j$ 是整数，取逆给出负次数。若 $F\in S_w(1)$，则 $S_w(j)=F^jI_w=I_wF^j$。这里的 $\widetilde S_w$ 是一个闭子群，尽管整数在剩余群中稠密，时间坐标使各片分离。
@@ -27,8 +27,8 @@ $j$ 是整数，取逆给出负次数。若 $F\in S_w(1)$，则 $S_w(j)=F^jI_w=I
 G 端取满足 `Matches γ c` 的曲线 $c$ 和满射 $\gamma$。明确的记录实例是任意 `AbelianMotives.Base` 的 `B.R.curve` 和 `B.E.galois`，使用 `B.tied.isMatch`、`B.tied.surjective`。取原文的图、交叉、算术及零点公式定理。使用曲线本身的概率测度
 
 $$
-d\mu_p(v)=\operatorname{ord}_{c,p}(v)\,d\mathrm{vol}(v),\qquad
-\operatorname{ord}_{c,p}(v)=\kappa_v(\mathrm{pos}^{-1}(T_p))/T_p .
+d\mu_p(v)=\mathrm{ord}_{c,p}(v)\,d\mathrm{vol}(v),\qquad
+\mathrm{ord}_{c,p}(v)=\kappa_v(\mathrm{pos}^{-1}(T_p))/T_p .
 $$
 
 这里 $\kappa_v$ 是局部交叉测度，$\kappa$ 是它对体积的积分。`integral_ord` 给出归一化。特别地，不把 `Zones.primes` 的测度在 $p=2,3$ 处也当成这个测度。T 端取卷 I 的标记算术张量曲线。
@@ -53,14 +53,14 @@ $$
 
 流群有中心实截面和紧的零时间核。实截面进入全不连通的 $\Gamma$ 后平凡。于是 $\gamma$ 在紧核上满射。紧群到 Hausdorff 群的连续满同态是商映射且开，和时间直积后 $q_i$ 仍然如此。时间纤维紧，稳定子闭。G 端 `ae_over` 给出 $H_G$ 的实周期群精确为 $T_p\mathbf Z$，并给出局部支撑性质。仅有 `Arithmetic.primes` 的整除关系不足以替代这一步。T 端卷 I `thm:points` 给出全部整数片及选点满射。
 
-写 $D=\{(j,g):(jT_p,g)\in q_G(H_G)\}$，$X_j=D(j)$。固定任意参考点 $w_0\mid p$，写 $Y_j=S_{w_0}(j)$。对 $j>0$ 取总测度的片 $\nu_j=\kappa|_{\mathrm{pos}=jT_p}$，总质量是 $T_p$。用到两个方向不同的支撑事实。
+写 $D=\lbrace (j,g):(jT_p,g)\in q_G(H_G)\rbrace $，$X_j=D(j)$。固定任意参考点 $w_0\mid p$，写 $Y_j=S_{w_0}(j)$。对 $j>0$ 取总测度的片 $\nu_j=\kappa|_{\mathrm{pos}=jT_p}$，总质量是 $T_p$。用到两个方向不同的支撑事实。
 
-* $X_j\subseteq\gamma(\operatorname{supp}\nu_j)$。对总测度的定义应用测度核的几乎处处性质，对可数个 $p,j$ 一起取满测集。于是对几乎每个 $v$，$\kappa_v$ 在该时间片上几乎处处落入总片支撑。任一正次稳定子元素 $z$ 非单位，局部支撑律令它属于 $\operatorname{supp}\kappa_v$。在其邻域中去掉单位，时间差限制在 $(-T_p,T_p)$，其余支撑点都在同一片。故 $z$ 在总片支撑的闭包中，而支撑已闭。这也正是 G 的 `Conductors/Main.lean` 在构造 `AllPrimes` 时所证的中间事实。
+* $X_j\subseteq\gamma(\mathrm{supp}\nu_j)$。对总测度的定义应用测度核的几乎处处性质，对可数个 $p,j$ 一起取满测集。于是对几乎每个 $v$，$\kappa_v$ 在该时间片上几乎处处落入总片支撑。任一正次稳定子元素 $z$ 非单位，局部支撑律令它属于 $\mathrm{supp}\kappa_v$。在其邻域中去掉单位，时间差限制在 $(-T_p,T_p)$，其余支撑点都在同一片。故 $z$ 在总片支撑的闭包中，而支撑已闭。这也正是 G 的 `Conductors/Main.lean` 在构造 `AllPrimes` 时所证的中间事实。
 * $\gamma(z)$ 对 $\nu_j$ 几乎处处属于 $X_j$ 的共轭并。对任一具有上述长度的 $v$，`orbits_point.le_measure` 与 `weight_one` 给稳定子该片的共轭并至少 $T_p$ 的总质量。该并紧，包含于总时间片，`total_level` 给总质量正好为 $T_p$。这是 `ae_conj_period` 证明中使用的测度不等式。
 
 第二条单独不能反推第一条。第一条的满测集在测试任何覆盖之前已选好。
 
-对任意开子群 $U\leq\Gamma$，令 $E=\overline{\mathbf Q}^U$，$T_U(g)=\#\operatorname{Fix}(g;\Gamma/U)$。它有界、非负且局部常值。G 的 `Matches.setting`、`reciprocal_field` 和 `Setting.terms` 给出
+对任意开子群 $U\leq\Gamma$，令 $E=\overline{\mathbf Q}^U$，$T_U(g)=\#\mathrm{Fix}(g;\Gamma/U)$。它有界、非负且局部常值。G 的 `Matches.setting`、`reciprocal_field` 和 `Setting.terms` 给出
 
 $$
 \int T_U(\gamma z)\,d\nu_j(z)=
@@ -179,9 +179,9 @@ $$
 **定理 A′。** 对有限素点上任意两个延拓 $w,v$，有典范双射
 
 $$
-I_v\backslash\{a\in\Gamma:aw=v\}
-\ \longrightarrow\ 
-\operatorname{Nat}(\mathcal B_w,\mathcal B_v),
+I_v\backslash\lbrace a\in\Gamma:aw=v\rbrace
+\ \longrightarrow\
+\mathrm{Nat}(\mathcal B_w,\mathcal B_v),
 \qquad [a]\longmapsto\big([x]\mapsto[ax]\big).
 \tag{3a}
 $$
@@ -191,7 +191,7 @@ $$
 **第一步，提取同一群元素。** 先对任意紧且有限商分离点的群 $G$ 和闭子群 $H,K$ 做证明。记 $\mathcal B_H(A)=H\backslash A$。给定 $\eta:\mathcal B_H\to\mathcal B_K$，对每个有点的有限连续作用集 $(A,x)$ 取
 
 $$
-C_{A,x}=\{a\in G:\eta_A[ x ]_H=[ax]_K\}.
+C_{A,x}=\lbrace a\in G:\eta_A[ x ]_H=[ax]_K\rbrace .
 $$
 
 这是闭集，因为作用到有限集的轨道映射局部常值。由 $Gx\hookrightarrow A$ 的自然性，像可在 $Gx$ 中取代表，故非空。当 $H,K$ 为闭子群时，它们在紧群中都是紧的。给定有限多个 $(A_i,x_i)$，在其乘积取元组 $(x_i)$。此元组得到的任一代表由投影的自然性同时适用于所有 $(A_i,x_i)$。紧性给出一个公共的 $a$。空作用集上的映射唯一，无须选点。若只从传递作用集开始，有限集是其各个轨道的不交并，轨道嵌入唯一确定分量且等变映射将每个轨道送入单个轨道，因此同样适用。见 §2.3 所用的 [Rigidity.lean](Rigidity.lean) 中的 `BranchMap.one_point`、`common_probe`、`BranchMap.global_element`。
@@ -202,15 +202,15 @@ $$
 (\forall A,x,\ [bx]_K=[cx]_K)\quad\Longleftrightarrow\quad bc^{-1}\in K .
 $$
 
-充分性直接成立。必要性在有限商的左正则作用取单位元，即知 $bc^{-1}$ 在每个有限商的像都属于 $K$ 的像。紧集与集外点可用一个有限商分离，故 $bc^{-1}\in K$。代入 $b=ah,c=a$ 和 $h\in H$ 得 $aHa^{-1}\le K$。反过来这个包含关系保证 $[x]_H\mapsto[ax]_K$ 良定义且自然。于是全部自然映射的参数正是 $K\backslash\{a:aHa^{-1}\le K\}$。这一步也证明两个代表给同一自然映射当且仅当相差目标惯性的左乘。形式化见 `same_branches`、`BranchMap.same_map`、`BranchMap.carries`、`induceBranch` 和 `BranchMap.classify`。
+充分性直接成立。必要性在有限商的左正则作用取单位元，即知 $bc^{-1}$ 在每个有限商的像都属于 $K$ 的像。紧集与集外点可用一个有限商分离，故 $bc^{-1}\in K$。代入 $b=ah,c=a$ 和 $h\in H$ 得 $aHa^{-1}\le K$。反过来这个包含关系保证 $[x]_H\mapsto[ax]_K$ 良定义且自然。于是全部自然映射的参数正是 $K\backslash\lbrace a:aHa^{-1}\le K\rbrace $。这一步也证明两个代表给同一自然映射当且仅当相差目标惯性的左乘。形式化见 `same_branches`、`BranchMap.same_map`、`BranchMap.carries`、`induceBranch` 和 `BranchMap.classify`。
 
-**第三步，算术惯性群之间没有严格包含。** 若 $w\ne v$，选有限 Galois 扩张 $E/\mathbf Q$ 使 $P=w|_E$ 与 $Q=v|_E$ 不同。不同有理素数时可直接取 $E=\mathbf Q$。在 $\mathcal O_E$ 中选 $\pi\in P\setminus P^2$，取整数 $m>2\operatorname{ord}_Q(2)$。由中国剩余定理可取
+**第三步，算术惯性群之间没有严格包含。** 若 $w\ne v$，选有限 Galois 扩张 $E/\mathbf Q$ 使 $P=w|_E$ 与 $Q=v|_E$ 不同。不同有理素数时可直接取 $E=\mathbf Q$。在 $\mathcal O_E$ 中选 $\pi\in P\setminus P^2$，取整数 $m>2\mathrm{ord}_Q(2)$。由中国剩余定理可取
 
 $$
 d\equiv\pi\pmod {P^2},\qquad d\equiv 1\pmod {Q^m}.
 $$
 
-于是 $X^2-d$ 在 $P$ 处为 Eisenstein 多项式，给出全分歧二次扩张。在 $Q$ 处对近似根 $1$ 用 Hensel 引理，因 $\operatorname{ord}_Q(1-d)>2\operatorname{ord}_Q(2)$，多项式在 $E_Q$ 完全分裂。这个选择也涵盖剩余特征 $2$。令 $\beta^2=d$，$N=\Gamma_E$，取 $N$ 作用在两根上。$I_w\cap N$ 是 $E$ 在 $P$ 处所选延拓的绝对惯性群，映到 $\operatorname{Gal}(E(\beta)/E)$ 的像是全部二阶群，故有元素交换两根。另一方面 $I_v\cap N$ 固定两根。此处用到有限 Galois 塔中惯性限制满射，取逆极限时对相容提升用紧性，参见 [Stacks Project 引理 0BU7](https://stacks.math.columbia.edu/tag/0BU7)。因而 $I_w\not\subseteq I_v$。交换两点同理。
+于是 $X^2-d$ 在 $P$ 处为 Eisenstein 多项式，给出全分歧二次扩张。在 $Q$ 处对近似根 $1$ 用 Hensel 引理，因 $\mathrm{ord}_Q(1-d)>2\mathrm{ord}_Q(2)$，多项式在 $E_Q$ 完全分裂。这个选择也涵盖剩余特征 $2$。令 $\beta^2=d$，$N=\Gamma_E$，取 $N$ 作用在两根上。$I_w\cap N$ 是 $E$ 在 $P$ 处所选延拓的绝对惯性群，映到 $\mathrm{Gal}(E(\beta)/E)$ 的像是全部二阶群，故有元素交换两根。另一方面 $I_v\cap N$ 固定两根。此处用到有限 Galois 塔中惯性限制满射，取逆极限时对相容提升用紧性，参见 [Stacks Project 引理 0BU7](https://stacks.math.columbia.edu/tag/0BU7)。因而 $I_w\not\subseteq I_v$。交换两点同理。
 
 这正是 `SplitWitness` 的数域构造。抽象地，如果允许任意作用集，`HasSplitWitnesses` 与不同点惯性不相包含等强，后者可取 $N=G$ 在 $G/I_v$ 上作用并选单位陪集反推前者。故不能把该输入当成无条件的群论事实。上面的二次扩张证明独立于自然映射和两条曲线，也没有用到 G 端的未知稳定子。Lean 验证 `inertia_antichain` 及其后的推论，数域实例仍为文字证明。
 
@@ -258,7 +258,7 @@ T 的卷 X `global:kernel` 给 $D=\prod_{\lambda}D_\lambda$，各因子为紧单
 
 ## 4. 定理 C，向量丛的数值结构与两项障碍
 
-在 G 的原始子对象上取 $r(F)=\operatorname{rk}(\operatorname{sat}F)$ 和 $d(F)=-\operatorname{height}(F)$。区间 $F'\leq F$ 给秩差和度数差。这一符号由 G 的 `H0` 和 `H1` 确定。对满足 `Apart` 且饱和对象独立的代表，`sat_product`、`height_product` 和 `rk_tens` 给出
+在 G 的原始子对象上取 $r(F)=\mathrm{rk}(\mathrm{sat}F)$ 和 $d(F)=-\mathrm{height}(F)$。区间 $F'\leq F$ 给秩差和度数差。这一符号由 G 的 `H0` 和 `H1` 确定。对满足 `Apart` 且饱和对象独立的代表，`sat_product`、`height_product` 和 `rk_tens` 给出
 
 $$
 (r,d)(F\boxtimes G)=(r_F r_G,\ r_F d_G+d_F r_G).
@@ -286,11 +286,11 @@ $$
 * 全实轴容量相同，当且仅当每个斜率的权重相同。
 * 非负半轴容量相同，当且仅当所有负斜率权重、总秩 $\sum m_s$ 与总度数 $\sum s m_s$ 分别相同。
 
-在 $-s$ 取足够小的对称步长 $\epsilon$，二阶差分为 $\epsilon m_s$，其余项在该区间线性。非负半轴只能在 $s<0$ 时保证这个检验。充分大的两个宽度确定末端直线的斜率和截距。反向将已知负斜率项与剩下的线性项相加即可。例子 $\{1,3\}$ 与 $\{2,2\}$ 在非负半轴相同，在 $-2$ 处为 $1$ 和 $0$。见 `all_widths`、`nonnegative_widths`、`missing_negative`。该分类适用于已经给出有限斜率公式的对象，不假定所有对象具有有限斜率支集。
+在 $-s$ 取足够小的对称步长 $\epsilon$，二阶差分为 $\epsilon m_s$，其余项在该区间线性。非负半轴只能在 $s<0$ 时保证这个检验。充分大的两个宽度确定末端直线的斜率和截距。反向将已知负斜率项与剩下的线性项相加即可。例子 $\lbrace 1,3\rbrace $ 与 $\lbrace 2,2\rbrace $ 在非负半轴相同，在 $-2$ 处为 $1$ 和 $0$。见 `all_widths`、`nonnegative_widths`、`missing_negative`。该分类适用于已经给出有限斜率公式的对象，不假定所有对象具有有限斜率支集。
 
 ## 5. 定理 D，所有有限层上的截面核与消失条件
 
-取有限 Galois 扩张 $E/\mathbf Q$，$Q=\operatorname{Gal}(E/\mathbf Q)$，写 $P_Q=\mathbf R\times Q$，$R(x,g)=e^x$，测度 $dx\,dg$ 使用有限群的概率 Haar 测度。消失函数 $A$ 是有界、非负、Borel、时间支撑有界的函数，按几乎处处相等取商。写
+取有限 Galois 扩张 $E/\mathbf Q$，$Q=\mathrm{Gal}(E/\mathbf Q)$，写 $P_Q=\mathbf R\times Q$，$R(x,g)=e^x$，测度 $dx\,dg$ 使用有限群的概率 Haar 测度。消失函数 $A$ 是有界、非负、Borel、时间支撑有界的函数，按几乎处处相等取商。写
 
 $$
 \mu(A)=\int A,\qquad \nu(A)=\int R A .
@@ -317,16 +317,16 @@ $$
 
 `Windows`、`order_recovery`、`profileIso`、`profileIso_comp` 和 `wide_distance` 形式化了抽象推论，`mass_l1` 处理有限单元情形。式 (4) 的秩和交运算在有限细化上兼容，所以可对有限层的直接极限应用同一结论。这里只构造了由消失函数生成的核族的同构。
 
-还有一个依赖选择的有限子例。用有限多个素数的 $\operatorname{ord}_{c,p}$ 作非负基函数。G 的 `PrimeCrossings` 给出互不相交、积分一和正倍数的正则性。`VanLaws` 对应的截面核满足式 (4)。T 上任选等量彼此不交的质量一测试区域，以其指示函数配对，得到非负系数锥的同一距离和偏序。此例不赋予区域内在的素数标签。
+还有一个依赖选择的有限子例。用有限多个素数的 $\mathrm{ord}_{c,p}$ 作非负基函数。G 的 `PrimeCrossings` 给出互不相交、积分一和正倍数的正则性。`VanLaws` 对应的截面核满足式 (4)。T 上任选等量彼此不交的质量一测试区域，以其指示函数配对，得到非负系数锥的同一距离和偏序。此例不赋予区域内在的素数标签。
 
 ## 6. 定理 E，有限标记层的谱、度数与交数
 
-这里给出一条不需要第三阶段全局群同构的路线。它利用有限像表示的显式公式。所有等式都用相同的概率 Haar、实时间和正号傅里叶变换。在 T 端取卷 I `thm:tower` 给出的 $Q$ 标记层，G 端用 `Matches.setting` 得到的谱 $m_G$。对 $Q$ 的不可约酉表示 $\rho$ 写 $\chi=\operatorname{tr}\rho$，下文省略 G 端的拉回符号。记 $N^T_\rho$ 为 T 的原子谱。
+这里给出一条不需要第三阶段全局群同构的路线。它利用有限像表示的显式公式。所有等式都用相同的概率 Haar、实时间和正号傅里叶变换。在 T 端取卷 I `thm:tower` 给出的 $Q$ 标记层，G 端用 `Matches.setting` 得到的谱 $m_G$。对 $Q$ 的不可约酉表示 $\rho$ 写 $\chi=\mathrm{tr}\rho$，下文省略 G 端的拉回符号。记 $N^T_\rho$ 为 T 的原子谱。
 
 **断言。** 对所有 $t\in\mathbf R$，
 
 $$
-m_G(\chi,-t)=N^T_\rho\{t\}.
+m_G(\chi,-t)=N^T_\rho\lbrace t\rbrace .
 \tag{5}
 $$
 
@@ -361,7 +361,7 @@ $$
 
 这里 $p$ 只遍历素数，$d_\rho=\dim\rho$，$|v_\rho|\le1$，$|b_\rho|\le d_\rho$。G 的 `Full` 与 `primeMeasure` 给出相同的标量边际，故 G 端非原子余项的全变差由 $d_\rho\omega(y)\,dy$ 控制。第 1 节的类质量公式与 T 的 `wave:finite` 或 `thm:points` 加总平均公式给两端相同的素数幂项。
 
-其实余有限相同已足够，这给出不依赖重建的交叉核对。`Setting.large` 作用于 $\gamma_Q$ 对应的开正规子群，T 端用有限 Galois 的算术标记。在所有足够大的素数处，对每个 $j>0$ 两端都是算术 Frobenius 的 $j$ 次幂的迹。对剩余有限个 $p$，令 $h_s(y)=h(y-s)$，$s\ge0$。在随 $s$ 平移的固定长度支撑内，每个 $p$ 只有有界多个 $j$，每项权重为 $O_h(e^{-s/2})$。两边连续余项亦有这个界。于是令 $a_t=m_G(\chi,-t)-N^T_\rho\{t\}$，有
+其实余有限相同已足够，这给出不依赖重建的交叉核对。`Setting.large` 作用于 $\gamma_Q$ 对应的开正规子群，T 端用有限 Galois 的算术标记。在所有足够大的素数处，对每个 $j>0$ 两端都是算术 Frobenius 的 $j$ 次幂的迹。对剩余有限个 $p$，令 $h_s(y)=h(y-s)$，$s\ge0$。在随 $s$ 平移的固定长度支撑内，每个 $p$ 只有有界多个 $j$，每项权重为 $O_h(e^{-s/2})$。两边连续余项亦有这个界。于是令 $a_t=m_G(\chi,-t)-N^T_\rho\lbrace t\rbrace $，有
 
 $$
 \left|\sum_t a_t\widehat h(t)e^{its}\right|\le C_h e^{-s/2}.
@@ -379,13 +379,13 @@ $$
 G 的 `URep.hat` 用 $\rho(g)$，T 的 $A_\rho$ 用 $\rho(g)^{-1}$。对 G 的求和改用对偶 $\rho^\vee$，变换矩阵是 T 端矩阵的转置，Hilbert–Schmidt 范数平方不变。由 `Spectrum.conj`，
 
 $$
-m_G(\overline\chi,t)=m_G(\chi,-t)=N^T_\rho\{t\}.
+m_G(\overline\chi,t)=m_G(\chi,-t)=N^T_\rho\lbrace t\rbrace .
 $$
 
 于是两侧两倍能量的级数逐项相同，均为
 
 $$
-\sum_{\rho\in\widehat Q}\sum_t N^T_\rho\{t\}
+\sum_{\rho\in\widehat Q}\sum_t N^T_\rho\lbrace t\rbrace
 \left\|\int_{P_Q} A(x,g)e^{x/2}e^{itx}\rho(g)^{-1}\,dx\,dg\right\|_{\mathrm{HS}}^2 .
 \tag{9}
 $$
@@ -408,13 +408,13 @@ $$
 
 其中内层 $\kappa_Q$ 是 $dx\,dg$，外层 $\Lambda_Q$ 在 G 端是总交叉测度投影后限制到单位元以外，在 T 端是 $R^{1/2}\Omega_Q$。G 端换序可用非负性，且相关函数的支撑紧并避开单位。由积分可知它不依赖 $H,w$。
 
-进一步，两种外层 Radon 测度在 $P_Q\setminus\{1\}$ 相等。固定支撑避开单位的非负光滑 $B$，令 $X$ 是收缩到单位的光滑非负函数列，规范化 $\int RX=1$，宽度可随测试增大。支撑最终分离，内层函数在同一避开单位的紧集上均匀收敛到 $B(z)$。取极限后得到两侧对所有此类 $B$ 的积分相同，按有限标签分别用光滑逼近即得测度相同。因投影的原像在实时间有界时紧，限制后仍为 Radon 测度。此结论也检测时间零但有限标签非单位的部分。单位元自身的质量不在检验内。
+进一步，两种外层 Radon 测度在 $P_Q\setminus\lbrace 1\rbrace $ 相等。固定支撑避开单位的非负光滑 $B$，令 $X$ 是收缩到单位的光滑非负函数列，规范化 $\int RX=1$，宽度可随测试增大。支撑最终分离，内层函数在同一避开单位的紧集上均匀收敛到 $B(z)$。取极限后得到两侧对所有此类 $B$ 的积分相同，按有限标签分别用光滑逼近即得测度相同。因投影的原像在实时间有界时紧，限制后仍为 Radon 测度。此结论也检测时间零但有限标签非单位的部分。单位元自身的质量不在检验内。
 
 第 5、6 节在有限商的细化下相容。群同态拉回保持移位、反转与最大值，Haar 推前保持 $\mu,\nu$。对更细有限群，新增且不降到原商的不可约表示仍由核平均消去，降下来的表示有同一矩阵与谱。交数的四项因而逐项不变。以上没有构造对应的挠余核同构或一般交理论同构。
 
 ### 6.4 从有限层到整个时间与 Galois 商
 
-将两边的总接触测度投影到 $P$ 后限制至 $P\setminus\{1\}$。若一连续紧支撑函数的支撑避开单位，可选一个有限层使其支撑像仍避开单位。这是点与紧集分离，时间远离零的部分无需群坐标。再沿趋于单位的开正规子群作右平均，即得一致收敛的有限层函数。它们的支撑都包含在同一避开单位的紧集里，且可先在时间方向光滑逼近。因此两边在整个 $P\setminus\{1\}$ 上相等。此处“投影后限制”至关重要，不能把投到单位的未知质量加入结论。
+将两边的总接触测度投影到 $P$ 后限制至 $P\setminus\lbrace 1\rbrace $。若一连续紧支撑函数的支撑避开单位，可选一个有限层使其支撑像仍避开单位。这是点与紧集分离，时间远离零的部分无需群坐标。再沿趋于单位的开正规子群作右平均，即得一致收敛的有限层函数。它们的支撑都包含在同一避开单位的紧集里，且可先在时间方向光滑逼近。因此两边在整个 $P\setminus\lbrace 1\rbrace $ 上相等。此处“投影后限制”至关重要，不能把投到单位的未知质量加入结论。
 
 ## 7. 目前能判定的边界
 
