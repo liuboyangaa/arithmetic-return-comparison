@@ -110,7 +110,44 @@
     "Gaussian.InfinitySupport",
     "Gaussian.ArchClasses",
     "Gaussian.ArchExistence",
-    "Gaussian.InfinitePoints"
+    "Gaussian.InfinitePoints",
+    "Gaussian.Shares",
+    "Gaussian.ArchDensities",
+    "Gaussian.Reversal",
+    "Gaussian.Negative",
+    "Gaussian.ArchTime",
+    "Gaussian.PeriodMap",
+    "Gaussian.LocalCover",
+    "Gaussian.MeasureDescent",
+    "Gaussian.InertGraph",
+    "Gaussian.GeometricRamification",
+    "Gaussian.RamificationLimit",
+    "Gaussian.WeilPlace",
+    "Gaussian.UpperNumbering",
+    "Gaussian.QuotientProjection",
+    "Gaussian.LocalQuotient",
+    "Gaussian.TimeZero",
+    "Gaussian.ProjectionLaws",
+    "Gaussian.IntegerTimes",
+    "Gaussian.LocalMass",
+    "Gaussian.InfiniteMass",
+    "Gaussian.UpperStart",
+    "Gaussian.RamTopology",
+    "Gaussian.GroupLimit",
+    "Gaussian.FilteredLimit",
+    "Gaussian.Punctured",
+    "Gaussian.TowerBasis",
+    "Gaussian.TowerMeasure",
+    "Gaussian.MeasuredLimit",
+    "Gaussian.RowSpecial",
+    "Gaussian.EvaluatedMark",
+    "Gaussian.RowLayers",
+    "Gaussian.CopyMoments",
+    "Gaussian.CopyLaw",
+    "Gaussian.CopyPeriods",
+    "Gaussian.FieldPeriods",
+    "Gaussian.GeometricPeriods",
+    "Gaussian.ExactRow"
   ],
   "upstream": {
     "GaussianModel.FiniteCovers.Algebraicity.Averages.Basic": {
@@ -11348,6 +11385,15 @@
         "GaussianModel.Foundations.SlidingFunctions.Defs"
       ]
     },
+    "GaussianModel.Foundations.SlidingFunctions.Consequences.ExplicitFormulas": {
+      "sha256": "20a92e19001f456cc30b0ec8c364ebfe4fc129d5991ebef77bc98f1174ef6e4b",
+      "imports": [
+        "GaussianModel.Foundations.Motives.GaloisCurves.Energy",
+        "GaussianModel.Foundations.Motives.Reductions.Tower",
+        "GaussianModel.Foundations.SlidingFunctions.Consequences.MaximumPrinciple",
+        "GaussianModel.Foundations.SlidingFunctions.Curves.Defs"
+      ]
+    },
     "GaussianModel.Foundations.SlidingFunctions.Consequences.MaximumPrinciple": {
       "sha256": "76251e4b040803e32b640d94b72e10a1fe54f332ba73135ae3533e4a9de2d358",
       "imports": [
@@ -14324,6 +14370,14 @@
         "GaussianModel.QuaternionForms.Completion.Valuation.Main"
       ]
     },
+    "GaussianModel.QuaternionForms.Cone.Compositum": {
+      "sha256": "ee24cee64d01d52a2a3be1e9595b248c395fb02db32c776b84ed6067fc8395fb",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cone.GaloisExtensionPlaces",
+        "GaussianModel.QuaternionForms.Disc.Comparison.Theorems",
+        "GaussianModel.QuaternionForms.Specialisation.Points.Subfield"
+      ]
+    },
     "GaussianModel.QuaternionForms.Cone.ConeFromCrossingMeasure": {
       "sha256": "56689196f49536c1675bce825cfc5679932bd1a162649c9f2779b6d000acb628",
       "imports": [
@@ -14453,6 +14507,22 @@
         "GaussianModel.QuaternionForms.Galois.Defs"
       ]
     },
+    "GaussianModel.QuaternionForms.Cover.Disc": {
+      "sha256": "e42aa820f685a06098cb0408f82704df93ccb0a3da66f640621a09cfcd3eb425",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.Group",
+        "GaussianModel.QuaternionForms.Cover.Kernels",
+        "GaussianModel.QuaternionForms.Cover.Quotient",
+        "GaussianModel.QuaternionForms.Cover.Refinement.Theorems"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.DiscTheorems": {
+      "sha256": "297f9abcb2b928673d36b2a6c83faa2835b39c5f49352c36b16e194b97269dd4",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.Disc",
+        "GaussianModel.QuaternionForms.Disc.ChangeOfGroup.Theorems"
+      ]
+    },
     "GaussianModel.QuaternionForms.Cover.FixedField": {
       "sha256": "58e397af83ef8ad2a5e0c9ed41dbba739e57d93971e2cfd1aeaf8daf2d4a0075",
       "imports": [
@@ -14466,12 +14536,94 @@
         "GaussianModel.QuaternionForms.Cover.SymmetryLifts"
       ]
     },
+    "GaussianModel.QuaternionForms.Cover.KernelTransport": {
+      "sha256": "2cdfdb9c1b94d8a7bb47bca35c1538487233fb6880f4d539d8896152e58674e4",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.SeriesSpace",
+        "GaussianModel.QuaternionForms.Disc.Configurations.Theorems"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Kernels": {
+      "sha256": "a52485cae06b415a6f81f34c43d438a97424a6e63e2894a2b165dc31d8c3de09",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.Group",
+        "GaussianModel.QuaternionForms.Cover.KernelTransport",
+        "GaussianModel.QuaternionForms.Cover.Refinement.Defs",
+        "GaussianModel.QuaternionForms.Disc.Kernel.Theorems"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.OperatorMatrices": {
+      "sha256": "240f39cb14dda29f7cf8d21ad1c7a5889bd26340b7774672ba224573dd1da34d",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.FixedField",
+        "GaussianModel.QuaternionForms.Rings.Action.Main"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Quotient": {
+      "sha256": "b7f6291e852e59ba96df32f47225ecef3d779a7c25b734b4d54301f1d49d887b",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.FixedField",
+        "GaussianModel.QuaternionForms.Disc.ChangeOfGroup.Defs"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Refinement.Defs": {
+      "sha256": "507ec189e1497015a8a3025330d1275410960163301375e0a0df956f0d0d4017",
+      "imports": [
+        "GaussianModel.QuaternionForms.Disc.PowerSeries.Defs"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Refinement.FineKernels": {
+      "sha256": "72f2415d788574ccd0b38100404367d1768307132e40239a93282c404d8c05c5",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.Refinement.Defs",
+        "GaussianModel.QuaternionForms.Cover.Refinement.TowerMeasure"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Refinement.KernelLattice": {
+      "sha256": "1283d318201d38ed6ff267275fdadd78d10446bcdd36008d3156dbcc298204b8",
+      "imports": [
+        "GaussianModel.QuaternionForms.Disc.Configurations.Theorems",
+        "GaussianModel.QuaternionForms.Disc.PowerSeries.SubstitutionCalculus02",
+        "GaussianModel.QuaternionForms.Spectral.Quotient.Lengths"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Refinement.SpectralParts": {
+      "sha256": "93f3d0d4cae87cf3088f1aa05a413d9f260f371b0a64e2bf614d84c78e31f790",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.Refinement.KernelLattice"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Refinement.SymmetryBinomial": {
+      "sha256": "1cfd20d1345dd2dfa0f88b12ac8cdf48dfbd38fb48011facefb3d9ab1f53a10e",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.Refinement.FineKernels"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Refinement.Theorems": {
+      "sha256": "d76c4349da16c372b561f6e493f5fd3ebd8f610c0c40bb65cfe23bb3ce496a50",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.Refinement.SymmetryBinomial"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.Refinement.TowerMeasure": {
+      "sha256": "4df4c7277d40e94cc3b4aba8c7e4c92631c4092728477902379c8c1c48c15072",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.Refinement.SpectralParts"
+      ]
+    },
     "GaussianModel.QuaternionForms.Cover.SeriesQuotients": {
       "sha256": "a4e8ec5864da5d13d8f8a9a1a6cf474713362ba0f00840a691ad5c4313c8e83d",
       "imports": [
         "GaussianModel.QuaternionForms.Disc.PowerSeries.Theorems",
         "GaussianModel.QuaternionForms.Length.Matrix.Theorems",
         "GaussianModel.QuaternionForms.Length.Theorems"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Cover.SeriesSpace": {
+      "sha256": "ba14be97e80e2ad6e20e803bc805d5704d1e0e05f36ede76123185d90614fb83",
+      "imports": [
+        "GaussianModel.QuaternionForms.Cover.OperatorMatrices",
+        "GaussianModel.QuaternionForms.Cover.SeriesQuotients"
       ]
     },
     "GaussianModel.QuaternionForms.Cover.SymmetryLifts": {
@@ -16631,6 +16783,12 @@
         "GaussianModel.QuaternionForms.Position.Variety.ConeCovering"
       ]
     },
+    "GaussianModel.QuaternionForms.Ramification.ClassicalTheorems": {
+      "sha256": "5a8c1f8839a2951f072e0a5a3611804ade40f771eeda40e3033b669d688ac0d8",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.LocalClassFieldTheory"
+      ]
+    },
     "GaussianModel.QuaternionForms.Ramification.Defs": {
       "sha256": "b1192d73da6410e13739af03b5c4511a974fd7b06c0a53261aab21f5be0d54e4",
       "imports": []
@@ -16639,6 +16797,81 @@
       "sha256": "3da2f607afb1311ffebfba9ae37bf530170279175430a2afef874dcee0ac7b5e",
       "imports": [
         "GaussianModel.QuaternionForms.Ramification.Defs"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.Inertia": {
+      "sha256": "36e84eeed068ebbb0b724f20c84d8850fdb320b628dc1f9a17ed0c02e257a009",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.NormsAndTeichmuller"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.KummerArtinSchreier": {
+      "sha256": "815a356e512d84f5c5eb5dab53813a005859ac11eb5b97de8119288c5aae6602",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.UpperNumbering"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.LocalClassFieldTheory": {
+      "sha256": "e37c95da143948d335f52948403c38f7ed0a6136b6356cd632c7f4ef89ebff31",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.LubinTateCharacter",
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.TowerBreaks"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.LubinTateCharacter": {
+      "sha256": "514a26a87682f1f2f096a94e0abe699a7c139c2a37ccf33b1ec9e0495cf52623",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.KummerArtinSchreier",
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.LubinTateLemma"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.LubinTateLemma": {
+      "sha256": "ba2a4033e9a12e79072c450b90422c09b3d003bd82bb25333ac107df4dfa89a7",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.LubinTateTorsion"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.LubinTateTorsion": {
+      "sha256": "4145bcfca5b2a5163285a4f9a213fb4ade601f6ec92976c312931e71825b3fd7",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.PolynomialInterpolation"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.NormsAndTeichmuller": {
+      "sha256": "22f66e5116623a9abf8393f326603e3462eea8e97ef57a1e56ad9feee68fd1f5",
+      "imports": [
+        "GaussianModel.QuaternionForms.Statement.WeilGroup"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.PolynomialInterpolation": {
+      "sha256": "92e236143e9b9c30326bd797b9aaf5331f01aff1c04825a787ee3be744bc2932",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.Uniformiser"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.TateLemma": {
+      "sha256": "224c0c5e2bc35d85da890b864e66ef8e17177e737f0fcc0c896aa5e696de1d6a",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.Uniformiser"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.TowerBreaks": {
+      "sha256": "766bbb741fa53811f0c73fef932d88b4f327e22bbb736363d89db140b0235eab",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.UpperNumbering"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.Uniformiser": {
+      "sha256": "08a54e4ade93234596166c85a8db5b5fc21c4fbb3efd635df4fcda3c510b8f41",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.Herbrand",
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.Inertia"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Ramification.LocalFields.UpperNumbering": {
+      "sha256": "cf706ccfeca2d3ef1e1281bed8ae2da7926d9913f25809f87f7eed374f537384",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.LocalFields.TateLemma"
       ]
     },
     "GaussianModel.QuaternionForms.Rings.Action.Basic": {
@@ -17447,6 +17680,207 @@
         "GaussianModel.QuaternionForms.Position.UnitQuaternions.Defs",
         "GaussianModel.QuaternionForms.Statement.WeilGroup",
         "GaussianModel.QuaternionForms.Tree.InvariantProbabilities"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Ball": {
+      "sha256": "726812451264c328fa7a1607add6ec4d1aa0f22e503a1d1433271625ae8477eb",
+      "imports": [
+        "GaussianModel.QuaternionForms.Tree.NormalSubgroupsAndDiscs"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Bezout": {
+      "sha256": "fafc0a93b04afd11649097508a0d5cc953fc1da6e44c44ad3b3a73f13717c6ce",
+      "imports": [
+        "GaussianModel.QuaternionForms.Stepanov.Curve"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.BoundedPolynomials": {
+      "sha256": "936bd525a16ec64225dda564d3b52c2887b1d7dd00a1bc55026cf2699ee77e38",
+      "imports": [
+        "GaussianModel.QuaternionForms.Stepanov.Ball",
+        "GaussianModel.QuaternionForms.Stepanov.GaussLattice",
+        "GaussianModel.QuaternionForms.Stepanov.LinearAlgebra",
+        "GaussianModel.QuaternionForms.Stepanov.Vandermonde"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Curve": {
+      "sha256": "36cf6c487bba8862218252db5344ea33979e526800dcd322bb2550c5b68b056b",
+      "imports": [
+        "GaussianModel.QuaternionForms.Stepanov.Interpolation",
+        "GaussianModel.QuaternionForms.Stepanov.Profiles"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.GaussLattice": {
+      "sha256": "8836f493305723da580aa4f4d474d578df6a1b6326623967350dc742f71f051a",
+      "imports": [
+        "GaussianModel.QuaternionForms.ValuedField.Main"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Interpolation": {
+      "sha256": "39f882a216883699e83fe331b77485bf2b7afaf7b9526e4293735597d14ab631",
+      "imports": [
+        "GaussianModel.QuaternionForms.Stepanov.BoundedPolynomials"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Jets": {
+      "sha256": "2f258367e9aacf117687382100b1b86bfa76c8fb0ff2be9e39a56e166e9a25c4",
+      "imports": [
+        "GaussianModel.QuaternionForms.Disc.GreenMeasure.Theorems"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.LinearAlgebra": {
+      "sha256": "69257e448057309a5d056a2b7512600ad777969db30dd432c037ddf532cc5c3f",
+      "imports": [
+        "GaussianModel.QuaternionForms.ValuedField.Main"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Main": {
+      "sha256": "f1a50afb44e502b1c9ace0fa56b5c59b89d7fd52755b5cf929a72a836d0686b7",
+      "imports": [
+        "GaussianModel.QuaternionForms.Stepanov.Bezout",
+        "GaussianModel.QuaternionForms.Tree.Main"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Parameters": {
+      "sha256": "bd8fe196e810f5a3775edb9f7d6aa789b2e548c61eb7cf1aef3c1d1274e3d5f1",
+      "imports": [
+        "GaussianModel.Foundations.CompactLieGroups.Basic",
+        "GaussianModel.QuaternionForms.Tree.InvariantProbabilities"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Profiles": {
+      "sha256": "27a7890dddb947e34cf420c47a971969db09f11fb62e066800e46be67f9c1147",
+      "imports": [
+        "GaussianModel.QuaternionForms.Stepanov.Ball",
+        "GaussianModel.QuaternionForms.Stepanov.Parameters"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Results": {
+      "sha256": "87a1534e5039f262e160f5c8d5b8445e4c057fc17be17ba56de764691e69f122",
+      "imports": [
+        "GaussianModel.QuaternionForms.Stepanov.Main",
+        "GaussianModel.QuaternionForms.Tree.Results"
+      ]
+    },
+    "GaussianModel.QuaternionForms.Stepanov.Vandermonde": {
+      "sha256": "596749b7037a707dfece9781d3b6b977b788a3ac615679a28c99d88a57d68a61",
+      "imports": [
+        "GaussianModel.QuaternionForms.Disc.Equation.Theorems",
+        "GaussianModel.QuaternionForms.Stepanov.Jets"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Basic": {
+      "sha256": "473a61ac20a6be51ef4df14b13144b03e12b2a241fedf318c93b889d48fe8502",
+      "imports": [
+        "GaussianModel.QuaternionForms.Length.Gauge"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Breaks": {
+      "sha256": "0c3aa17fdd7dcd9bb6a5e845f9f6cbdbfc3e9a183c58b6393bc1565cb464f673",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Length"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.GaussSchwarz": {
+      "sha256": "8a054cfb91a2a3745449fada07c5cdca5d2ee4ea62ffef1b1b1abcf5d32c2f18",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Basic"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Hartogs": {
+      "sha256": "865cff3e31f46d580e97ca3c64479a8c2b3dcd4e7e7d6308af421733aedbf9d9",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Breaks",
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.ParallelogramModule"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Length": {
+      "sha256": "adca1d005ab9a0944bce4afe26e1f937cb059aaa577a0ebe3ab3f7407d4ff7b7",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.GaussSchwarz"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.ParallelogramModule": {
+      "sha256": "eb6098534e3105d2ffeed37d6acb52553548e21094b6df9ad7c6f707c6406487",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Length"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.Defs": {
+      "sha256": "eac92814bd1e08481a84466d188082e19d3fa4af64506456e01c52584971bb3e",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.Defs"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.Disc.Cosets": {
+      "sha256": "6e24356929ddbea415d0e89fcac3da53854bccab81774c05f1f445da51524ac4",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.Disc.Profiles",
+        "GaussianModel.QuaternionForms.Tree.Results"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.Disc.PowersOfEquations": {
+      "sha256": "f2f460125b97fc447a677c1c00a880f9f2c655e8b2fd34f438ed0f31cc19b2df",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.Monic"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.Disc.Profiles": {
+      "sha256": "51c38ce3cc18e4ab8e31d18087140cf7a6267547327598b0a7d0537a7e15794d",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Hartogs",
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.Disc.PowersOfEquations"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.Main": {
+      "sha256": "13e9ba571331226533dbfd9afbc7389a66dcbd394006a40a499a4a846961818b",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.Defs",
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.Disc.Cosets"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.CommutingFamily": {
+      "sha256": "a187896176bfdb85341e609c00ee1a957569e070fa3435adbe141e46a4c28a77",
+      "imports": [
+        "GaussianModel.QuaternionForms.Length.Defs",
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.CommutingEquations.Length"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.Division": {
+      "sha256": "05d6eac5654001c634bc4adc1c7161c25af7338201b285044d3b6cbd1db9392c",
+      "imports": [
+        "GaussianModel.QuaternionForms.Length.Level.Theorems",
+        "GaussianModel.QuaternionForms.Length.Rank.Theorems",
+        "GaussianModel.QuaternionForms.Rings.Action.Main",
+        "GaussianModel.QuaternionForms.Rings.Weierstrass.Main"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.Monic": {
+      "sha256": "fb901fb6994d194c1295dfc6ceed3de35ea20bc7fc809b86dcb378cd171d31e1",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.Parallelogram"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.Parallelogram": {
+      "sha256": "c4f4146ed966218a8270e276548dcbfb71d5be5134982b7dee2ee259eb1ec12e",
+      "imports": [
+        "GaussianModel.QuaternionForms.Disc.Equation.Theorems",
+        "GaussianModel.QuaternionForms.Disc.GreenMeasure.Theorems",
+        "GaussianModel.QuaternionForms.Disc.Kernel.Theorems",
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.RegularSequence"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.RegularSequence": {
+      "sha256": "ca9d5fd9ef2ccf81a09fd94365b78650fca9aba7703a9ec91af7147deaa50358",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.CommutingFamily",
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.PowerSeries.Division"
+      ]
+    },
+    "GaussianModel.QuaternionForms.TheoremOfTheSquare.Results": {
+      "sha256": "6adfdb0505e44ca3702472ee92107ff134946a0de6b8bf4e50abb0a5cb9f6a7d",
+      "imports": [
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.Main"
       ]
     },
     "GaussianModel.QuaternionForms.Threefold.Algebra.Cycles": {
@@ -18416,6 +18850,13 @@
         "GaussianModel.QuaternionForms.Zeros.Theorems"
       ]
     },
+    "GaussianModel.QuaternionForms.WeilGroup.ClassicalExtensions": {
+      "sha256": "d8c8d66d7e147984a8923c4e7f1012ff8cb24067219dc4ea671ad73afb87bb13",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.ClassicalTheorems",
+        "GaussianModel.QuaternionForms.WeilGroup.StepanovFiniteQuotients"
+      ]
+    },
     "GaussianModel.QuaternionForms.WeilGroup.CompactLieGroups": {
       "sha256": "da686097afb2a71b3944bdbefc9b7072db671e878adbf447df257f1ec4feb192",
       "imports": [
@@ -18424,12 +18865,177 @@
         "GaussianModel.QuaternionForms.WeilGroup.Defs"
       ]
     },
+    "GaussianModel.QuaternionForms.WeilGroup.ConnectedGroups": {
+      "sha256": "14fbe2fe20db78f8990b88562fe3ac36d0ae8fab03c64ea8cd6136562aa5c30f",
+      "imports": [
+        "GaussianModel.QuaternionForms.WeilGroup.CompactLieGroups",
+        "GaussianModel.QuaternionForms.WeilGroup.HasseArf"
+      ]
+    },
     "GaussianModel.QuaternionForms.WeilGroup.Defs": {
       "sha256": "820c0db9c804bea236d2ef5e4e224789656d7ddae4c722c9d70282e8771608b3",
       "imports": [
         "GaussianModel.Foundations.CompactLieGroups.Basic",
         "GaussianModel.QuaternionForms.Ramification.Herbrand",
         "GaussianModel.QuaternionForms.Statement.WeilGroup"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.FilteredGroupProduct": {
+      "sha256": "b4dad7cf7c5695828f3d59fb306a00a1967669850361ca7aacc44a7952ab74b9",
+      "imports": [
+        "GaussianModel.QuaternionForms.Disc.Group.Theorems",
+        "GaussianModel.QuaternionForms.Statement.WeilMeasure",
+        "GaussianModel.QuaternionForms.Tree.Herbrand",
+        "GaussianModel.QuaternionForms.WeilGroup.ConnectedGroups"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.HasseArf": {
+      "sha256": "66a1400aa7a7e7b02988a79186ab4e88f2167d41e22926e0fd91ad25c6ef8510",
+      "imports": [
+        "GaussianModel.QuaternionForms.WeilGroup.LeadingTerm"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.LeadingTerm": {
+      "sha256": "184d153cba741ba3eb279ab16b2c36f5e49f722395dad254052270f0837b2903",
+      "imports": [
+        "GaussianModel.QuaternionForms.WeilGroup.ClassicalExtensions"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.Main": {
+      "sha256": "92d4780c4816b9cf44f09d6d7e006b36509a794e0db3da7158bca4dbdd58154f",
+      "imports": [
+        "GaussianModel.QuaternionForms.Disc.ChangeOfGroup.Theorems",
+        "GaussianModel.QuaternionForms.Position.GenericPointsQuotientsSubgroups",
+        "GaussianModel.QuaternionForms.Stepanov.Results",
+        "GaussianModel.QuaternionForms.TheoremOfTheSquare.Results",
+        "GaussianModel.QuaternionForms.Tree.Results",
+        "GaussianModel.QuaternionForms.WeilGroup.FilteredGroupProduct",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Theorems",
+        "GaussianModel.QuaternionForms.WeilGroup.WeilIdentification"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.AtomAtZero": {
+      "sha256": "ae8df0402a4db987710f295a5a6a3a61bca6d36e3fea2f9f3cd2b640dbc2658f",
+      "imports": [
+        "GaussianModel.Foundations.Zeros.EulerProduct.Main"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Conductor": {
+      "sha256": "7d53b1a69df2054caf0f5d25ef6e6bb65e9ca017c801ee8a2b49272ad53a882b",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Conductors.CrossingMeasures",
+        "GaussianModel.Foundations.SlidingFunctions.Consequences.ExplicitFormulas",
+        "GaussianModel.QuaternionForms.Cone.Theorems",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.AtomAtZero",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.DedekindZetaZeros"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.DecompositionGroups": {
+      "sha256": "f0990db86ae57cfa14f90a97ae137c329706f48f12d1fdb3d9b9a3af13f49c87",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Arithmetic.FrobeniusInertia",
+        "GaussianModel.QuaternionForms.Statement.WeilGroup"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.DedekindZetaZeros": {
+      "sha256": "4cbd05082e997cde65a81f6fc9d7b7ad9c3e5ba72f81c3f66ce8b4de8513d0c8",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Conductors.HeckeDedekindZeros"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Defs": {
+      "sha256": "95a34af7d9e1709f7494d65e71b19f619ccff1bdf7a049f6ae89df013d26d113",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Conductors.CrossingMeasures",
+        "GaussianModel.QuaternionForms.Cone.Defs",
+        "GaussianModel.QuaternionForms.Ramification.Defs",
+        "GaussianModel.QuaternionForms.Statement.WeilGroup"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Different": {
+      "sha256": "b0748d204d9ce64a398689c5814d2bf7de0d1fcdda11a25de28cfc6ac5104875",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.Herbrand",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.DecompositionGroups",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.LocalGenerator",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Profinite"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Frobenius": {
+      "sha256": "a7e197a73e9e2504100b4138cec972da49035e427d779563c916b42dd07b12a5",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Conductors.CrossingMeasures",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.DecompositionGroups",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Profinite"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.LocalGenerator": {
+      "sha256": "0b55ed3b38ef6368c0a9af58458acf902952e4006f5fcc99939a1904af51c1be",
+      "imports": []
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Main": {
+      "sha256": "95b9e130237b13971eb13a4a49e45a3909f4a8a864cc8fa5427307755c4a764c",
+      "imports": [
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.PrimeSums",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.RamificationUniqueness",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.WeilGroupExistence"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.PrimeSums": {
+      "sha256": "5fdd8b5a1ab1895c1bdd2c46281ed50b66ed45ea384d8fc55cd98e5ab83af11b",
+      "imports": [
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Conductor",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Different",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Frobenius"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Profinite": {
+      "sha256": "385bb697a5a1a388829e22eee00c9a26aa262dd068a7ad021fa288cbef0fa9df",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.ClassicalTheorems"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.RamificationUniqueness": {
+      "sha256": "b4c5bb535bd6ae7db0b0065b9c1313b9168d06d8a62b48ecbb9d58d67d2ea277",
+      "imports": [
+        "GaussianModel.QuaternionForms.Ramification.Herbrand"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.SchmidtIndependence": {
+      "sha256": "988f2bb1a6a33cada13be0ecb043e25a3639fd2bc8ed396afd38e00860c5cb78",
+      "imports": [
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.DecompositionGroups"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Theorems": {
+      "sha256": "111f1c0a637c490f4ea0a5f5e07cbbe1899e80df3c35f09a778e4d7b76b8b3f1",
+      "imports": [
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Main"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.NumberFields.WeilGroupExistence": {
+      "sha256": "fcc3514456dc5c02192d3408680738c6123acf15b57973aba8d821c2bd51f195",
+      "imports": [
+        "GaussianModel.Foundations.SlidingFunctions.Consequences.ExplicitFormulas",
+        "GaussianModel.QuaternionForms.Cone.Theorems",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Defs",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Frobenius",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.SchmidtIndependence"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.StepanovFiniteQuotients": {
+      "sha256": "142b732808d58af81bade997f7bee50879e4d09c6c4548ff7f354c1af2be96a4",
+      "imports": [
+        "GaussianModel.QuaternionForms.WeilGroup.Defs"
+      ]
+    },
+    "GaussianModel.QuaternionForms.WeilGroup.WeilIdentification": {
+      "sha256": "5632b2559d853a11aa300e749789b4de30ee5ad78c5dba8dd14816b4b1b74ecc",
+      "imports": [
+        "GaussianModel.QuaternionForms.Statement.WeilMeasure",
+        "GaussianModel.QuaternionForms.Tree.Defs",
+        "GaussianModel.QuaternionForms.WeilGroup.Defs",
+        "GaussianModel.QuaternionForms.WeilGroup.NumberFields.Defs"
       ]
     },
     "GaussianModel.QuaternionForms.Zeros.Basic.Depth": {

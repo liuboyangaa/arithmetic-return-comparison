@@ -4,6 +4,10 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Ramification and evaluation on the original rows
+
+[Results R1–R4](Ramification.zh.md) give a filtered local Weil quotient, the full projected measures away from the identity, and uniqueness from the compatible Lie or finite towers. [ExactRow](Gaussian/ExactRow.lean) identifies the full stabilizer of almost every crossing row with the decomposition group of the unique geometric point read from its operator evaluations, for every original Gaussian base and prime. This says nothing by itself about the equality of the two measures on a single row or the extra Zones marking.
+
 ## Periodic places and actual towers
 
 [Geometric comparison G1–G4](GeometricPoints.zh.md) proves unique equivariant marking for all periodic geometric places at each prime and at infinity. [all_geometric_points](Gaussian/InfinitePoints.lean) applies to any original Gaussian base. For each completion of a finite place the projected positive-step law is exactly normalized coset Haar after dividing by $\log p$. Connected components of a homogeneous orbit are identified with the decomposition-group quotient under the readings hypothesis. [Inverse limits](Gaussian/RecoveredSpaces.lean) recover the actual periodic places from Lie layers and the arithmetic quotient places from finite layers. The proof separates geometric places, measurable crossing rows and independently marked points.

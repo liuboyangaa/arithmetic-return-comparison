@@ -75,3 +75,9 @@ Kummer 标记是正文 1.3 的另行论证。它使用有限扩张、剩余域�
 * [几何表示给出的全局曲线](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/GlobalCurve/GaloisCovers/Theorems.lean#L12-L17)、[周期点、作用和局部测度分解](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/Cone/PeriodicPlaces.lean) 及 [分解公理](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/Cone/Defs.lean#L20-L27)。
 * [流的商映射与塔](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Reductions/Tower.lean)。
 * [Arithmetic Tensor Curve I 的点及其位置](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26408)。
+
+## 分歧和原始行的证明入口
+
+* [Gaussian 的上编号](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/Ramification/LocalFields/UpperNumbering.lean)、[算子专门化与点的唯一性](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/Specialisation/Points/Main.lean#L13-L70)。
+* [实现和部分复制](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Integers/CoverAsCurve.lean#L13-L65)、[单测试均值](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Integers/AbsoluteGalois/Main.lean#L26-L37)、[嵌入方向的测度与周期](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Integers/ExtensionPlaces.lean)。
+* [Arithmetic Tensor Curve I 的局部测度公式](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L24820-L24838)。
