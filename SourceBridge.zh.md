@@ -2,6 +2,8 @@
 
 本页记录独立于[原比较论文](Comparison.zh.md)的源码验收。Lean 直接导入 [constantterm/gln 的固定版本](https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451)，使用原库的绝对 Galois 群、标准化代数处所、素点标记、Hecke 系数和交叉测度。OpenAI 一侧[卷 I 的点定理](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365)仍是文字层面的输入。这里没有证明完整几何等价。
 
+**当前最强的 Gaussian 曲线结论。** 在原库的曲线背景中，给定其 `Matches` 条件，即可对每个素数在曲线权测度下几乎处处重建唯一绝对处所和整个投影稳定子。第一轮中的额外假设在第二轮逐一消去。直接阅读 [主定理](Gaussian/Main.lean) 或下方的定理 G。
+
 ## 第一次验收 · 37 条定理
 
 ### 1. 从独立标记到整个返回群
@@ -54,3 +56,74 @@ lake env python verify_gaussian.py --gln ../gln --fresh
 ~~~
 
 [清单](GaussianSources.json)记录了直接和传递导入的 gln 源文件摘要、依赖和顺序。[验证程序](verify_gaussian.py)默认重编译列入清单的 gln 模块，并对本项目的每个比较模块使用警告即错误和禁用自动隐变量的选项。随后比对[逐定理查询](Gaussian/Audit.lean)，只允许三条标准公理，重放比较声明。加上 `--fresh` 后还从空环境重放整个导入图。携带 `--compiled PATH` 时会复用给定路径中的上游目标文件，须单独保证目标文件对应所核对的源码。详情见[验收记录](Verification.md)。
+
+## 第二次验收 · 从原库的匹配条件推出整个返回群
+
+本节补足第一轮的独立输入，主定理在 [Main.lean](Gaussian/Main.lean)。记 $Z$ 为原库的流群，$L$ 为其线性几何环境，$c$ 为曲线。$H_x$ 是处所 $x$ 的稳定子，$\gamma:Z\to\Gamma$ 为连续同态。记 $\pi_\gamma(z)=(\mathrm{pos}(z),\gamma(z))$。
+
+**定理 G。** 在原库的 `World`、`Sheaves`、`Places`、`MovingDivisors`、`Graphs`、`GraphBoxes` 上下文中，设 `Matches γ c`。那么 $\gamma$ 在零时间核上已经满射。对每个有理素数 $p$，在 $\mu_{c,p}=\max(\mathrm{ord}_{c,p},0)\,d\mathrm{vol}$ 下几乎处处，存在唯一的 $p$ 上绝对处所 $v$，同时满足
+
+$$
+\begin{aligned}
+D_{x,p}&=\{(j,\gamma(z))\mid z\in H_x,\ \mathrm{pos}(z)=j\log p,\ j\in\mathbf Z\}=S_v,\\
+\pi_\gamma(H_x)&=\{(j\log p,g)\mid(j,g)\in S_v\}.
+\end{aligned}
+$$
+
+这两行及 $v.p=p$ 就是 `Realizes` 的内容。可先选择满测集，再在其中任一点同时取任意次数和任意覆盖。素数 $2,3$ 均包括在内。量词是对每个 $p$ 分别依其权测度，并未声称一个点有所有这些基本周期。
+
+**输入核查。** [Matches 的定义](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/Defs.lean#L17-L22) 已要求算术曲线条件。每给定一个有限 Galois 域 $E$，对于所有充分大的素数 $p$，还要存在一个赋值点，基本周期为 $\log p$，且其所有首次返回在 $E$ 上与某个算术 Frobenius 一致。界限可依赖 $E$。这是一项有实质内容的局部输入。点可依赖 $p,E$，没有指定独立标记，没有要求每个加权处所都满足它，也没有要求在分歧层或全部有限层共用同一个绝对处所。它与本定理的结论之间仍有距离。
+
+### 证明
+
+**一、从系数得到满射。** [Pole.lean](Gaussian/Pole.lean) 使用上游的 [函数方程刚性](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/FunctionalEquationRigidity.lean)。两套满足 `Completes` 的数据若在充分大素数的所有正次幂上一致，系数差的对数级数在 $\Re s>0$ 收敛。连同无穷处项及仿射项得到全纯函数 $D$。在 $\Re s>1$ 有
+$$
+(s(s-1))^m F(s)=(s(s-1))^r G(s)e^{D(s)}.
+$$
+原库的 `Completes.eq_mul` 又给出 $F(2)=G(2)e^{D(2)}$。这里必须使用完成函数的条件，单凭右半平面上的等式不能相消。由 $F(2)\ne 0$ 推出 $2^m=2^r$，故 $m=r$。
+
+取任意开子群 $U\subset\Gamma$。用 $\Gamma/U$ 的置换表示和固定域的平凡 Hecke 特征比较。原库的显式公式把零时间核上置换特征标的 Haar 平均识别为上述阶数，平凡特征给出的上界为 $1$。若 $\gamma(\ker\mathrm{pos})\subset U$，每个核元素都至少固定一个陪集，因而平均值恰为 $1$。连续性及 Haar 测度的满支撑使单位元的固定点数也等于 $1$，即 $U=\Gamma$。紧像若为真子群，可经有限商分离并包含于某个真开子群，矛盾。由 [Motion.lean](Gaussian/Motion.lean)，$\pi_\gamma$ 满射且为商映射。
+
+**二、从正时间支撑恢复局部性。** 原库的 [Matches.setting](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/Main.lean#L33-L50) 与 [PrimeLengths](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Crossings/PrimeLengths.lean#L215-L224) 给出交叉测度及几乎处处的基本周期。所需 `Zeros.Riemann` 由原库证明项 `Zeros.riemann Main.riemann` 提供。它在此是实际导入的定理，核验范围以本项目导入图为限。
+
+[Reconstruction.lean](Gaussian/Reconstruction.lean) 用局部交叉测度的支撑刻画非单位稳定子。通过测度的分解和可数个时间层的交，可保证分点测度在每个指定时间层上几乎处处落入总切片的支撑。对一个给定的正时间稳定子，在它的小邻域中，其他稳定子的时间差小于基本周期，只可能为零。此邻域的正质量和支撑的闭性将上述几乎处处结论提升到每个正时间稳定子。这一步避免了对不可数个群元逐个取满测集。
+
+[Reverse.lean](Gaussian/Reverse.lean) 把非零的素理想幂项反推为局部命中。将对应素理想提升到代数闭包，取固定该数域的剩余 Frobenius，再按理想幂次迭代。结合第一轮的正向推导，结论对非正规域及分歧素数有效。[Support.lean](Gaussian/Support.lean) 利用非负、局部常值的置换特征标把任意支撑点的开子群命中传给局部群。仅在确定圆分标量时使用原库对全局惯性正规闭包的同余。假定某个支撑值不在局部切片的共轭并内，紧性给出分离它的有限商。上文的圆分时钟在该商中排除错误的幂次，与开子群命中矛盾。故次数 $j>0$ 的每个稳定子标签都在某个 $p$ 上处所具有剩余作用 $u\mapsto u^{p^j}$。此时处所仍可随元素变化。
+
+**三、排除混合处所。** [Mixed.lean](Gaussian/Mixed.lean) 给出一个直接的算术证明。若两个首次返回 $x,y$ 分别在不同的 $v,w$ 上是 Frobenius，取代数整数 $a$ 在 $v$ 处非零模素理想而在 $w$ 处为零。需要交换两者时，后面的论证也适用于反序相乘。取 $r\ge 2$ 使每个绝对 Galois 元的 $r$ 次幂固定 $a$，令
+$$
+m=p^r-1,\qquad \zeta\text{ 为本原 }m\text{ 次单位根},\qquad
+b^m=1+(\zeta-1)a^m.
+$$
+在任一 $u\mid p$，对 $a$ 用该处的 Frobenius，得 $\bar a^{p^r}=\bar a$，故 $\bar a^m\in\{0,1\}$。于是 $b$ 处处为单位，$\bar b^m\in\{1,\bar\zeta\}$。在 $v,w$ 处用剩余作用，结合 $p\nmid m$ 时单位的 $m$ 次根的单根性，得到 $x^r b=\zeta b$、$y^r b=b$。两者的积使 $b$ 乘 $\zeta$。若该积在任何 $u$ 上有次数 $2r$，模 $u$ 的倍数必为
+$$
+(\bar b^m)^{p^r+1}\in\{1,\bar\zeta^2\},
+$$
+两者都不等于 $\bar\zeta$。这里 $m>1$，也覆盖 $p=2$。矛盾表明首次返回全部落在同一处所。存在首次返回，加上非单位元不能固定两个不同处所，保证其唯一性。
+
+**四、恢复全部标签。** [Concentration.lean](Gaussian/Concentration.lean) 对每个固定基本周期为 $\log p$ 的点，应用原库的单轨道交叉下界。对所有 $j>0$，次数 $j$ 的共轭并至少承载 $\log p$ 的质量，恰好是整个切片质量。因此第一轮定理中的集中性成立。这里使用的是质量下界和总量相等，没有给单点的条件分布预设 Haar 性。稳定子闭且时间映射的紧集原像紧，给出切片紧性。套用第一轮结论得到 $D_{x,p}=S_v$，再利用周期整除性重组运动像。上述各步最后在 [Curve.lean](Gaussian/Curve.lean) 和 [Main.lean](Gaussian/Main.lean) 汇合。
+
+### 独立标记和张量曲线
+
+* 对任一 `Zones` 结构 $A$，假定它在 $p$ 上的素除子阶数与 $c$ 的阶数几乎处处相同。`zone_criterion` 证明了以下两件事等价。其一，在该处所测度下几乎处处，每个首次返回都是独立选出之点上的真实 Frobenius。其二，该标记几乎处处就是定理 G 的唯一处所。第一件事用的是点处惯性群，不能直接用正规闭包替代。
+* `compare_at_prime` 比较任何满足 [Marked 的原定义](Comparison.lean#L530-L541) 的另一侧 $N$。要求运动投影为商映射，周期为整数倍且首次返回存在，稳定子各时间片紧，并且首次返回像恰是 $v$ 的全体算术 Frobenius。则整群与整个运动像相等。各自按运动核约化后的轨道有唯一的同胚，将运动相同的代表送到同一对应类。最后的唯一性包含基点条件。
+* [卷 I 的点定理](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365) 与[比较正文](Comparison.zh.md)说明如何在文字层面读出张量曲线一侧的输入。Lean 验证的是对任意满足这些条件的 $N$ 的结论，没有在 Lean 内构造 OpenAI 的底层曲线。约化齐性空间也未被识别为未经约化的全空间。
+
+### 闭子群、无穷扩张与惯性
+
+对任意闭子群 $H\le\Gamma$、$a\in\Gamma$ 及 $j\ge0$，[Closed.lean](Gaussian/Closed.lean) 证明
+$$
+aH\cap S_v(j)\ne\varnothing
+\quad\Longleftrightarrow\quad
+\forall b\in\mathcal O_{\overline{\mathbf Q}}^H,\quad
+a b\equiv b^{p^j}\pmod{\mathfrak p_v}.
+$$
+正向取任一提升即可。反向用原库 `exists_comp_eq` 对两个满的剩余环同态应用不变元判据，选出同一个 $h\in H$ 使 $a h$ 在全部代数整数上满足同余。对固定域 $K$，不变整数正是 $\mathcal O_K$ 的像。不要求 $K$ 有限或正规。在 Galois 情况得到 $\mathrm{Gal}(K/\mathbf Q)$ 中剩余作用的精确像，特别地，$j=0$ 给出惯性群的满像。
+
+对于向下有向的任意非空闭子群族 $H_i$，若每层的 $aH_i$ 都有提升，则 $a(\bigcap H_i)$ 也有提升。证明在紧切片中使用有限交性质。更一般地，兼容的有限层陪集本身在紧群中有公共代表，再应用该结论。后一句是从同样的紧性在纸面上推出，`inter_lifts` 的 Lean 版本使用固定的 $a$。这不涉及任意高阶几何对象的下降。
+
+[Inertia.lean](Gaussian/Inertia.lean) 在 $p^n$ 次圆分域利用全分歧给出整个有限 Galois 群的像。取 $n=2$ 即可保证 $I_v$ 对每个 $p$ 都非平凡。非单位元至多固定一个处所，所以 $I_v\subseteq I_w$ 当且仅当 $v=w$。据此，原来抽象的自然变换分类可直接用于这些绝对处所。惯性轨道函子间的自然变换恰由满足 $a v=w$ 的 $a\in\Gamma$ 给出，两个元给出同一变换当且仅当相差左侧的 $I_w$ 元。每个变换皆可逆并与所有整数次数的返回相容。
+
+### 反向核查
+
+最容易混淆的三处是量词、局部性和几何对象。支撑论证先控制正整数时间的全部群元，再排除不同绝对处所，最后才恢复零次和负次。任何单次迹的平均都不能独自承担这三步。取闭子群交时，提升的是有兼容陪集条件的数据。整个证明给出运动像及其约化轨道，尚未把核、原始点的全部附加数据、层范畴或交理论一起恢复。

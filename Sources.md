@@ -47,3 +47,9 @@ Kummer 标记是正文 1.3 的另行论证。它使用有限扩张、剩余域�
 ## 源码验收
 
 [新增验证](SourceBridge.zh.md)把若干原先仅在文字中说明的算术输入接入了 Gaussian 实际源文件。所用的 [Lean 模块清单](GaussianSources.json)单独锁定每个源文件。原文索引中的 Challenge 仍仅供定位。
+
+## 定理 G 的原库入口
+
+* [匹配假设](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/Defs.lean#L17-L22) 和[推出交叉测度条件](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/Main.lean#L33-L50)。
+* [原库 Riemann 证明入口](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/RiemannHypothesisAndCodes.lean)、[函数方程刚性](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/FunctionalEquationRigidity.lean)及[周期计算](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Crossings/PrimeLengths.lean)。
+* [闭子群上的同余提升](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Arithmetic/GaloisFrobenius.lean#L31-L62)。在 [Closed.lean](Gaussian/Closed.lean) 中使用其 `exists_comp_eq`。

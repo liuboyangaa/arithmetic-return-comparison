@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Gaussian theorem in Lean
+
+[Gaussian/Main.lean](Gaussian/Main.lean) proves `gaussian_return` and `compare_at_prime` using the upstream definition [Matches](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/Defs.lean#L17-L22) in its original curve context. For every prime, including 2 and 3, the weighted almost-everywhere result reconstructs a unique absolute place and the full projected stabilizer. It needs no separate hypothesis of surjectivity, a chosen place, support concentration or the Riemann hypothesis. The last input is obtained from the pinned project's own proof. Matches itself includes arithmetic and large-prime congruence hypotheses.
+
+[Closed.lean](Gaussian/Closed.lean) proves a residue lifting criterion for every closed subgroup, with an intersection theorem for directed towers. [Inertia.lean](Gaussian/Inertia.lean) identifies the inertia image even over infinite Galois extensions and proves the classification of natural maps on the original absolute places. [The source-level proof](SourceBridge.zh.md) separates this result from identification of an independent zone mark and describes the conditional tensor-curve interface.
+
 ## Main theorem in the written comparison
 
 Fix an algebraic closure of the rationals, a prime $p$, arithmetic Frobenius and the time coordinate $\log p$. Given the source results listed in [Sources.md](Sources.md), for almost every Gaussian place with respect to its curve weight at $p$ there is a unique prolongation $w$ such that the image of its stabilizer under time and Galois is
@@ -37,7 +43,7 @@ $$
 
 Even without assuming invertibility or Frobenius compatibility, every such map is an isomorphism and intertwines Frobenius. There are no maps across distinct rational primes. The automorphism group is the profinite completion of the integers. A common integer power of Frobenius suffices on any prescribed finite list of covers.
 
-A single finite cover detects the obstruction to aligning two different marks with one target while respecting both quotient maps from the same sheets. This does not assert that the two marks differ in either original construction. The arithmetic input separating distinct inertia groups is proved in writing by a quadratic extension ramified at one place and split at the other. The Lean theorem isolates this input as a hypothesis. An alternative argument assuming compatibility with the first return avoids this extra hypothesis.
+A single finite cover detects the obstruction to aligning two different marks with one target while respecting both quotient maps from the same sheets. This does not assert that the two marks differ in either original construction. The arithmetic input separating distinct inertia groups is proved in writing by a quadratic extension ramified at one place and split at the other. The standalone theorem isolates this input as a hypothesis. The Gaussian development now proves it directly using cyclotomic ramification and separation of places. An alternative argument assuming compatibility with the first return avoids this extra hypothesis.
 
 ## Further results and limits
 
