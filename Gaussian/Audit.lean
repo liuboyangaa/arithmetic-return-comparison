@@ -140,6 +140,63 @@ import Gaussian.CopyPeriods
 import Gaussian.FieldPeriods
 import Gaussian.GeometricPeriods
 import Gaussian.ExactRow
+import Gaussian.DegreeOne
+import Gaussian.TraceReadings
+import Gaussian.SpectralRecovery
+import Gaussian.CharacterTables
+import Gaussian.CharacterRange
+import Gaussian.CommonCharacters
+import Gaussian.FieldPoint
+import Gaussian.PeriodPlace
+import Gaussian.Branches
+import Gaussian.OpenReturns
+import Gaussian.BranchConjugacy
+import Gaussian.PointedTables
+import Gaussian.BranchDensity
+import Gaussian.ChangeField
+import Gaussian.AlignedTransport
+import Gaussian.CharacterDiagram
+import Gaussian.DiagramMaps
+import Gaussian.RawWeil
+import Gaussian.MatrixParameters
+import Gaussian.ParameterTests
+import Gaussian.Correspondence
+import Gaussian.LawsComparison
+import Gaussian.RationalTests
+import Gaussian.ParameterRank
+import Gaussian.AllLifts
+import Gaussian.RestrictTests
+import Gaussian.MoveTests
+import Gaussian.MoveParameters
+import Gaussian.TestPowers
+import Gaussian.CharacterSpectra
+import Gaussian.LambdaCompatibility
+import Gaussian.ChangeDegree
+import Gaussian.OpenTests
+import Gaussian.SheetTables
+import Gaussian.OrbitFormulas
+import Gaussian.LineHeight
+import Gaussian.NullHeight
+import Gaussian.ScalarGrowth
+import Gaussian.Distortion
+import Gaussian.Expands
+import Gaussian.ExpansionTest
+import Gaussian.ScalarTest
+import Gaussian.Response
+import Gaussian.RationalProbe
+import Gaussian.AlignedPlaces
+import Gaussian.ScalarProjection
+import Gaussian.StableHeights
+import Gaussian.AbsoluteHeight
+import Gaussian.HeightSeminorm
+import Gaussian.CompressHeight
+import Gaussian.SingleGap
+import Gaussian.Readings
+import Gaussian.NoOtherMass
+import Gaussian.ReadingsOrder
+import Gaussian.HeightCriterion
+import Gaussian.IntrinsicGap
+import Gaussian.ExactPrice
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -836,3 +893,211 @@ import Gaussian.ExactRow
 #print axioms ReturnComparison.Gaussian.exact_row_periods
 #print axioms ReturnComparison.Gaussian.exact_evaluation
 #print axioms ReturnComparison.Gaussian.base_exact_evaluation
+#print axioms ReturnComparison.Gaussian.Spectrum.degree_one
+#print axioms ReturnComparison.Gaussian.Spectrum.degree_one_dense
+#print axioms ReturnComparison.Gaussian.Spectrum.degree_one_ext
+#print axioms ReturnComparison.Gaussian.Spectrum.unitary_compact
+#print axioms ReturnComparison.Gaussian.Spectrum.tr_continuous
+#print axioms ReturnComparison.Gaussian.Spectrum.Reads.all
+#print axioms ReturnComparison.Gaussian.Spectrum.Reads.iff
+#print axioms ReturnComparison.Gaussian.Spectrum.Reads.unique
+#print axioms ReturnComparison.Gaussian.Spectrum.Reads.dimension
+#print axioms ReturnComparison.Gaussian.Spectrum.reads_of_spectrum
+#print axioms ReturnComparison.Gaussian.Spectrum.Reads.roots
+#print axioms ReturnComparison.Gaussian.Spectrum.Reads.congr
+#print axioms ReturnComparison.Gaussian.Spectrum.spectrum_iff
+#print axioms ReturnComparison.Gaussian.Spectrum.represented_iff
+#print axioms ReturnComparison.Gaussian.Spectrum.exists_rep
+#print axioms ReturnComparison.Gaussian.Spectrum.table_eq
+#print axioms ReturnComparison.Gaussian.Spectrum.testPoint_spec
+#print axioms ReturnComparison.Gaussian.Spectrum.record_iff
+#print axioms ReturnComparison.Gaussian.Spectrum.record_injective
+#print axioms ReturnComparison.Gaussian.Spectrum.record_range
+#print axioms ReturnComparison.Gaussian.Spectrum.record_absolute
+#print axioms ReturnComparison.Gaussian.Spectrum.observation_unique
+#print axioms ReturnComparison.Gaussian.Spectrum.absolute_match
+#print axioms ReturnComparison.Gaussian.Spectrum.spectral_value
+#print axioms ReturnComparison.Gaussian.Spectrum.spectral_record
+#print axioms ReturnComparison.Gaussian.Spectrum.eigenvalues_iff
+#print axioms ReturnComparison.Gaussian.Spectrum.match_all_primes
+#print axioms ReturnComparison.Gaussian.Spectrum.match_dimension
+#print axioms ReturnComparison.Gaussian.Spectrum.match_rank
+#print axioms ReturnComparison.Gaussian.Spectrum.chart_graph
+#print axioms ReturnComparison.Gaussian.Spectrum.chart_special
+#print axioms ReturnComparison.Gaussian.Spectrum.chart_periods
+#print axioms ReturnComparison.Gaussian.Spectrum.length_over
+#print axioms ReturnComparison.Gaussian.Spectrum.period_place
+#print axioms ReturnComparison.Gaussian.Spectrum.frobenius_iff_step
+#print axioms ReturnComparison.Gaussian.Spectrum.above_open
+#print axioms ReturnComparison.Gaussian.Spectrum.Marked.mem
+#print axioms ReturnComparison.Gaussian.Spectrum.Marked.step
+#print axioms ReturnComparison.Gaussian.Spectrum.marked_exists
+#print axioms ReturnComparison.Gaussian.Spectrum.frobenius_marked
+#print axioms ReturnComparison.Gaussian.Spectrum.kills_inertias
+#print axioms ReturnComparison.Gaussian.Spectrum.large_powers
+#print axioms ReturnComparison.Gaussian.Spectrum.degree_test
+#print axioms ReturnComparison.Gaussian.Spectrum.over_same_branch
+#print axioms ReturnComparison.Gaussian.Spectrum.conjugate_branch
+#print axioms ReturnComparison.Gaussian.Spectrum.same_branch
+#print axioms ReturnComparison.Gaussian.Spectrum.readout_eq
+#print axioms ReturnComparison.Gaussian.Spectrum.probe_marked
+#print axioms ReturnComparison.Gaussian.Spectrum.input_eq
+#print axioms ReturnComparison.Gaussian.Spectrum.input_marked
+#print axioms ReturnComparison.Gaussian.Spectrum.all_inputs
+#print axioms ReturnComparison.Gaussian.Spectrum.branch_dense
+#print axioms ReturnComparison.Gaussian.Spectrum.observe_injective
+#print axioms ReturnComparison.Gaussian.Spectrum.Sends.one
+#print axioms ReturnComparison.Gaussian.Spectrum.Sends.degree
+#print axioms ReturnComparison.Gaussian.Spectrum.Sends.tendsto
+#print axioms ReturnComparison.Gaussian.Spectrum.observe_pull
+#print axioms ReturnComparison.Gaussian.Spectrum.inner_transport
+#print axioms ReturnComparison.Gaussian.Spectrum.restriction_transport
+#print axioms ReturnComparison.Gaussian.Spectrum.aligned_transport
+#print axioms ReturnComparison.Gaussian.Spectrum.readings_le
+#print axioms ReturnComparison.Gaussian.Spectrum.same_absolute
+#print axioms ReturnComparison.Gaussian.Spectrum.unique_diagram
+#print axioms ReturnComparison.Gaussian.Spectrum.absolute_diagram
+#print axioms ReturnComparison.Gaussian.Spectrum.pull_unique
+#print axioms ReturnComparison.Gaussian.Spectrum.diagram_natural
+#print axioms ReturnComparison.Gaussian.Spectrum.field_action
+#print axioms ReturnComparison.Gaussian.Spectrum.diagram_transitive
+#print axioms ReturnComparison.Gaussian.Parameters.prime_hit
+#print axioms ReturnComparison.Gaussian.Parameters.prime_over
+#print axioms ReturnComparison.Gaussian.Parameters.residue_norm
+#print axioms ReturnComparison.Gaussian.Parameters.change_degree
+#print axioms ReturnComparison.Gaussian.Parameters.projects_loc
+#print axioms ReturnComparison.Gaussian.Parameters.loc_in_field
+#print axioms ReturnComparison.Gaussian.Parameters.on_field
+#print axioms ReturnComparison.Gaussian.Parameters.is_rep
+#print axioms ReturnComparison.Gaussian.Parameters.matrix_form
+#print axioms ReturnComparison.Gaussian.Parameters.values_eq
+#print axioms ReturnComparison.Gaussian.Parameters.Test.weil
+#print axioms ReturnComparison.Gaussian.Parameters.reads_unr
+#print axioms ReturnComparison.Gaussian.Parameters.of_laws
+#print axioms ReturnComparison.Gaussian.Parameters.moment_eq
+#print axioms ReturnComparison.Gaussian.Parameters.spherical_iff
+#print axioms ReturnComparison.Gaussian.Parameters.recording_injective
+#print axioms ReturnComparison.Gaussian.Parameters.recording_image
+#print axioms ReturnComparison.Gaussian.Parameters.unique_comparison
+#print axioms ReturnComparison.Gaussian.Parameters.comparison_of_laws
+#print axioms ReturnComparison.Gaussian.Parameters.shared_parameters
+#print axioms ReturnComparison.Gaussian.Parameters.Test.above
+#print axioms ReturnComparison.Gaussian.Parameters.Test.prime_unique
+#print axioms ReturnComparison.Gaussian.Parameters.tests_rational
+#print axioms ReturnComparison.Gaussian.Parameters.recordings_eq
+#print axioms ReturnComparison.Gaussian.Parameters.exists_below
+#print axioms ReturnComparison.Gaussian.Parameters.degree_zero
+#print axioms ReturnComparison.Gaussian.Parameters.loc_id
+#print axioms ReturnComparison.Gaussian.Parameters.rank_agrees
+#print axioms ReturnComparison.Gaussian.Parameters.dimension
+#print axioms ReturnComparison.Gaussian.Parameters.Test.at_lift
+#print axioms ReturnComparison.Gaussian.Parameters.Test.prime_choice
+#print axioms ReturnComparison.Gaussian.Parameters.any_lift
+#print axioms ReturnComparison.Gaussian.Parameters.all_lifts
+#print axioms ReturnComparison.Gaussian.Parameters.lower_norm
+#print axioms ReturnComparison.Gaussian.Parameters.restrict_degree
+#print axioms ReturnComparison.Gaussian.Parameters.down_value
+#print axioms ReturnComparison.Gaussian.Parameters.restrict_eq
+#print axioms ReturnComparison.Gaussian.Parameters.restrict_compatible
+#print axioms ReturnComparison.Gaussian.Parameters.prime_move
+#print axioms ReturnComparison.Gaussian.Parameters.loc_move
+#print axioms ReturnComparison.Gaussian.Parameters.deg_move
+#print axioms ReturnComparison.Gaussian.Parameters.move_eq
+#print axioms ReturnComparison.Gaussian.Parameters.move_compatible
+#print axioms ReturnComparison.Gaussian.Parameters.deg_mul
+#print axioms ReturnComparison.Gaussian.Parameters.deg_pow
+#print axioms ReturnComparison.Gaussian.Parameters.w_pow
+#print axioms ReturnComparison.Gaussian.Parameters.loc_pow
+#print axioms ReturnComparison.Gaussian.Parameters.power_value
+#print axioms ReturnComparison.Gaussian.Parameters.power_match
+#print axioms ReturnComparison.Gaussian.Parameters.full_spectrum
+#print axioms ReturnComparison.Gaussian.Parameters.trace_weights
+#print axioms ReturnComparison.Gaussian.Parameters.weights_spec
+#print axioms ReturnComparison.Gaussian.Parameters.weights_match
+#print axioms ReturnComparison.Gaussian.Parameters.transform_compatible
+#print axioms ReturnComparison.Gaussian.Parameters.polynomial_compatible
+#print axioms ReturnComparison.Gaussian.Parameters.exterior_compatible
+#print axioms ReturnComparison.Gaussian.Parameters.symmetric_compatible
+#print axioms ReturnComparison.Gaussian.Parameters.dual_compatible
+#print axioms ReturnComparison.Gaussian.Parameters.clear_degree
+#print axioms ReturnComparison.Gaussian.Parameters.branch_degree
+#print axioms ReturnComparison.Gaussian.Parameters.Test.retarget
+#print axioms ReturnComparison.Gaussian.Parameters.projection
+#print axioms ReturnComparison.Gaussian.Parameters.same_input
+#print axioms ReturnComparison.Gaussian.Parameters.zero_on
+#print axioms ReturnComparison.Gaussian.Parameters.test_fixed
+#print axioms ReturnComparison.Gaussian.Parameters.zero_extension_match
+#print axioms ReturnComparison.Gaussian.Parameters.unshift
+#print axioms ReturnComparison.Gaussian.Parameters.shift_zero
+#print axioms ReturnComparison.Gaussian.Parameters.sheets_match
+#print axioms ReturnComparison.Gaussian.Parameters.cycle_formula
+#print axioms ReturnComparison.Gaussian.Parameters.galois_compatible
+#print axioms ReturnComparison.Gaussian.Parameters.preserves_formula
+#print axioms ReturnComparison.Gaussian.Parameters.induction_sum
+#print axioms ReturnComparison.Gaussian.Parameters.induction_product
+#print axioms ReturnComparison.Gaussian.Scalars.diagonal_image
+#print axioms ReturnComparison.Gaussian.Scalars.line_height
+#print axioms ReturnComparison.Gaussian.Scalars.ratio_height
+#print axioms ReturnComparison.Gaussian.Scalars.null_order
+#print axioms ReturnComparison.Gaussian.Scalars.order_le
+#print axioms ReturnComparison.Gaussian.Scalars.invisible_change
+#print axioms ReturnComparison.Gaussian.Scalars.bounded_outside
+#print axioms ReturnComparison.Gaussian.Scalars.log_simple
+#print axioms ReturnComparison.Gaussian.Scalars.scalar_size
+#print axioms ReturnComparison.Gaussian.Scalars.scalar_mul
+#print axioms ReturnComparison.Gaussian.Scalars.log_inv
+#print axioms ReturnComparison.Gaussian.Scalars.div_inv
+#print axioms ReturnComparison.Gaussian.Scalars.scalar_measures
+#print axioms ReturnComparison.Gaussian.Scalars.distortion_eq
+#print axioms ReturnComparison.Gaussian.Scalars.simple_pos
+#print axioms ReturnComparison.Gaussian.Scalars.div_pos
+#print axioms ReturnComparison.Gaussian.Scalars.expands
+#print axioms ReturnComparison.Gaussian.Scalars.eq_of_expansion
+#print axioms ReturnComparison.Gaussian.Scalars.nonneg
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_selects
+#print axioms ReturnComparison.Gaussian.Scalars.detects_change
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_response
+#print axioms ReturnComparison.Gaussian.Scalars.ord_local_eq
+#print axioms ReturnComparison.Gaussian.Scalars.finite_probe
+#print axioms ReturnComparison.Gaussian.Scalars.infinite_probe
+#print axioms ReturnComparison.Gaussian.Scalars.rational_probe
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_weight
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_order
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_measure
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_mark
+#print axioms ReturnComparison.Gaussian.Scalars.twisted_eq
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_tied
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_projection
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_identity
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_stable
+#print axioms ReturnComparison.Gaussian.Scalars.base_aligned
+#print axioms ReturnComparison.Gaussian.Scalars.instability_cost
+#print axioms ReturnComparison.Gaussian.Scalars.equal_degree
+#print axioms ReturnComparison.Gaussian.Scalars.difference_mul
+#print axioms ReturnComparison.Gaussian.Scalars.difference_inv
+#print axioms ReturnComparison.Gaussian.Scalars.distortion_abs
+#print axioms ReturnComparison.Gaussian.Scalars.difference_pow
+#print axioms ReturnComparison.Gaussian.Scalars.abs_multiple
+#print axioms ReturnComparison.Gaussian.Scalars.height_pow
+#print axioms ReturnComparison.Gaussian.Scalars.height_inv
+#print axioms ReturnComparison.Gaussian.Scalars.height_mul
+#print axioms ReturnComparison.Gaussian.Scalars.height_locally_constant
+#print axioms ReturnComparison.Gaussian.Scalars.of_quotient
+#print axioms ReturnComparison.Gaussian.Scalars.compress
+#print axioms ReturnComparison.Gaussian.Scalars.simultaneous_height
+#print axioms ReturnComparison.Gaussian.Scalars.single_gap
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_readings
+#print axioms ReturnComparison.Gaussian.Scalars.reading_pointwise
+#print axioms ReturnComparison.Gaussian.Scalars.simple_plus
+#print axioms ReturnComparison.Gaussian.Scalars.null_majorant
+#print axioms ReturnComparison.Gaussian.Scalars.no_other_mass
+#print axioms ReturnComparison.Gaussian.Scalars.readings_order
+#print axioms ReturnComparison.Gaussian.Scalars.readings_response
+#print axioms ReturnComparison.Gaussian.Scalars.equal_cost_zero
+#print axioms ReturnComparison.Gaussian.Scalars.signed_cost_zero
+#print axioms ReturnComparison.Gaussian.Scalars.aligned_iff
+#print axioms ReturnComparison.Gaussian.Scalars.tied_tests
+#print axioms ReturnComparison.Gaussian.Scalars.intrinsic_gap
+#print axioms ReturnComparison.Gaussian.Scalars.unstable_gap
+#print axioms ReturnComparison.Gaussian.Scalars.readings_split
+#print axioms ReturnComparison.Gaussian.Scalars.exact_price
