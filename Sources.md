@@ -81,3 +81,9 @@ Kummer 标记是正文 1.3 的另行论证。它使用有限扩张、剩余域�
 * [Gaussian 的上编号](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/Ramification/LocalFields/UpperNumbering.lean)、[算子专门化与点的唯一性](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/QuaternionForms/Specialisation/Points/Main.lean#L13-L70)。
 * [实现和部分复制](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Integers/CoverAsCurve.lean#L13-L65)、[单测试均值](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Integers/AbsoluteGalois/Main.lean#L26-L37)、[嵌入方向的测度与周期](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Integers/ExtensionPlaces.lean)。
 * [Arithmetic Tensor Curve I 的局部测度公式](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L24820-L24838)。
+
+## 特征标与标量矩阵
+
+* [LanglandsGroupTheory 的绝对性、Frobenius 与态射](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/LanglandsGroup/Defs.lean)、[素处标记](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/LanglandsGroup/PrimeLabels/Defs.lean)。
+* [最终 Datum、Unr、Attached 和 Laws](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Reciprocity/LocalLanglands/Compatibility/Interface.lean#L14-L92)。
+* [原始 Mx 及其 D² 大小条件](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Model/UltraMatrices.lean)、[Zones 和 Selects](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Model/PrimeDivisors.lean#L61-L105)。

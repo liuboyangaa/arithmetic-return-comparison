@@ -147,9 +147,76 @@
     "Gaussian.CopyPeriods",
     "Gaussian.FieldPeriods",
     "Gaussian.GeometricPeriods",
-    "Gaussian.ExactRow"
+    "Gaussian.ExactRow",
+    "Gaussian.DegreeOne",
+    "Gaussian.TraceReadings",
+    "Gaussian.SpectralRecovery",
+    "Gaussian.CharacterTables",
+    "Gaussian.CharacterRange",
+    "Gaussian.CommonCharacters",
+    "Gaussian.FieldPoint",
+    "Gaussian.PeriodPlace",
+    "Gaussian.Branches",
+    "Gaussian.OpenReturns",
+    "Gaussian.BranchConjugacy",
+    "Gaussian.PointedTables",
+    "Gaussian.BranchDensity",
+    "Gaussian.ChangeField",
+    "Gaussian.AlignedTransport",
+    "Gaussian.CharacterDiagram",
+    "Gaussian.DiagramMaps",
+    "Gaussian.RawWeil",
+    "Gaussian.MatrixParameters",
+    "Gaussian.ParameterTests",
+    "Gaussian.Correspondence",
+    "Gaussian.LawsComparison",
+    "Gaussian.RationalTests",
+    "Gaussian.ParameterRank",
+    "Gaussian.AllLifts",
+    "Gaussian.RestrictTests",
+    "Gaussian.MoveTests",
+    "Gaussian.MoveParameters",
+    "Gaussian.TestPowers",
+    "Gaussian.CharacterSpectra",
+    "Gaussian.LambdaCompatibility",
+    "Gaussian.ChangeDegree",
+    "Gaussian.OpenTests",
+    "Gaussian.SheetTables",
+    "Gaussian.OrbitFormulas",
+    "Gaussian.LineHeight",
+    "Gaussian.NullHeight",
+    "Gaussian.ScalarGrowth",
+    "Gaussian.Distortion",
+    "Gaussian.Expands",
+    "Gaussian.ExpansionTest",
+    "Gaussian.ScalarTest",
+    "Gaussian.Response",
+    "Gaussian.RationalProbe",
+    "Gaussian.AlignedPlaces",
+    "Gaussian.ScalarProjection",
+    "Gaussian.StableHeights",
+    "Gaussian.AbsoluteHeight",
+    "Gaussian.HeightSeminorm",
+    "Gaussian.CompressHeight",
+    "Gaussian.SingleGap",
+    "Gaussian.Readings",
+    "Gaussian.NoOtherMass",
+    "Gaussian.ReadingsOrder",
+    "Gaussian.HeightCriterion",
+    "Gaussian.IntrinsicGap",
+    "Gaussian.ExactPrice"
   ],
   "upstream": {
+    "AutomorphicForms.GeneralLinear.EveryPlace.Statement": {
+      "sha256": "be11a110c59ed20c013aaa3dafc077a300610d0a9d1b738b72b5805eceefed30",
+      "imports": []
+    },
+    "Functoriality.SmallRank.Statements.CuspForms.Statement": {
+      "sha256": "c074bdcdde50e7eb5282e5f087199c41ec9bc1d293287fde0ab714df9c3b7a17",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.EveryPlace.Statement"
+      ]
+    },
     "GaussianModel.FiniteCovers.Algebraicity.Averages.Basic": {
       "sha256": "8f5273df01457df393d9f7e56f06fad9edd9319187955a66424f28f28daa55e7",
       "imports": [
@@ -19723,6 +19790,12 @@
       "imports": [
         "GaussianModel.SteinbergRankThree.Automorphic.GL3.ConverseTheorem.Weights.Statement",
         "Motives.SquareRootCancellation.Statement"
+      ]
+    },
+    "Reciprocity.LocalLanglands.Compatibility.Interface": {
+      "sha256": "85de307f50b0f1643fd802e66c9e15b0f66f62f111cbc2d95fe558b87dee8a2c",
+      "imports": [
+        "Functoriality.SmallRank.Statements.CuspForms.Statement"
       ]
     }
   }
