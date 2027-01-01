@@ -140,7 +140,16 @@ for n, used in rows:
     bad = {a.strip() for a in used.split(",") if a.strip()} - {"Classical.choice", "propext", "Quot.sound"}
     check(not bad, "Extra dependencies for " + n + " " + str(bad))
 print("Checked", len(rows), "source-bridge theorem dependency reports", flush=True)
-subprocess.run(["leanchecker", "-v", *names, "Gaussian.Audit"], env=env, check=True)
+# A single module prefix avoids repeating the search-path walk for
+# every individual module. Require the exact list of replayed modules.
+expected = sorted([*names, "Gaussian.Audit"])
+replay = subprocess.run(["leanchecker", "-v", "Gaussian"], env=env, stdout=subprocess.PIPE,
+                        stderr=subprocess.STDOUT, encoding="utf-8", errors="replace")
+print(replay.stdout, end="", flush=True)
+check(replay.returncode == 0, "Module replay failed")
+ran = re.findall(r"(?m)^replaying (\S+)$", replay.stdout)
+check(sorted(ran) == expected, "Replayed module list differs from the locked comparison")
+print("Matched", len(ran), "module replays", flush=True)
 if args.fresh:
     subprocess.run(["leanchecker", "-v", "--fresh", "Gaussian.Audit"], env=env, check=True)
 print("PASS", flush=True)

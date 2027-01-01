@@ -4,6 +4,14 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Independent marks and fixed Weil projections
+
+[Independent marks](IndependentTests.zh.md) gives an all-prime first-return theorem from an arithmetic realization after extension. Within the stated rational frame, approximation one algebraic scalar at a time is equivalent to exact accuracy. A failed test gives one scalar separating every trial and every Galois relabeling. The countermodel has a matrix rule on an auxiliary trial. A matrix rule for the altered marking itself remains open.
+
+[Fixed Weil projections](FixedWeil.zh.md) proves a necessary and sufficient rank-one condition for correcting a rational comparison to lie over a prescribed Weil group. It also gives two conditional all-field comparisons, including one with asymmetric local hypotheses. Over the rational field the second isomorphism need only preserve the specified centered irreducible labels over the fixed Weil projection. The exact ambiguity is conjugation by its kernel.
+
+Both notes distinguish Lean theorems from paper inputs and from hypotheses still requiring verification. No conclusion of full geometric equivalence or intrinsic inequivalence follows at this stage.
+
 ## Closed extensions, marked data and global groups
 
 [Closed extensions](ClosedExtensions.zh.md) compares two independently charted closed extensions of one Gaussian translation system, including Galois readouts and conjugacy at each place. A first realization of the final Langlands laws is still needed. The same note gives an absolute base with exact first returns at all primes, audits the hypothesis on independently marked zones and proves a categorical obstruction for models retaining specified ambient endomorphisms.

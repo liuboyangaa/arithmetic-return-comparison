@@ -321,7 +321,146 @@
     "Gaussian.SameAutomorphic",
     "Gaussian.SimultaneousFields",
     "Gaussian.ForgetsTime",
-    "Gaussian.FromModulus"
+    "Gaussian.FromModulus",
+    "Gaussian.AbsoluteContains",
+    "Gaussian.AboveProjection",
+    "Gaussian.ContinuousAbove",
+    "Gaussian.ReturnOnTop",
+    "Gaussian.ProjectsStab",
+    "Gaussian.OneWitness",
+    "Gaussian.ReadoutUp",
+    "Gaussian.FixedRow",
+    "Gaussian.SelectsOn",
+    "Gaussian.CommonReadout",
+    "Gaussian.ArithmeticProbes",
+    "Gaussian.SimultaneousStability",
+    "Gaussian.SpreadMap",
+    "Gaussian.RebindTheta",
+    "Gaussian.RationalComplete",
+    "Gaussian.CompactDescent",
+    "Gaussian.CompactBand",
+    "Gaussian.ReadoutAfter",
+    "Gaussian.CutDescent",
+    "Gaussian.RecognizeBand",
+    "Gaussian.ReturnsDown",
+    "Gaussian.SwapFamily",
+    "Gaussian.ExtensionReadout",
+    "Gaussian.CofiniteClass",
+    "Gaussian.SaturateRational",
+    "Gaussian.WithoutCurve",
+    "Gaussian.IndependentFields",
+    "Gaussian.FailureBound",
+    "Gaussian.WeightedFailure",
+    "Gaussian.Shortfall",
+    "Gaussian.ArithZones",
+    "Gaussian.JointBound",
+    "Gaussian.UpperPartition",
+    "Gaussian.LowerExclusion",
+    "Gaussian.SharpDescent",
+    "Gaussian.ArithmeticBalance",
+    "Gaussian.ClopenTest",
+    "Gaussian.FiniteTrials",
+    "Gaussian.ComparePrices",
+    "Gaussian.TrialRational",
+    "Gaussian.CompactRisk",
+    "Gaussian.OneAlignment",
+    "Gaussian.RiskCriterion",
+    "Gaussian.FiniteFit",
+    "Gaussian.FiniteSeparation",
+    "Gaussian.ArithmeticWitness",
+    "Gaussian.ValuationRatios",
+    "Gaussian.SplitTests",
+    "Gaussian.IsolatedValues",
+    "Gaussian.SignedDistance",
+    "Gaussian.ScalarProfile",
+    "Gaussian.SignedReading",
+    "Gaussian.SeparateCost",
+    "Gaussian.RationalLower",
+    "Gaussian.TrialDistance",
+    "Gaussian.UniformDistance",
+    "Gaussian.SpanTests",
+    "Gaussian.SimpleAgreement",
+    "Gaussian.ScalarFit",
+    "Gaussian.AbsoluteSeparation",
+    "Gaussian.IdeleDiagonal",
+    "Gaussian.AdeleTrace",
+    "Gaussian.IdeleFixed",
+    "Gaussian.ClassDescent",
+    "Gaussian.WeilPlaces",
+    "Gaussian.WeilTransfer",
+    "Gaussian.WeilFibre",
+    "Gaussian.WeilNorm",
+    "Gaussian.WeilBoundary",
+    "Gaussian.WeilCommutators",
+    "Gaussian.WeilAbelian",
+    "Gaussian.WeilPower",
+    "Gaussian.WeilCyclic",
+    "Gaussian.CyclicNorm",
+    "Gaussian.IdeleCross",
+    "Gaussian.CyclicVanish",
+    "Gaussian.IdeleRestriction",
+    "Gaussian.IdeleTower",
+    "Gaussian.IdelePrimary",
+    "Gaussian.IdeleIndex",
+    "Gaussian.IdeleVanish",
+    "Gaussian.WeilRestrict",
+    "Gaussian.WeilThrough",
+    "Gaussian.WeilDifference",
+    "Gaussian.WeilSolution",
+    "Gaussian.WeilBand",
+    "Gaussian.WeilClosed",
+    "Gaussian.WeilTower",
+    "Gaussian.WeilRigidity",
+    "Gaussian.WeilLocalRule",
+    "Gaussian.WeilNegative",
+    "Gaussian.WeilResidue",
+    "Gaussian.WeilShift",
+    "Gaussian.WeilHit",
+    "Gaussian.WeilValues",
+    "Gaussian.WeilCharacters",
+    "Gaussian.WeilReadings",
+    "Gaussian.WeilLinked",
+    "Gaussian.WeilAdjust",
+    "Gaussian.WeilExact",
+    "Gaussian.WeilComparison",
+    "Gaussian.WeilOriginal",
+    "Gaussian.WeilQuotients",
+    "Gaussian.RationalIdeles",
+    "Gaussian.RationalOrder",
+    "Gaussian.LargeDegrees",
+    "Gaussian.WeilCentral",
+    "Gaussian.WeilCompactCenter",
+    "Gaussian.WeilCenter",
+    "Gaussian.WeilSection",
+    "Gaussian.WeilAmbiguity",
+    "Gaussian.WeilWeight",
+    "Gaussian.WeilDetect",
+    "Gaussian.WeilIrreducibles",
+    "Gaussian.WeilLabels",
+    "Gaussian.WeilClasses",
+    "Gaussian.WeilUniqueness",
+    "Gaussian.WeilAdjusted",
+    "Gaussian.WeilOrbit",
+    "Gaussian.OriginalIsogeny",
+    "Gaussian.WeilTest",
+    "Gaussian.WeilBottom",
+    "Gaussian.WeilFiniteTied",
+    "Gaussian.WeilObserved",
+    "Gaussian.WeilRankOne",
+    "Gaussian.WeilCriterion",
+    "Gaussian.WeilNecessary",
+    "Gaussian.WeilNormalize",
+    "Gaussian.WeilProjection",
+    "Gaussian.WeilAllFields",
+    "Gaussian.WeilCyclotomic",
+    "Gaussian.WeilDegree",
+    "Gaussian.WeilDegreeRigid",
+    "Gaussian.WeilReadsLocal",
+    "Gaussian.WeilForceNorm",
+    "Gaussian.WeilCollapse",
+    "Gaussian.WeilSupport",
+    "Gaussian.WeilMixed",
+    "Gaussian.WeilMixedComparison"
   ],
   "upstream": {
     "AutomorphicForms.GeneralLinear.EveryPlace.Statement": {
@@ -392,10 +531,216 @@
         "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Steps"
       ]
     },
+    "AutomorphicForms.GeneralLinear.NumberFields.Statements.Complements.FieldClass": {
+      "sha256": "a08e9a473bd5e18cf0a32801ac400c66e44b6722354fed0b992963511a3bb554",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.Statements.LanglandsGroup.ShapeStatement": {
+      "sha256": "90c0444cfddd471548bfef5eab8e756bd8b64247da31c8df9d134608aa907746",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.Statements.Complements.FieldClass"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.Statements.LanglandsGroup.UniquenessStatement": {
+      "sha256": "308557f7d05d374c5908a08a422bfbb8c87926491630434aff4909f2a4fa3f4c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.Statements.LanglandsGroup.ShapeStatement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.Statement": {
+      "sha256": "7850f44eb4233e7b7ccf2fdde7abf8fe8247039b5000f6d08d8ef9fbcafc156f",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.EveryPlace.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.Statements.WeilGroup.Statement": {
+      "sha256": "f05069cf69104d6b6fed68d9d14a32c6c2dbb469e4eda6bd4344cf89967bca9e",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.Statements.Complements.FieldClass"
+      ]
+    },
+    "Functoriality.SmallRank.Assembly.GaloisComparison.ReducedHypotheses": {
+      "sha256": "2a1024b05881b6c0a351448286f67577960f27118ca31d26d4475ba44c057ed1",
+      "imports": [
+        "Functoriality.SmallRank.Assembly.GaloisComparison.Statement",
+        "Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.AuxiliaryPrimeChoice",
+        "Functoriality.SmallRank.GaloisRepresentations.LiftingRings.FlagStatement",
+        "Functoriality.SmallRank.GaloisRepresentations.LiftingRings.SteinbergStatement",
+        "Functoriality.SmallRank.GroupTheory.ResidualImage.AdjointStatement"
+      ]
+    },
+    "Functoriality.SmallRank.Assembly.GaloisComparison.Statement": {
+      "sha256": "429928473d51052cd47b1d273b037056153b12cad3634abc86cb953f28384f50",
+      "imports": [
+        "Functoriality.SmallRank.Statements.AutomorphyLifting.GlobalHypotheses",
+        "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.SymmetricPowers"
+      ]
+    },
+    "Functoriality.SmallRank.ClassFieldTheory.ArtinMap.Defs": {
+      "sha256": "2d1d19159f281a4ebb771f7df6a67df0228a3f48f286007c41e38f731fa78624",
+      "imports": [
+        "Functoriality.SmallRank.GaloisRepresentations.WeilDeligne.Defs"
+      ]
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.AuxiliaryPrimeChoice": {
+      "sha256": "33ff3921d2eae72eccf17e6593379f78bad2ce458f1d5c4b009e37aebe413623",
+      "imports": [
+        "Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.PrimeTrichotomy",
+        "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.Arithmetic"
+      ]
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.PrimeTrichotomy": {
+      "sha256": "f4da4e069331735b022d7921736101062e7bff7fc4a3874292f2b88f09e19cea",
+      "imports": [
+        "Functoriality.SmallRank.HeckeAlgebras.Congruences.InducedPrime",
+        "Functoriality.SmallRank.NumberFields.CharactersWithLocalConditions.InertiaLifting",
+        "Functoriality.SmallRank.Statements.AutomorphyLifting.GaloisModel",
+        "Functoriality.SmallRank.Statements.AutomorphyLifting.GlobalHypotheses"
+      ]
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.Arithmetic": {
+      "sha256": "c09165d6c2128a9303bd42957ccd583988d1e6440c471985f1005de2cfe1a877",
+      "imports": [
+        "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.ArithmeticStatement",
+        "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.DimensionStatement",
+        "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.FrobeniusElements",
+        "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.Statement"
+      ]
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.ArithmeticStatement": {
+      "sha256": "3b6ad88b762e8a7feaad29ef56789b47b4d3ac46162751d4291b28cf93217ddc",
+      "imports": []
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.DimensionStatement": {
+      "sha256": "b572944e42fcb09192869f10e8805ee61367786d5749979974d8c74401424e3f",
+      "imports": []
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.FrobeniusElements": {
+      "sha256": "9ad2f9085f4b8ed3c76adb42768786ffaf891f369e3359bec6398a6126a16d35",
+      "imports": [
+        "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.ArithmeticStatement"
+      ]
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.ImprimitiveImage.Statement": {
+      "sha256": "b3241375d3edc185333801b5a105ced13f18867ab17cbc19aae1d63f2423ee9a",
+      "imports": []
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.LiftingRings.FlagStatement": {
+      "sha256": "54b6e5bc1734e8f1fd7a4bcd92eb24bb33d0f098c24ede144fc7ab6f5c181c0b",
+      "imports": []
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.LiftingRings.SteinbergStatement": {
+      "sha256": "5316c567588c1cd62d6aec724263afc61b981904fc41bf6beefbcea907b245be",
+      "imports": []
+    },
+    "Functoriality.SmallRank.GaloisRepresentations.WeilDeligne.Defs": {
+      "sha256": "64a6f1cfeaaf4926d804d2c7e2f3deadb69720d2641d5eafc5897d2728642ee0",
+      "imports": [
+        "Functoriality.SmallRank.Assembly.GaloisComparison.ReducedHypotheses",
+        "Functoriality.SmallRank.NumberFields.CharactersWithLocalConditions.InertiaLifting"
+      ]
+    },
+    "Functoriality.SmallRank.GroupTheory.ResidualImage.AdjointStatement": {
+      "sha256": "e967cd8a3c0acc463b5f9c1d96a0cf4a4eebec1dab4621a8ff3f43af433369a4",
+      "imports": []
+    },
+    "Functoriality.SmallRank.HeckeAlgebras.Congruences.CommonPrime": {
+      "sha256": "9736a5256070ae4d289841bf4e69e80dd15176c306bf558f6c55d648eed1bcec",
+      "imports": [
+        "Functoriality.SmallRank.HeckeAlgebras.Congruences.Statement"
+      ]
+    },
+    "Functoriality.SmallRank.HeckeAlgebras.Congruences.InducedPrime": {
+      "sha256": "65078d5daa36846231b53e11b11331d380c61397b12adea651429787f80ebd73",
+      "imports": [
+        "Functoriality.SmallRank.HeckeAlgebras.Congruences.CommonPrime"
+      ]
+    },
+    "Functoriality.SmallRank.HeckeAlgebras.Congruences.Statement": {
+      "sha256": "0f72ff103d767acc91fc1c9fff18e7698193837681f21d87f163882902ee74e7",
+      "imports": []
+    },
+    "Functoriality.SmallRank.LFunctions.DirichletSeriesPositivity.Statement": {
+      "sha256": "8f6d276fdc5cb7873c1a30ab9d91afc21b1bf923415e72bcc27ab736abc6b0f0",
+      "imports": []
+    },
+    "Functoriality.SmallRank.NumberFields.CharactersWithLocalConditions.InertiaLifting": {
+      "sha256": "a0a606c23d0da3a32b4c755b882015513ec5ee7a7f664f82e2936225c489db6f",
+      "imports": [
+        "Functoriality.SmallRank.NumberFields.CharactersWithLocalConditions.Statement"
+      ]
+    },
+    "Functoriality.SmallRank.NumberFields.CharactersWithLocalConditions.Statement": {
+      "sha256": "7fa0b45b671240d133a0fc16c1f8168dd4267ca012f6b28f096bd1220bc895fa",
+      "imports": []
+    },
+    "Functoriality.SmallRank.Statements.AutomorphyLifting.AdelicHecke": {
+      "sha256": "510e879f5b02d7a0bc865cc8e8b2a3ad7d58c8d6dcfdaf66c489894e8dcb0c0d",
+      "imports": [
+        "Functoriality.SmallRank.HeckeAlgebras.Congruences.Statement"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.AutomorphyLifting.GaloisModel": {
+      "sha256": "170c3813102acf476d7d2fec19cfdb772e8bfe69c71e72391b3bfc60766aabf5",
+      "imports": [
+        "Functoriality.SmallRank.NumberFields.CharactersWithLocalConditions.Statement",
+        "Functoriality.SmallRank.Statements.AutomorphyLifting.AdelicHecke"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.AutomorphyLifting.GlobalHypotheses": {
+      "sha256": "8d377d96c43f3ed991397e1e35028d0c4e1dec946ec106a97f38b8a58f04ab9f",
+      "imports": [
+        "Functoriality.SmallRank.Statements.AutomorphyLifting.LocalHypotheses"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.AutomorphyLifting.LocalHypotheses": {
+      "sha256": "370fb5b20a9ac0f6f144e72a5b0d2c98af96dfd5700c3d26ccec8e266faec905",
+      "imports": [
+        "Functoriality.SmallRank.Statements.AutomorphyLifting.GaloisModel"
+      ]
+    },
     "Functoriality.SmallRank.Statements.CuspForms.Statement": {
       "sha256": "c074bdcdde50e7eb5282e5f087199c41ec9bc1d293287fde0ab714df9c3b7a17",
       "imports": [
         "AutomorphicForms.GeneralLinear.EveryPlace.Statement"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.AutomorphicData": {
+      "sha256": "91a1ae234525e8a4c821aab1b1cf2766234f5d302e4aa50334ff974e054a55da",
+      "imports": [
+        "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.LocalParameters"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.Conclusions": {
+      "sha256": "b01b3a3ce1570465823d130cb8025f3a47e7fa17f0b9aa14a5ba730ce653ce4f",
+      "imports": [
+        "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.GaloisHypotheses"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.FieldAndLocalHypotheses": {
+      "sha256": "bfadd31b4eaf65cbf34575f7b788e567361df22207b71ea985eb76d2e26e3e9b",
+      "imports": [
+        "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.AutomorphicData"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.GaloisHypotheses": {
+      "sha256": "860987923457e743f68bad6d9abc2a802465d61195e6b037f055b92f70532035",
+      "imports": [
+        "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.FieldAndLocalHypotheses"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.LocalParameters": {
+      "sha256": "c87128f003270fd2eac333d5db873c9791d90af35896231a85dea06fe8eddd6c",
+      "imports": [
+        "Functoriality.SmallRank.LFunctions.DirichletSeriesPositivity.Statement"
+      ]
+    },
+    "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.SymmetricPowers": {
+      "sha256": "344a5f223211d1586bd6baecb1775654687c6476cd4c030b2d161b22dd4cecf9",
+      "imports": [
+        "Functoriality.SmallRank.Statements.SymmetricPowerDeduction.Conclusions"
       ]
     },
     "GaussianModel.AllRanks.AmbientModel.Clusters.Blocks": {
