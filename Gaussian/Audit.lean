@@ -4,6 +4,17 @@ import Gaussian.Cyclotomic
 import Gaussian.Zones
 import Gaussian.Positive
 import Gaussian.Transfer
+import Gaussian.Motion
+import Gaussian.Concentration
+import Gaussian.Mixed
+import Gaussian.Reverse
+import Gaussian.Support
+import Gaussian.Reconstruction
+import Gaussian.Curve
+import Gaussian.Closed
+import Gaussian.Inertia
+import Gaussian.Pole
+import Gaussian.Main
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -42,3 +53,70 @@ import Gaussian.Transfer
 #print axioms ReturnComparison.Gaussian.ramified_positive
 #print axioms ReturnComparison.Gaussian.transfer_hit
 #print axioms ReturnComparison.Gaussian.from_setting
+#print axioms ReturnComparison.Gaussian.motion_continuous
+#print axioms ReturnComparison.Gaussian.motion_surjective
+#print axioms ReturnComparison.Gaussian.quotient_motion
+#print axioms ReturnComparison.Gaussian.compact_times
+#print axioms ReturnComparison.Gaussian.read_place
+#print axioms ReturnComparison.Gaussian.concentration
+#print axioms ReturnComparison.Gaussian.at_place_eq
+#print axioms ReturnComparison.Gaussian.lift_root
+#print axioms ReturnComparison.Gaussian.common_power
+#print axioms ReturnComparison.Gaussian.red_power
+#print axioms ReturnComparison.Gaussian.red_binary
+#print axioms ReturnComparison.Gaussian.exponent_good
+#print axioms ReturnComparison.Gaussian.red_unit
+#print axioms ReturnComparison.Gaussian.red_not_one
+#print axioms ReturnComparison.Gaussian.fix_unity
+#print axioms ReturnComparison.Gaussian.radical_action
+#print axioms ReturnComparison.Gaussian.double_conflict
+#print axioms ReturnComparison.Gaussian.low_value
+#print axioms ReturnComparison.Gaussian.high_value
+#print axioms ReturnComparison.Gaussian.not_mixed
+#print axioms ReturnComparison.Gaussian.same_frob_place
+#print axioms ReturnComparison.Gaussian.local_of_residue
+#print axioms ReturnComparison.Gaussian.local_conj
+#print axioms ReturnComparison.Gaussian.somewhere_iff
+#print axioms ReturnComparison.Gaussian.iterate_residue
+#print axioms ReturnComparison.Gaussian.prime_power_lift
+#print axioms ReturnComparison.Gaussian.all_residues_compact
+#print axioms ReturnComparison.Gaussian.positive_to_hit
+#print axioms ReturnComparison.Gaussian.fixed_continuous
+#print axioms ReturnComparison.Gaussian.support_hit
+#print axioms ReturnComparison.Gaussian.support_clock
+#print axioms ReturnComparison.Gaussian.support_somewhere
+#print axioms ReturnComparison.Gaussian.realizes_unique
+#print axioms ReturnComparison.Gaussian.first_of_realizes
+#print axioms ReturnComparison.Gaussian.select_from_positive
+#print axioms ReturnComparison.Gaussian.realizes_of_first
+#print axioms ReturnComparison.Gaussian.unique_at_support
+#print axioms ReturnComparison.Gaussian.stabilizer_support
+#print axioms ReturnComparison.Gaussian.law_eq
+#print axioms ReturnComparison.Gaussian.law_length
+#print axioms ReturnComparison.Gaussian.unique_place_ae
+#print axioms ReturnComparison.Gaussian.stable_iff
+#print axioms ReturnComparison.Gaussian.lift_closed
+#print axioms ReturnComparison.Gaussian.lift_field
+#print axioms ReturnComparison.Gaussian.lift_galois
+#print axioms ReturnComparison.Gaussian.realized_residue
+#print axioms ReturnComparison.Gaussian.inter_lifts
+#print axioms ReturnComparison.Gaussian.whole_orbit
+#print axioms ReturnComparison.Gaussian.inertia_image
+#print axioms ReturnComparison.Gaussian.cyclotomic_image
+#print axioms ReturnComparison.Gaussian.inertia_nontrivial
+#print axioms ReturnComparison.Gaussian.antichain
+#print axioms ReturnComparison.Gaussian.local_compact
+#print axioms ReturnComparison.Gaussian.conj_inertia
+#print axioms ReturnComparison.Gaussian.conjugate_all
+#print axioms ReturnComparison.Gaussian.natural_move_classification
+#print axioms ReturnComparison.Gaussian.natural_rigidity
+#print axioms ReturnComparison.Gaussian.common_mark
+#print axioms ReturnComparison.Gaussian.pole_order
+#print axioms ReturnComparison.Gaussian.pole_mean
+#print axioms ReturnComparison.Gaussian.average_fixed
+#print axioms ReturnComparison.Gaussian.open_supergroup
+#print axioms ReturnComparison.Gaussian.setting_onto
+#print axioms ReturnComparison.Gaussian.matches_onto
+#print axioms ReturnComparison.Gaussian.gaussian_return
+#print axioms ReturnComparison.Gaussian.zone_criterion
+#print axioms ReturnComparison.Gaussian.compare_at_prime
