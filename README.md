@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Rigidity of the Galois projection
+
+[Projection.lean](Gaussian/Projection.lean) proves that on one Gaussian curve the original matching projections form a single orbit under a unique simultaneous conjugation by the absolute Galois group of the rationals. One element works for all primes and all levels. At the group-theoretic core, mutual transport of the two fixed fields for each group element implies unique global conjugacy if the first map is onto. The [proof of R1–R3](Rigidity.zh.md) includes the arithmetic construction that couples the finite tests.
+
+[Base.lean](Gaussian/Base.lean) proves equality for the same fixed zones under the original weak Tied relation. [Ambiguity.lean](Gaussian/Ambiguity.lean) shows that Tied alone cannot force exact first returns. [Profiles.lean](Gaussian/Profiles.lean) tests **every** matching projection for a family of independently relabelled zones. The counterexample concerns Tied. It supplies no new ultramatrix structure and does not settle equivalence of the two original geometries.
+
 ## Gaussian theorem in Lean
 
 [Gaussian/Main.lean](Gaussian/Main.lean) proves `gaussian_return` and `compare_at_prime` using the upstream definition [Matches](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/Defs.lean#L17-L22) in its original curve context. For every prime, including 2 and 3, the weighted almost-everywhere result reconstructs a unique absolute place and the full projected stabilizer. It needs no separate hypothesis of surjectivity, a chosen place, support concentration or the Riemann hypothesis. The last input is obtained from the pinned project's own proof. Matches itself includes arithmetic and large-prime congruence hypotheses.

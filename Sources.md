@@ -53,3 +53,8 @@ Kummer 标记是正文 1.3 的另行论证。它使用有限扩张、剩余域�
 * [匹配假设](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/Defs.lean#L17-L22) 和[推出交叉测度条件](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/Main.lean#L33-L50)。
 * [原库 Riemann 证明入口](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/RiemannHypothesisAndCodes.lean)、[函数方程刚性](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/FunctionalEquationRigidity.lean)及[周期计算](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Crossings/PrimeLengths.lean)。
 * [闭子群上的同余提升](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Arithmetic/GaloisFrobenius.lean#L31-L62)。在 [Closed.lean](Gaussian/Closed.lean) 中使用其 `exists_comp_eq`。
+
+## 投影与标记的原库入口
+
+* [Tied、Base 和额外的 Mx 字段](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Model/BaseHypothesis.lean#L12-L40)。弱同余只在至少为五的素数上规定。
+* [逐层共轭与交叉测度](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Conductors/CrossingMeasures.lean#L126) 及[有限层的最终非分歧性](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/Motives/Arithmetic/FrobeniusInertia.lean#L83-L90)。
