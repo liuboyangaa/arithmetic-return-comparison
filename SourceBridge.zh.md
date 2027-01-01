@@ -161,3 +161,7 @@ $$
 [独立标记](IndependentTests.zh.md) 从算术矩阵系统经过绝对覆盖和紧性下降，对全部素数同时恢复首次返回。标量判据允许变更每一次的辅助系统和搬移。在 [FixedWeil](FixedWeil.zh.md) 中，秩一测试的条件不引用比较同构。充分性仍需可先比较有理层，完整的单域唯一性在这里限于有理数域。
 
 公开入口依次为 [independent_fields](Gaussian/IndependentFields.lean)、[scalar_fit_iff](Gaussian/ScalarFit.lean)、[absolute_separation](Gaussian/AbsoluteSeparation.lean)、[inner_iff](Gaussian/WeilRigidity.lean)、[projection_iff](Gaussian/WeilProjection.lean)、[tied_comparison](Gaussian/WeilAllFields.lean)、[mixed_comparison](Gaussian/WeilMixedComparison.lean)。
+
+## 从一个模型和单个数域出发
+
+[单域延拓](SingleField.zh.md) 分析任意给定数域上的同构及延拓的歧义，包含 [single_field_unique](Gaussian/SingleField.lean)、[simultaneous_iff](Gaussian/SimultaneousExtension.lean)。[单边重建](OneModel.zh.md) 从 [inherit_all](Gaussian/InheritDensity.lean) 到 [compare_prescribed](Gaussian/PrescribedCriterion.lean) 说明如何避免预设另一侧的紧特征性质、稠密性及分支条件。请分别核对两套接口的假设。

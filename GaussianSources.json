@@ -460,12 +460,335 @@
     "Gaussian.WeilCollapse",
     "Gaussian.WeilSupport",
     "Gaussian.WeilMixed",
-    "Gaussian.WeilMixedComparison"
+    "Gaussian.WeilMixedComparison",
+    "Gaussian.WreathFibre",
+    "Gaussian.OpenWreath",
+    "Gaussian.OpenDerived",
+    "Gaussian.OpenImages",
+    "Gaussian.OpenHilbert",
+    "Gaussian.OpenComponent",
+    "Gaussian.OpenCocycle",
+    "Gaussian.OpenInner",
+    "Gaussian.OpenIntersection",
+    "Gaussian.OpenBasis",
+    "Gaussian.PushClosed",
+    "Gaussian.OpenGroupInputs",
+    "Gaussian.OpenRigidity",
+    "Gaussian.OpenFields",
+    "Gaussian.FieldKernel",
+    "Gaussian.KernelCriterion",
+    "Gaussian.ReferenceGroup",
+    "Gaussian.FieldCoordinates",
+    "Gaussian.FieldLabels",
+    "Gaussian.FieldClasses",
+    "Gaussian.RecoverProduct",
+    "Gaussian.FieldAutomorphism",
+    "Gaussian.SingleField",
+    "Gaussian.FieldOrbit",
+    "Gaussian.FieldExtension",
+    "Gaussian.FieldStabilizer",
+    "Gaussian.ExtensionAmbiguity",
+    "Gaussian.ExtensionOrbit",
+    "Gaussian.FiniteConstraints",
+    "Gaussian.SimultaneousExtension",
+    "Gaussian.TowerExtension",
+    "Gaussian.CanonicalComparison",
+    "Gaussian.CanonicalModels",
+    "Gaussian.TransferCycle",
+    "Gaussian.TransferGenerator",
+    "Gaussian.FixedTransfer",
+    "Gaussian.CyclicCharacters",
+    "Gaussian.DescendCircle",
+    "Gaussian.FieldArtin",
+    "Gaussian.RankOneDescent",
+    "Gaussian.OpenFixedField",
+    "Gaussian.PrimeCoset",
+    "Gaussian.SectionCharacters",
+    "Gaussian.HilbertStep",
+    "Gaussian.WeilHilbert",
+    "Gaussian.SimpleCover",
+    "Gaussian.Radical",
+    "Gaussian.SeparationCriterion",
+    "Gaussian.CompactInputs",
+    "Gaussian.FirstPlace",
+    "Gaussian.CompactTables",
+    "Gaussian.TablePowers",
+    "Gaussian.GaloisTables",
+    "Gaussian.SameTables",
+    "Gaussian.DirectField",
+    "Gaussian.TableQuotients",
+    "Gaussian.NormGalois",
+    "Gaussian.FullDescent",
+    "Gaussian.ClassPairing",
+    "Gaussian.TimeCharacter",
+    "Gaussian.PairDivisible",
+    "Gaussian.PairingAction",
+    "Gaussian.ComplexRefinement",
+    "Gaussian.InfinityGrade",
+    "Gaussian.RefineAction",
+    "Gaussian.WeilTypes",
+    "Gaussian.FiniteCharacters",
+    "Gaussian.DeterminantMatch",
+    "Gaussian.CharacterAtom",
+    "Gaussian.TransferAtom",
+    "Gaussian.AtomSchur",
+    "Gaussian.RationalCentering",
+    "Gaussian.TorsionTransfer",
+    "Gaussian.AutomaticTables",
+    "Gaussian.SeparateInputs",
+    "Gaussian.TransferTime",
+    "Gaussian.CompactExponent",
+    "Gaussian.InheritFiniteness",
+    "Gaussian.ConnectedRelation",
+    "Gaussian.InheritComponents",
+    "Gaussian.InvertComparison",
+    "Gaussian.AutomaticOnto",
+    "Gaussian.OneSideExact",
+    "Gaussian.SimpleTable",
+    "Gaussian.TraceMean",
+    "Gaussian.ClassBump",
+    "Gaussian.FrequentBound",
+    "Gaussian.DensityMeans",
+    "Gaussian.InheritDensity",
+    "Gaussian.Calibrated",
+    "Gaussian.CalibratedQuotients",
+    "Gaussian.LocalModulus",
+    "Gaussian.WeighSplit",
+    "Gaussian.NormalizeClock",
+    "Gaussian.QuotientClock",
+    "Gaussian.DerivedProjection",
+    "Gaussian.MixedWithKernel",
+    "Gaussian.PrescribedCriterion"
   ],
   "upstream": {
+    "AutomorphicForms.GeneralLinear.AdelicAnalysis.Statement": {
+      "sha256": "f6a12dc2d073b004b8e82a182810ceb0db65841ebb01a544979bad986150bce7",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.RankinSelbergDefinitions.Defs"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.Background.Defs": {
+      "sha256": "1e637be070ed10a465287830907283cebf81cdd80965d06c66946a375b248294",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.DirichletAnalysis.SeriesAndEntireFunctions"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.Background.SatakeExponents": {
+      "sha256": "ddf87879a39b1be31284e5edb76d2309cd9473b04dee24aacad7e4f5dc227e37",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.Background.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.Background.Statement": {
+      "sha256": "6b04895d1e94d8b010a934bdaa464e690cbf447f13ecd8fcc41c37b2e2554df3",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.EveryPlace.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.Defs": {
+      "sha256": "b87db4dfa3943af1c6c7455690b836a85100f1617c60b6ee2f82979c04e2cc0b",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.RankinSelbergDefinitions.Defs"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.IdeleClassCharacters": {
+      "sha256": "9b69bc940eab5e54451f30482233e77133732a2ae34a52ea695c4138d7be30bc",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.ParameterLists",
+        "AutomorphicForms.GeneralLinear.PrimeOrderCharacters.CyclotomicExtensions",
+        "AutomorphicForms.GeneralLinear.RankinSelbergIntegrals.PartialLFunctions",
+        "AutomorphicForms.GeneralLinear.SeparatingHeckeCharacters.ConjugatePlaces"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.LocalDataGlobalProperties": {
+      "sha256": "aa4e44eca1c6182c31eaa7a98ef0be04740ae94665e8281513277cae671dd4c5",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.Background.SatakeExponents",
+        "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.Defs"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.ParameterLists": {
+      "sha256": "894c2516f1f7501f9b13c6b95993f15df3768aac2fbcb3ac9fea4263d4d9de51",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.UnfoldingMellinInversion"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.SimpleSupercuspidalTypes": {
+      "sha256": "55d31d70dfb3ef2e71a1f264465f76f2622c2747e61f8c0d93974f2a9fb9719e",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.Defs",
+        "AutomorphicForms.GeneralLinear.MirabolicExpansion.Statement",
+        "AutomorphicForms.GeneralLinear.ReductionTheory.HaarMeasure",
+        "AutomorphicForms.GeneralLinear.TwistsAndConjugates.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.UnfoldingMellinInversion": {
+      "sha256": "501bd3b3f482f26bea740f2759cadabae1921f277f55fccda1378099f7c83d9c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.LocalDataGlobalProperties",
+        "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.SimpleSupercuspidalTypes"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.DirichletAnalysis.SeriesAndEntireFunctions": {
+      "sha256": "ac27a1e0cb7020ed292357c43d3df626fb29077df1ac9ab219dd12bbfb5a8b6c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.Background.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.EulerProductPoles.ClosedFamilyPoleOrders": {
+      "sha256": "52946f4c572b28840c0045f27f59c057d4e512517d766c7fccb382cd421a48be",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.EulerProductPoles.DirichletSeriesPoles"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.EulerProductPoles.DirichletSeriesPoles": {
+      "sha256": "eac5f0f4bbb1101617c688b5d9dc958c674b2e9f1cdffe38790b72d1275b9eed",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFieldPlaces.Statement"
+      ]
+    },
     "AutomorphicForms.GeneralLinear.EveryPlace.Statement": {
       "sha256": "be11a110c59ed20c013aaa3dafc077a300610d0a9d1b738b72b5805eceefed30",
       "imports": []
+    },
+    "AutomorphicForms.GeneralLinear.IsobaricUniqueness.IdeleOrders": {
+      "sha256": "9f279e55ee391a89700bd6bbb0888f237c20db05f0c2fa72d8d126d95c23b47d",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.IsobaricUniqueness.IsobaricSums"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.IsobaricUniqueness.IsobaricSums": {
+      "sha256": "71aebfcc33ae54f640baba7a23843ec8a9f4c5f976b79df9071a2fcbf4f2208c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.EulerProductPoles.ClosedFamilyPoleOrders",
+        "AutomorphicForms.GeneralLinear.TwistsAndConjugates.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.MirabolicExpansion.Statement": {
+      "sha256": "922461ad5bd797b6e33a92ed7afb7418afa92cc4ff99918a50c07ef2075a712c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.ReductionTheory.Part01"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFieldPlaces.Statement": {
+      "sha256": "30b7d691b343de1da5596408e02f96d0c39c3e3812b0d4dfd9e51ec094f4c358",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.Background.Defs"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.AbelianPart": {
+      "sha256": "19ecc34fedb229c195d236f8026724518984066dbf00af5504565b74d0052ac8",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.AbelianPieces",
+        "GaussianModel.Foundations.Hecke.CompactDual"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.AbelianPieces": {
+      "sha256": "01fa39e14e79a3ba5135c3d2c55ca8b7acaf700e78183999dc28eb52db681bc2",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.PermutedDirectSum"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CentralCharactersOfFactor": {
+      "sha256": "d6882f9f8dac8725e0bf0526bbc61996d31776a51c62e300c65220c027301fe9",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.PermutedDirectSum",
+        "GaussianModel.Foundations.Hecke.CompactDual"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Centre": {
+      "sha256": "d461b4d998a0f9a108a5ed85f85033522d103af80ae60a45cb3bfd15eb6ad3a3",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps",
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Rigidity"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CharacterFactorisation": {
+      "sha256": "c47534bd0a32623f6df531d3e16ceb750e98342f12c56f5afd6408369299d02c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Corestriction",
+        "AutomorphicForms.GeneralLinear.Proofs.ConverseTheoremPreliminaries.CharacterExtension.CircleDivisible"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CharacterStabiliser": {
+      "sha256": "e3318e32495f57077fb86fa5badf7986f2957eea671877cbdc9aff91813e66b1",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CharacterStabiliserLemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CharacterStabiliserLemmas": {
+      "sha256": "477f47490172e4925c4c78f21e17604d4ce9b097d9b570d91dcb911f13d96a7a",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps",
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.CyclicCase",
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.SchurOrthogonality"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Corestriction": {
+      "sha256": "821902a061584f98d5da91e7a0e109e50f327f477611ac066cfd1903830890d5",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CharacterStabiliserLemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.FlatSubgroup": {
+      "sha256": "19dcda8359dc94adc0a785c57266adee00ed2e12d5ba03b5d89d1998184f4a27",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CharacterStabiliserLemmas",
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.GoursatLemma"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.InvariantCentralCharacters": {
+      "sha256": "9912335c3d0f01adc650ec66cf60bebfcedc3dc7d5ce77b5ff910fcdab06392d",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Centre",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.StableRepresentation",
+        "GaussianModel.Corollaries.Basic"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Isogeny": {
+      "sha256": "41cac60e85ca51e5ca8e478f30c81f50fa8a280924d71f04b4da6e020951412b",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps",
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.ModuloCentre"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.LocallyTrivialCocycles": {
+      "sha256": "f7749dbf2d3107bca31bd85925b7ca945574810d4fb3a9bc2c58e928a715dba2",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CharacterFactorisation"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.OrbitProducts": {
+      "sha256": "dc7745058e270a8612ce409065a7109847afcf81267276064769bf347aa89a48",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.PermutedDirectSum": {
+      "sha256": "522af95034886e109e867ab2a0638cf8e087fea76f246eaa1593fc1b1eeca18c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Pieces": {
+      "sha256": "ac66f0842800d6c8c3deb013088a544ef7a2c780fe1a7c1b61ff50ffbcd0cbb7",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.CharacterStabiliserLemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.PontryaginDuality": {
+      "sha256": "4714e5d140e75cd934c1838f47d6a7147b00a2ce62f68381222e3b70f82473d7",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.OrbitProducts"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.ProjectiveLifting": {
+      "sha256": "d5015424cd42b42a8ecf814577c7bfe9d0466af2dc2ad4c37187e0b0d01700f4",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.SimpleFactors",
+        "GaussianModel.Corollaries.Basic",
+        "GaussianModel.Foundations.CompactLieGroups.SimpleFactors"
+      ]
     },
     "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Statement": {
       "sha256": "480a8c46707dce966ada7a1b3cc5ea3af4aab57fb4d1740c58989b0408da2b8f",
@@ -473,10 +796,75 @@
         "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Statement"
       ]
     },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps": {
+      "sha256": "e7e5bd468a348e68849d62d0f18674af4028c94c13603602c6c180f270599ba4",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Statement",
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas",
+        "GaussianModel.SteinbergRankThree.Shimura.Ideles.Defs"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.TateCharacter": {
+      "sha256": "53df3a9de43990a32f4dbd3c6e2a9ef186e7b7a9a3a4d4b0a49444f1a64a967a",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Centre",
+        "AutomorphicForms.GeneralLinear.Proofs.ConverseTheoremPreliminaries.CharacterExtension.CircleDivisible",
+        "GaussianModel.Foundations.Hecke.CompactDual"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.CanonicalRelation": {
+      "sha256": "039fa607938b5770ff698f2e0f1c5b1a18233344d4f81c8b1cd5ae077ecd935d",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
     "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.CharacterOperations": {
       "sha256": "cd5675f5a72a3c40a8cba72d6bf40f4d3c4198aedb0df3b9297a20df29ff75d6",
       "imports": [
         "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.SchurOrthogonality"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.ClosureOfPowers": {
+      "sha256": "091552d77ed71c1496af07e21bb120f9f2fe79993c321ea9eb3e6939ee9316a8",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.ConjugacyClasses": {
+      "sha256": "03dee48894baa16389fc2906f128f6797c1b7b8045fd1c9da92ba88ff13cb062",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.SchurOrthogonality",
+        "GaussianModel.Foundations.Hecke.CompactDual"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Constancy": {
+      "sha256": "1c46f5d6b91768c27bc6d7e2eebb763245b4701355b8c445503050dbf60883fc",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.WreathProductKernel"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.CorrespondingCharacters": {
+      "sha256": "782768d3044ceddf968f8518c103101ad86df9498990440e5e19ed43bb2fd6de",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Constancy"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.CyclicCase": {
+      "sha256": "7d41b79121def730777cfc1c813fbd46e60c7f424f22153d4f04bfa4dec6581e",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.NormaliserCosets"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.ExtensionByZero": {
+      "sha256": "09a0eff9b0d8639b51cfc47b5818b363b504cbd479bda56d666b69c7962a92f9",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.GoursatLemma": {
+      "sha256": "0b35c460b4bd38e0311483ac692727c3bb37cea54dd7108e1963ad4c52fcf922",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
       ]
     },
     "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Kummer": {
@@ -491,12 +879,60 @@
         "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Steps"
       ]
     },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.LieGroupCase": {
+      "sha256": "6ca694bccdb4e43b5b84aac0f9cdf4760d5115ff914f35a050ede91e85b75939",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.NormaliserCosets"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.LieQuotients": {
+      "sha256": "d313a103ab0f692aefec59d30ec2af3ddbaec79aa62bd7c10da8e2bc1fe981bc",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.ModuloCentre": {
+      "sha256": "ded2135fc07429a461875be1171fff0b7c3292522ddee56519b98834a32269c8",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.NormalSubgroups": {
+      "sha256": "20796a34e1d96809eefb6508f7d4097967dab7ae1c244c51d62e2f9f02bbaabf",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.NormaliserCosets": {
+      "sha256": "d84692bf50228e0a635441a848a9387f0b0ccb54ecad9c7cf2530dcc1d9da9b7",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.ExtensionByZero"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Rigidity": {
+      "sha256": "2609e696871b8866cef5a080642310403affafa52feecaab32da8552efa9b682",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.ClosureOfPowers"
+      ]
+    },
     "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.SchurOrthogonality": {
       "sha256": "d3e67dd393e85bf52b608cf8a8c025eb08b4a9ff5b2a8ded1fc2049675a8c7c8",
       "imports": [
         "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas",
         "GaussianModel.FiniteCovers.InfinitePlace.Uniqueness.UnitaryRepresentations",
         "GaussianModel.Foundations.Motives.ArtinInduction.Characters"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.SeparatingCharacters": {
+      "sha256": "0e89e37c65ff35efb969960da906cb0c86e4e9f3279d74913b05b5e46b53fc43",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.SmallSubgroups": {
+      "sha256": "787f3d9b6d1467398809af2ff5db88bd184536f7ef1100d85536684ee32c76d1",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
       ]
     },
     "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Statement": {
@@ -513,6 +949,12 @@
         "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Statement"
       ]
     },
+    "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.UltrafilterLimit": {
+      "sha256": "8319a088d6f78b9da277e4f4feb202727c12517b9feaac5df5ac47db17991a42",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
     "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.UniformiserValue": {
       "sha256": "7402877fa3b773490c71140ba633f5f771691f8292181b145e7abffe9ff1c145",
       "imports": [
@@ -525,10 +967,191 @@
         "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
       ]
     },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ActionOnPinning": {
+      "sha256": "1465a6fe638c758314557f16ef8413f45189aa6a1e5dfce13e925cf78226aac9",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.WeightLemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ActionOnSimpleRoots": {
+      "sha256": "2172801311568d860db017bfeafa7d15e7bfc965f3baceca4a4389efa23a5d18",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.GantmacherDeSiebenthal",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.LinearIndependence"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.CartanHighestWeightTheorem": {
+      "sha256": "819ab5d76fe56c09e8247d4dce65eed7380703dd4ff94846aca09261e70a582e",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps",
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.SchurOrthogonality",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.McMullen",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.TopWeight"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.CliffordSchur": {
+      "sha256": "26893b4de9f95954ff1e695a095677d03c6f7990893b2bb67238b1c004f0cb45",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ComponentElements": {
+      "sha256": "ebce913da38c81815b1ee25d774d8d64e5f8077290ab5c10d3c51b99ffc54f0b",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.SimpleRootOrbit"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.DynkinAutomorphisms": {
+      "sha256": "a86ed62e3dff29107e14ac469a37c24ad39781557451c672a6fd66a42190c05a",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.EnoughHighestWeights": {
+      "sha256": "8cc70829b8adb0a1d18f7fd6cb68636c77a7e5fe76683efea5ecb4e01e5f8ec0",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ExteriorPowers": {
+      "sha256": "f90931a2b70b71d11e37a04103d8c13c311647ad7a5e80e060945ddd20525cb4",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas",
+        "GaussianModel.LanglandsGroup.AutomorphicForms.RepresentationOperations.SymmetricExteriorPowers"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.GantmacherDeSiebenthal": {
+      "sha256": "04ea12bbbbe9a77111d2a86d91f68047a27dd887102892e009bc937766e9d1c8",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ActionOnPinning",
+        "GaussianModel.Foundations.CompactLieGroups.NearestOrbitPoint"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.InnerAutomorphisms": {
+      "sha256": "f9c5b3ec07ee2f9dcc7ae9904bfdb6652140c7d3dcb340df6153b4b82d17836a",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.LinearIndependence": {
+      "sha256": "9a9930400174023511375d46472c3d7643eb452feca32a3bf2e491f1bb9129ac",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.SimpleRoots"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.MaximalTori": {
+      "sha256": "4327a842826fc367bba4f1859d78ff931b1904fa67f1961b52ef630fe9363c16",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.InnerAutomorphisms",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Roots"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.McMullen": {
+      "sha256": "633c54ba2c2661cab1ca10c3db3397210084af61114d51a8ba06f31e9eeb6ef2",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.WeightLemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.OuterAutomorphisms": {
+      "sha256": "5685ff9500c7cd863c06ce8184c463f964b118694b118ec005977175e428b227",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ActionOnSimpleRoots",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.InnerAutomorphisms",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Pinnings",
+        "GaussianModel.Foundations.CompactLieGroups.SimpleFactors"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.PerfectGroupsFactor": {
+      "sha256": "cf51b194ba7160c7adc9d574398c55f7c000dbea504d63fe1e5ee4ac4887f816",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupIsogeny.Steps"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Pinnings": {
+      "sha256": "dc52469493f2ab54ffa46a1853cf599e63e2539be957a8d4260586c4cc1c7639",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.RigidElement": {
+      "sha256": "2bcfab0a56a35c27be452a311bfd54d3d487fced9a41da2cca8c6a40d727f05c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ComponentElements"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Roots": {
+      "sha256": "2098b637c962d94c45906637ae1c6ca179493f08d554e63fc2c3b667dece8720",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.SimpleFactors": {
+      "sha256": "ff40e0e67c6ecb14d6484d5547729f3c86eb8dcb7c958adba4e64de170b22fcc",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.PerfectGroupsFactor"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.SimpleRootOrbit": {
+      "sha256": "2b5b0bb252535f3fb9f104e84717af1d95a86627e23183f716ce73a770fa3343",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ActionOnPinning"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.SimpleRoots": {
+      "sha256": "1c18ddbb70ce599c50839473deb5721ea5fb9f2ef163fd3286b25def7550a890",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.WeightSpaces"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.StableRepresentation": {
+      "sha256": "626bea9733f90557e894b65196366b64d73a6511aaa7f18c2472390e41c74fe0",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.ActionOnSimpleRoots",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.CartanHighestWeightTheorem"
+      ]
+    },
     "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Steps": {
       "sha256": "23ddd6df9e341e2d693523d92ac383a2dc4d40c555951c59db5c7cf93e60945f",
       "imports": [
         "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Steps"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.TopWeight": {
+      "sha256": "5977d6f27d0b6062fbfe2b05ebe80dd4f7f95d4683e736fbf52b79b22c910ddf",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Weights",
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Words"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.TopologicalGenerators": {
+      "sha256": "f39b5ec5cbbb9ac2dd1b99b90705b7e44039da02afb1bd1c6efecbb6e2558180",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.WeightLemmas": {
+      "sha256": "0e2dc85faf9df6f18ce43bc2be610bf69c936bcf16e3384e7172252162994673",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.WeightSpaces": {
+      "sha256": "aa0bbb95c341b0fa7c1b2d00b928266e79be3421f53b58eafc5d723844a0ac4c",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LanglandsGroupUniqueness.Lemmas"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Weights": {
+      "sha256": "8dfc2db3fe43b2045fad916e6c56f98ebfb2e446a77c25df20f7955166d36f93",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.WeightSpaces"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.Words": {
+      "sha256": "a87cf7e084382930b7568ffbd9bc95a56d52d382d0b26989b2a2b378a9fcbe68",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFields.LieTheory.CompactLieGroups.SimpleRoots"
       ]
     },
     "AutomorphicForms.GeneralLinear.NumberFields.Statements.Complements.FieldClass": {
@@ -559,6 +1182,75 @@
       "sha256": "f05069cf69104d6b6fed68d9d14a32c6c2dbb469e4eda6bd4344cf89967bca9e",
       "imports": [
         "AutomorphicForms.GeneralLinear.NumberFields.Statements.Complements.FieldClass"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.PrimeOrderCharacters.CyclotomicExtensions": {
+      "sha256": "0f7d47349834cb2e62c112f9de7a13fa5f753e96304afe67104702d7df7a4e74",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.EulerProductPoles.ClosedFamilyPoleOrders",
+        "AutomorphicForms.GeneralLinear.TwistsAndConjugates.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.Proofs.ConverseTheoremPreliminaries.CharacterExtension.CircleDivisible": {
+      "sha256": "9b25fcb6ec4804c3bf5e689065da15ca1ea447b7427af2864f5d8710ec1e8a28",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.ConverseTheoremPreliminaries.IdeleClassCharacters"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.RankinSelbergDefinitions.Defs": {
+      "sha256": "3ef147332ef5adf460c2cf11223dc4bb63f3e3e8b515681ceb7874f6be4d9c03",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.SymmetricFunctions.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.RankinSelbergIntegrals.Integrals": {
+      "sha256": "e43c4cd0bce392421fce7b206f8f1b23ae2fbb251f76bffa533c493b12240ffb",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.SmoothVectors.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.RankinSelbergIntegrals.PartialLFunctions": {
+      "sha256": "3120a5537ab7727f3dfe60808e2b172ecad00dfa04bb4b02f307ccab2c0e1fe8",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.EulerProductPoles.DirichletSeriesPoles",
+        "AutomorphicForms.GeneralLinear.RankinSelbergIntegrals.Integrals",
+        "AutomorphicForms.GeneralLinear.TwistsAndConjugates.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.ReductionTheory.HaarMeasure": {
+      "sha256": "e8768ff58efe13aaca2d4005569e00404ac9a01a1f383bede350f568ea34a091",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.ReductionTheory.Part01"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.ReductionTheory.Part01": {
+      "sha256": "584088cb79f01497d250eec674ccd4e832f47f16232d26b6ff476adef378a78a",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.AdelicAnalysis.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.SeparatingHeckeCharacters.ConjugatePlaces": {
+      "sha256": "9012c1377b90d825d00d0f62f18e057636fd99023033a1b20ca0dda057df076a",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.IsobaricUniqueness.IdeleOrders"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.SmoothVectors.Statement": {
+      "sha256": "fff18d08fac4d4b8e3488969b451dbf0a4f6d4c849d68555501c709271c72ef8",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.MirabolicExpansion.Statement"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.SymmetricFunctions.Statement": {
+      "sha256": "94ddb8ccd58ce1aa5f53cc965f2dfc83bfd65524b95a03eab56d43bcad5aae55",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.Background.Defs"
+      ]
+    },
+    "AutomorphicForms.GeneralLinear.TwistsAndConjugates.Statement": {
+      "sha256": "d9137eaa277dff24d8b417026999e908b91628bdbe597f02fa5dc8e760d470e2",
+      "imports": [
+        "AutomorphicForms.GeneralLinear.NumberFieldPlaces.Statement"
       ]
     },
     "Functoriality.SmallRank.Assembly.GaloisComparison.ReducedHypotheses": {
@@ -7497,6 +8189,13 @@
       "sha256": "f579250ab9ea2b32f22c47dc2b0277b1b84169fe595aca585fdff59bf2725e65",
       "imports": []
     },
+    "GaussianModel.Corollaries.Basic": {
+      "sha256": "631981ac1d872c4fdcd9436186bce533cf9cbbaf538cdebb53ba3444478f7379",
+      "imports": [
+        "GaussianModel.Corollaries.Claims",
+        "GaussianModel.FormsAsCovers.Correspondence.Irreducible"
+      ]
+    },
     "GaussianModel.Corollaries.Claims": {
       "sha256": "ffba10ba3b5f6a912e1f4021a19ff4affdbf293e0c05593fbaa9416e10e38cf2",
       "imports": [
@@ -9536,6 +10235,16 @@
       "sha256": "1a1dede3a87e2c65e1296cd793ad17ac1d9d647f067d2ac8fe7029f0c85e70fc",
       "imports": []
     },
+    "GaussianModel.FormsAsCovers.Correspondence.Irreducible": {
+      "sha256": "b1e5b48e83aedcb0fc3e0c7c82af654c42db3d59f34219f62f8eb4f91cbd9ae7",
+      "imports": [
+        "GaussianModel.FormsAsCovers.Statement",
+        "GaussianModel.LanglandsGroup.AutomorphicForms.RepresentationOperations.Induction",
+        "GaussianModel.LanglandsGroup.PrimeLabels.Transfer",
+        "GaussianModel.SteinbergRankThree.Automorphic.GL3.ConverseTheorem.Weights.NumberField.Places",
+        "GaussianModel.SteinbergRankThree.Automorphic.IrreducibilityCriterion"
+      ]
+    },
     "GaussianModel.FormsAsCovers.HallTheorem.Gluing.CommaCategory": {
       "sha256": "29100409b7f8ff78642bb1894fef81718c541ddcf8a87d90488168e294ce9fa1",
       "imports": [
@@ -10984,6 +11693,12 @@
       "sha256": "d6ed4fc640320f2c27adcf4d851fb3498ae7ff163befdb5a79845d4601f1c1e9",
       "imports": [
         "GaussianModel.Foundations.CompactLieGroups.Exponential"
+      ]
+    },
+    "GaussianModel.Foundations.CompactLieGroups.NearestOrbitPoint": {
+      "sha256": "7b9fef0579d99f2e3168955338caa2bc2aae606207a22f6e3713a07252f3f0b0",
+      "imports": [
+        "GaussianModel.Foundations.CompactLieGroups.SubgroupChains"
       ]
     },
     "GaussianModel.Foundations.CompactLieGroups.RankOne.CentralExtension": {
@@ -23462,6 +24177,15 @@
         "GaussianModel.Foundations.SlidingFunctions.Curves.Main"
       ]
     },
+    "GaussianModel.LanglandsGroup.AutomorphicForms.RepresentationOperations.Induction": {
+      "sha256": "80804d69a0a10de62b2d6da2766382048b39f610aae21a6a08de6f1bc9115423",
+      "imports": [
+        "GaussianModel.LanglandsGroup.AutomorphicForms.RepresentationOperations.UnitarySpectra",
+        "GaussianModel.LanglandsGroup.PrimeLabels.Main",
+        "GaussianModel.RankTwo.Automorphic.Covers.Curve.InducedRepresentations",
+        "GaussianModel.RankTwo.Automorphic.Covers.WeilGroup.InducedFunctions"
+      ]
+    },
     "GaussianModel.LanglandsGroup.AutomorphicForms.RepresentationOperations.SymmetricExteriorPowers": {
       "sha256": "fc7e7bede772a26ad642073d76b9c8c6c3bf6e6527d0bc5cd71df1e284abb19e",
       "imports": [
@@ -23669,6 +24393,14 @@
         "GaussianModel.MaassForms.TwoLegs.Covers.PlacesOverPrimes"
       ]
     },
+    "GaussianModel.LanglandsGroup.PrimeLabels.Existence": {
+      "sha256": "0fa174481bc72689fd7f9f31c88f088c1a3c1dac4b9ba17a6d79694ecd169f0a",
+      "imports": [
+        "GaussianModel.LanglandsGroup.PrimeLabels.Transfer",
+        "GaussianModel.SteinbergRankThree.Shimura.DecompositionGroups.InducedFunctions",
+        "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.ArtinMap"
+      ]
+    },
     "GaussianModel.LanglandsGroup.PrimeLabels.FrobeniusCycles": {
       "sha256": "33e17bbd567109869aacbbf3da9f3290690fd7b78b77cdd62260112928659618",
       "imports": [
@@ -23676,6 +24408,13 @@
         "GaussianModel.LanglandsGroup.Group.Main",
         "GaussianModel.LanglandsGroup.PrimeLabels.Defs",
         "GaussianModel.RankTwo.Automorphic.Covers.WeilGroup.FrobeniusChoice"
+      ]
+    },
+    "GaussianModel.LanglandsGroup.PrimeLabels.Main": {
+      "sha256": "75df6f4d089340d6989af420675490771bd43f915a5c9c1c0e01ffce237916a4",
+      "imports": [
+        "GaussianModel.LanglandsGroup.PrimeLabels.Existence",
+        "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.ThetaCodeGraph"
       ]
     },
     "GaussianModel.LanglandsGroup.PrimeLabels.Transfer": {
@@ -35428,10 +36167,38 @@
         "GaussianModel.RankTwo.Statement"
       ]
     },
+    "GaussianModel.RankTwo.Automorphic.AnalyticStatements.Defs": {
+      "sha256": "507e2bb992328d09444706584070af79f29b3baa7e86f74a74a6a6b3c551e232",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Defs"
+      ]
+    },
     "GaussianModel.RankTwo.Automorphic.Covers.Characters": {
       "sha256": "07731e0bed96026876aeab000faf50ae8255ac726de893d32ca74c205a891fbd",
       "imports": [
         "GaussianModel.RankTwo.Automorphic.Covers.Defs"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.Conductor.Basic": {
+      "sha256": "a9be18192d99173efc3d5e0ec259d0795ad444dd2e465c8ca84d399dd20130cd",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Covers.Conductor.LogarithmicDerivative",
+        "GaussianModel.RankTwo.Automorphic.Covers.Conductor.PrimitiveCharacters",
+        "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.HeckeCharacter"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.Conductor.LogarithmicDerivative": {
+      "sha256": "f8e98788d774d9fa43d7c412e5d909b3c8161a64f323b15be686f5c9124167b5",
+      "imports": [
+        "GaussianModel.Foundations.Motives.Conductors.HeckeDedekindZeros",
+        "GaussianModel.Foundations.SlidingFunctions.Consequences.ZeroCount"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.Conductor.PrimitiveCharacters": {
+      "sha256": "ce13b7f6cd57bb674e73b2bcc2bc8f2696317597dcc9400067d4f807b96ed456",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Primitive",
+        "GaussianModel.RankTwo.Automorphic.Defs"
       ]
     },
     "GaussianModel.RankTwo.Automorphic.Covers.Curve.Disintegration": {
@@ -35463,6 +36230,14 @@
         "GaussianModel.Foundations.Zeros.EulerProduct.Main"
       ]
     },
+    "GaussianModel.RankTwo.Automorphic.Covers.Curve.SymmetricPowers": {
+      "sha256": "5a9d2910e41d9e63b79a9e968cb34b15cdb9eb45382bd1a59b914e7dc02c9d05",
+      "imports": [
+        "GaussianModel.Foundations.SlidingFunctions.EllipticCurves.MatrixSymmetricPowers",
+        "GaussianModel.RankTwo.Automorphic.Covers.Characters",
+        "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.HeckeCharacter"
+      ]
+    },
     "GaussianModel.RankTwo.Automorphic.Covers.Curve.VerticalShifts": {
       "sha256": "efbc6996b068a5c07293a4ac96d824a72c82434850f61c9a033e71cb2177bd9d",
       "imports": [
@@ -35474,6 +36249,46 @@
       "imports": [
         "GaussianModel.Foundations.Motives.Conductors.HeckeDedekindZeros",
         "GaussianModel.RankTwo.Automorphic.Defs"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.HeckeCharacter": {
+      "sha256": "059f967d1fc2e4cac2f189e2d1d1a516b5b25cc2a330693accf9dbf806506038",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.Rigidity",
+        "GaussianModel.RankTwo.Automorphic.Ideals.Basic"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.Main": {
+      "sha256": "13a245ead98c86420fb41952dbcea37ecc403b56ec968e27f27fe3e36d911eac",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.NewtonIdentities",
+        "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.PrimePowerMeasures",
+        "GaussianModel.RankTwo.Automorphic.Ideals.EulerProducts"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.NewtonIdentities": {
+      "sha256": "66103a69b81e88c740f6b7ca7ae17466d6d625b9a49cbd6554cc2e39466d6e81",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Ideals.Basic"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.PrimePowerMeasures": {
+      "sha256": "431c9aa21287edc7c3f00e1e41f1612d9ed7cd1ac46413918444c80b7d478b63",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.HeckeCharacter",
+        "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.Separation"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.Rigidity": {
+      "sha256": "bbf923d708d5229f85f35afe370cc313cdcafd7f9d4be1ae31f747bedb817307",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Covers.Characters"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.Separation": {
+      "sha256": "fdbd6feb2c8b571f16313fc5aaee87e7a0953c3af8df2c88019c74bd1aa574e6",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Basic"
       ]
     },
     "GaussianModel.RankTwo.Automorphic.Covers.WeilGroup.ArtinReciprocity": {
@@ -35523,6 +36338,62 @@
       "imports": [
         "GaussianModel.RankTwo.Automorphic.Eigenforms.NormalisedForms",
         "GaussianModel.RankTwo.BaseField.Existence.Defs"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Ideals.Basic": {
+      "sha256": "d0b1cf9f4ee463f09f8e39fac2858b9890c7d00057cfeda3a898025ff9c8da9b",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Defs"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Ideals.BoundaryResidues": {
+      "sha256": "4933111664266bb279c5233fd91526bb2235ac25b5e7318a1eafb71545c3154e",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Ideals.Basic"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Ideals.Counting": {
+      "sha256": "6a21c70f70b8288dceb1dc555a43d7dcac1e4d6ea5b29af32e4b3b1841e7f603",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.EulerProduct",
+        "GaussianModel.RankTwo.Automorphic.Ideals.Basic"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Ideals.DegreeOnePrimes": {
+      "sha256": "45877891410efe7b5c91eb94a3f6b61b66d46940c44d094af7e96842cb9a6dfb",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.Equidistribution",
+        "GaussianModel.Foundations.Ideles.Main",
+        "GaussianModel.RankTwo.Automorphic.Ideals.Basic"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Ideals.EulerProducts": {
+      "sha256": "ec2cbf2936a8a4500be296d6f7fdd6dfeaa40142faa4a9650f2e6bd3221d641a",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Ideals.Counting"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Ideals.MeanSquare": {
+      "sha256": "f44670514ef7e76e39a0101814c6c76f5bb8aef8931c454fb24bc150aaccacfb",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.AnalyticStatements.Defs",
+        "GaussianModel.RankTwo.Automorphic.Ideals.Moments",
+        "GaussianModel.RankTwo.Automorphic.Ideals.WienerIkehara"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Ideals.Moments": {
+      "sha256": "42fefbd4e69f7954787d28732693d13d87760407d92e8b9fe6556970b65b455a",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Ideals.EulerProducts"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Ideals.WienerIkehara": {
+      "sha256": "ce20957745f6957228bd72ca145144f40f01fb78b52a58745fe8cfb31ed391fe",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.Characters",
+        "GaussianModel.Foundations.Hecke.WeylCriterion",
+        "GaussianModel.RankTwo.Automorphic.Ideals.BoundaryResidues",
+        "GaussianModel.RankTwo.Automorphic.Ideals.DegreeOnePrimes"
       ]
     },
     "GaussianModel.RankTwo.Automorphic.Measure.Poisson.BasicFunctions": {
@@ -35583,6 +36454,26 @@
       "sha256": "69db40d2b10dc3195ed94e61a028f3b19578a0e489b2919951a13168bb99a048",
       "imports": [
         "GaussianModel.RankTwo.Automorphic.Measure.Poisson.RapidDecay"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Primes.ConvolutionPole": {
+      "sha256": "314e2b8bf30a085c0feac56220ea3d6e8d1a7c015239ef53cb9144f1fafb4f51",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Ideals.MeanSquare",
+        "GaussianModel.RankTwo.Automorphic.Primes.CorrelationResidues"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Primes.CorrelationResidues": {
+      "sha256": "4a581a461160415ad1d9435a6126ddb9d423ef126b8e86674408b85db56675c8",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Ideals.WienerIkehara"
+      ]
+    },
+    "GaussianModel.RankTwo.Automorphic.Primes.HeckeResidues": {
+      "sha256": "c189f235ad2760d03b054dfa5b9e22d21b902f26faa1d6132748b5bbbe1d1954",
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.HigherPrimePowers",
+        "GaussianModel.RankTwo.Automorphic.Primes.CorrelationResidues"
       ]
     },
     "GaussianModel.RankTwo.Automorphic.RankinSelbergStatement": {
@@ -36843,6 +37734,96 @@
         "GaussianModel.Foundations.Ideles.FiniteCompletions"
       ]
     },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.Equidistribution": {
+      "sha256": "0ab8d075d381991e99cb2ade69a1b5e7a163c7009b2aee1024b11bc34751077c",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.Karamata",
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.PeterWeyl",
+        "GaussianModel.SteinbergRankThree.Automorphic.Covers.Poles"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.ExtremeEigenspaces": {
+      "sha256": "72362b799f63e64018b99834bdb987cdaafd85a1469d7ed741a843695996ea6f",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.LieAlgebra"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.Karamata": {
+      "sha256": "cf609e653bfa19a7606e26ded931dc77cb770d01e0496eb0da20a3dc1f7b1c9c",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Primes.HeckeResidues",
+        "GaussianModel.SteinbergRankThree.Automorphic.PrimeMeans"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.LieAlgebra": {
+      "sha256": "cf6974dcfd922a98731ec835fda4b8c7ad11e37214e5dd217454ac5a0dfc8979",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.Spectrum"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.Main": {
+      "sha256": "7d1a13aafc61dd5e619b3f3473799aa57211c68d6692eb4f33507939f95b8a30",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.Equidistribution",
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.MeanSquareConcentration",
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.SpectralTriples"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.MeanSquareConcentration": {
+      "sha256": "c1f76a4b90a7b106f2e3f4b29528180171d93e5c0428d98d31211474edd9e521",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.PrimeMeans"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.PeterWeyl": {
+      "sha256": "b63779163e56a0a3b7e40a9393ed45fb209b3f075f80298e6a36d28b7846e9e5",
+      "imports": [
+        "GaussianModel.Foundations.Galois.CompactGroups.PeterWeyl",
+        "GaussianModel.RankTwo.Automorphic.Covers.Characters"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.SpectralTriples": {
+      "sha256": "107141867785098b2822e8bd234c9b22e4b1a2e61c166e370c4bea43aa4fd11e",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Covers.Characters",
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.ThreeEigenvalues"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.Spectrum": {
+      "sha256": "6afc6c6b0c54cc1b4673479ab89fcc9befc0acde7c75bbc025840d77792f49aa",
+      "imports": []
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.ThreeEigenvalues": {
+      "sha256": "7d3d52ae15ade30964c7c265072f23f2e5f8062ec42d01ea84c8a9fd90db4eb5",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.ExtremeEigenspaces"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.Covers.EulerFactors": {
+      "sha256": "ac5440e3f775fa73cd5d65b19a7a050d754d0ed08ac940ff1f176a7681623aec",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Covers.Curve.SymmetricPowers",
+        "GaussianModel.RankTwo.Automorphic.Covers.LocalFactors.Main",
+        "GaussianModel.RankTwo.Automorphic.Ideals.BoundaryResidues",
+        "GaussianModel.SteinbergRankThree.Automorphic.Defs"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.Covers.Poles": {
+      "sha256": "a0096db21c8374e54e11f47d902530207a8e930bc856fc5db8583c0cb75c44c7",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Covers.Conductor.Basic",
+        "GaussianModel.RankTwo.Automorphic.Primes.ConvolutionPole",
+        "GaussianModel.RankTwo.Automorphic.Primes.HeckeResidues",
+        "GaussianModel.SteinbergRankThree.Automorphic.Covers.EulerFactors"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.Defs": {
+      "sha256": "7fac095f09b2940010739d7f42875ad314014d61e0a1a7d38ec10cd80b39d5a8",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.AnalyticStatements.Defs",
+        "GaussianModel.RankTwo.Automorphic.Covers.Defs"
+      ]
+    },
     "GaussianModel.SteinbergRankThree.Automorphic.GL3.ConverseTheorem.EulerFactors.Statement": {
       "sha256": "c53d34a9f8b5125d16771f6ec05ffc9416561f6944613a2871d6fac50d2490c6",
       "imports": []
@@ -36912,6 +37893,20 @@
       "sha256": "d1a514d1f78bc56b5e95450840d3f1cf6032a3c803054a8d18cbee38f09925f9",
       "imports": [
         "GaussianModel.Foundations.SlidingFunctions.Curves.Main"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.IrreducibilityCriterion": {
+      "sha256": "0686cc41b373254aaa737d9b199bb8fc879b83feec4aa1b643d0b9e881a34747",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Automorphic.CompactImage.Main"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Automorphic.PrimeMeans": {
+      "sha256": "208c9a1bee1a7debe0c42bb39537f992e0392fea4171c4d4c4ce1ff257a99096",
+      "imports": [
+        "GaussianModel.RankTwo.Automorphic.Ideals.DegreeOnePrimes",
+        "GaussianModel.RankTwo.Lattices.PrimeSums",
+        "GaussianModel.SteinbergRankThree.Automorphic.Defs"
       ]
     },
     "GaussianModel.SteinbergRankThree.ConstantExtension.Covers.GroupSurjective": {
@@ -37307,12 +38302,33 @@
         "GaussianModel.SteinbergRankThree.ArithmeticGroup.Places.PadicCompletion"
       ]
     },
+    "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.ArtinMap": {
+      "sha256": "9a3a9af9a995e9e1654022f6e944a346bde46de9a0878188cba4aba929faf07c",
+      "imports": [
+        "GaussianModel.MaassForms.TwoLegs.Square.ThetaCodes",
+        "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.Defs"
+      ]
+    },
     "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.Defs": {
       "sha256": "959e653343e43f4245d4013ee79e8ce23f65b395c6e4fb4cc22bf8254c198817",
       "imports": [
         "GaussianModel.Foundations.Statement.GaloisSystems",
         "GaussianModel.MaassForms.TwoLegs.FixedLeg.Defs",
         "GaussianModel.SteinbergRankThree.Shimura.Ideles.Defs"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.LieIdeleClassCodeGroup": {
+      "sha256": "1bb5122c2ae78cf184e8c6ad2c342cd65d75778a8c27819ad94d0136106b314a",
+      "imports": [
+        "GaussianModel.RankTwo.BaseField.RayClass.Existence",
+        "GaussianModel.RankTwo.BaseField.RayClass.LargerCovers"
+      ]
+    },
+    "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.ThetaCodeGraph": {
+      "sha256": "1783a3c21067d92b16f1c0a5faa6058758c77caa990fc1139fc10cf4ca6906eb",
+      "imports": [
+        "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.ArtinMap",
+        "GaussianModel.SteinbergRankThree.Shimura.WeilGroup.LieIdeleClassCodeGroup"
       ]
     },
     "GaussianModel.SteinbergRankThree.Surface.RationalFrames.Configurations": {

@@ -453,6 +453,104 @@ import Gaussian.WeilCollapse
 import Gaussian.WeilSupport
 import Gaussian.WeilMixed
 import Gaussian.WeilMixedComparison
+import Gaussian.WreathFibre
+import Gaussian.OpenWreath
+import Gaussian.OpenDerived
+import Gaussian.OpenImages
+import Gaussian.OpenHilbert
+import Gaussian.OpenComponent
+import Gaussian.OpenCocycle
+import Gaussian.OpenInner
+import Gaussian.OpenIntersection
+import Gaussian.OpenBasis
+import Gaussian.PushClosed
+import Gaussian.OpenGroupInputs
+import Gaussian.OpenRigidity
+import Gaussian.OpenFields
+import Gaussian.FieldKernel
+import Gaussian.KernelCriterion
+import Gaussian.ReferenceGroup
+import Gaussian.FieldCoordinates
+import Gaussian.FieldLabels
+import Gaussian.FieldClasses
+import Gaussian.RecoverProduct
+import Gaussian.FieldAutomorphism
+import Gaussian.SingleField
+import Gaussian.FieldOrbit
+import Gaussian.FieldExtension
+import Gaussian.FieldStabilizer
+import Gaussian.ExtensionAmbiguity
+import Gaussian.ExtensionOrbit
+import Gaussian.FiniteConstraints
+import Gaussian.SimultaneousExtension
+import Gaussian.TowerExtension
+import Gaussian.CanonicalComparison
+import Gaussian.CanonicalModels
+import Gaussian.TransferCycle
+import Gaussian.TransferGenerator
+import Gaussian.FixedTransfer
+import Gaussian.CyclicCharacters
+import Gaussian.DescendCircle
+import Gaussian.FieldArtin
+import Gaussian.RankOneDescent
+import Gaussian.OpenFixedField
+import Gaussian.PrimeCoset
+import Gaussian.SectionCharacters
+import Gaussian.HilbertStep
+import Gaussian.WeilHilbert
+import Gaussian.SimpleCover
+import Gaussian.Radical
+import Gaussian.SeparationCriterion
+import Gaussian.CompactInputs
+import Gaussian.FirstPlace
+import Gaussian.CompactTables
+import Gaussian.TablePowers
+import Gaussian.GaloisTables
+import Gaussian.SameTables
+import Gaussian.DirectField
+import Gaussian.TableQuotients
+import Gaussian.NormGalois
+import Gaussian.FullDescent
+import Gaussian.ClassPairing
+import Gaussian.TimeCharacter
+import Gaussian.PairDivisible
+import Gaussian.PairingAction
+import Gaussian.ComplexRefinement
+import Gaussian.InfinityGrade
+import Gaussian.RefineAction
+import Gaussian.WeilTypes
+import Gaussian.FiniteCharacters
+import Gaussian.DeterminantMatch
+import Gaussian.CharacterAtom
+import Gaussian.TransferAtom
+import Gaussian.AtomSchur
+import Gaussian.RationalCentering
+import Gaussian.TorsionTransfer
+import Gaussian.AutomaticTables
+import Gaussian.SeparateInputs
+import Gaussian.TransferTime
+import Gaussian.CompactExponent
+import Gaussian.InheritFiniteness
+import Gaussian.ConnectedRelation
+import Gaussian.InheritComponents
+import Gaussian.InvertComparison
+import Gaussian.AutomaticOnto
+import Gaussian.OneSideExact
+import Gaussian.SimpleTable
+import Gaussian.TraceMean
+import Gaussian.ClassBump
+import Gaussian.FrequentBound
+import Gaussian.DensityMeans
+import Gaussian.InheritDensity
+import Gaussian.Calibrated
+import Gaussian.CalibratedQuotients
+import Gaussian.LocalModulus
+import Gaussian.WeighSplit
+import Gaussian.NormalizeClock
+import Gaussian.QuotientClock
+import Gaussian.DerivedProjection
+import Gaussian.MixedWithKernel
+import Gaussian.PrescribedCriterion
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -1943,3 +2041,240 @@ import Gaussian.WeilMixedComparison
 #print axioms ReturnComparison.Gaussian.WeilDescent.match_supported
 #print axioms ReturnComparison.Gaussian.WeilDescent.mixed_rank
 #print axioms ReturnComparison.Gaussian.WeilDescent.mixed_comparison
+#print axioms ReturnComparison.Gaussian.OpenGroups.fibre_smul
+#print axioms ReturnComparison.Gaussian.OpenGroups.fibre_section
+#print axioms ReturnComparison.Gaussian.OpenGroups.trace_onto
+#print axioms ReturnComparison.Gaussian.OpenGroups.trace_rule
+#print axioms ReturnComparison.Gaussian.OpenGroups.open_wreath
+#print axioms ReturnComparison.Gaussian.OpenGroups.open_generic
+#print axioms ReturnComparison.Gaussian.OpenGroups.galois_generic
+#print axioms ReturnComparison.Gaussian.OpenGroups.comp_map
+#print axioms ReturnComparison.Gaussian.OpenGroups.der_map
+#print axioms ReturnComparison.Gaussian.OpenGroups.der_mem
+#print axioms ReturnComparison.Gaussian.OpenGroups.der_separated
+#print axioms ReturnComparison.Gaussian.OpenGroups.sub_image
+#print axioms ReturnComparison.Gaussian.OpenGroups.normal_image
+#print axioms ReturnComparison.Gaussian.OpenGroups.pull_hilbert
+#print axioms ReturnComparison.Gaussian.OpenGroups.open_hilbert
+#print axioms ReturnComparison.Gaussian.OpenGroups.hilbert_of_isogeny
+#print axioms ReturnComparison.Gaussian.OpenGroups.component_eq
+#print axioms ReturnComparison.Gaussian.OpenGroups.adjust_component
+#print axioms ReturnComparison.Gaussian.OpenGroups.central_difference
+#print axioms ReturnComparison.Gaussian.OpenGroups.straighten
+#print axioms ReturnComparison.Gaussian.OpenGroups.rigid_derived
+#print axioms ReturnComparison.Gaussian.OpenGroups.on_commutator
+#print axioms ReturnComparison.Gaussian.OpenGroups.component_chars
+#print axioms ReturnComparison.Gaussian.OpenGroups.open_intersection
+#print axioms ReturnComparison.Gaussian.OpenGroups.smaller_base
+#print axioms ReturnComparison.Gaussian.OpenGroups.derived_iff
+#print axioms ReturnComparison.Gaussian.OpenGroups.push_closed
+#print axioms ReturnComparison.Gaussian.OpenGroups.inner_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.rigid_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.centres
+#print axioms ReturnComparison.Gaussian.OpenGroups.cocycle_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.flat_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.class_inner
+#print axioms ReturnComparison.Gaussian.OpenGroups.over_field
+#print axioms ReturnComparison.Gaussian.OpenGroups.field_inner
+#print axioms ReturnComparison.Gaussian.WeilDescent.kernel_derived
+#print axioms ReturnComparison.Gaussian.WeilDescent.derived_kernel
+#print axioms ReturnComparison.Gaussian.WeilDescent.no_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.kernel_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.original_below
+#print axioms ReturnComparison.Gaussian.WeilDescent.components_of_same
+#print axioms ReturnComparison.Gaussian.WeilDescent.reference_supplies
+#print axioms ReturnComparison.Gaussian.WeilDescent.original_kernel
+#print axioms ReturnComparison.Gaussian.WeilDescent.slice_open
+#print axioms ReturnComparison.Gaussian.WeilDescent.at_slice
+#print axioms ReturnComparison.Gaussian.WeilDescent.atCompact_val
+#print axioms ReturnComparison.Gaussian.WeilDescent.local_val
+#print axioms ReturnComparison.Gaussian.WeilDescent.local_trace
+#print axioms ReturnComparison.Gaussian.WeilDescent.local_rep
+#print axioms ReturnComparison.Gaussian.WeilDescent.field_classes
+#print axioms ReturnComparison.Gaussian.WeilDescent.field_labels_of_global
+#print axioms ReturnComparison.Gaussian.WeilDescent.recover_product
+#print axioms ReturnComparison.Gaussian.WeilDescent.field_product
+#print axioms ReturnComparison.Gaussian.WeilDescent.compact_hits
+#print axioms ReturnComparison.Gaussian.WeilDescent.field_inner_one
+#print axioms ReturnComparison.Gaussian.WeilDescent.single_field_unique
+#print axioms ReturnComparison.Gaussian.WeilDescent.quotient_single_field
+#print axioms ReturnComparison.Gaussian.WeilDescent.lift_inner
+#print axioms ReturnComparison.Gaussian.WeilDescent.field_orbit
+#print axioms ReturnComparison.Gaussian.WeilDescent.global_labels
+#print axioms ReturnComparison.Gaussian.WeilDescent.extensions_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.extends_with_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.fixed_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.kernel_in_field
+#print axioms ReturnComparison.Gaussian.WeilDescent.weil_fixed
+#print axioms ReturnComparison.Gaussian.WeilDescent.fixed_closed
+#print axioms ReturnComparison.Gaussian.WeilDescent.conjugator_fibre
+#print axioms ReturnComparison.Gaussian.WeilDescent.translate_apply
+#print axioms ReturnComparison.Gaussian.WeilDescent.translate_eq
+#print axioms ReturnComparison.Gaussian.WeilDescent.translate_lifts
+#print axioms ReturnComparison.Gaussian.WeilDescent.global_orbit
+#print axioms ReturnComparison.Gaussian.WeilDescent.extension_orbit
+#print axioms ReturnComparison.Gaussian.WeilDescent.unique_extension_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.kernel_compact
+#print axioms ReturnComparison.Gaussian.WeilDescent.finite_constraints
+#print axioms ReturnComparison.Gaussian.WeilDescent.simultaneous_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.overlap_needed
+#print axioms ReturnComparison.Gaussian.WeilDescent.tower_extension
+#print axioms ReturnComparison.Gaussian.WeilDescent.canonical_of_exact
+#print axioms ReturnComparison.Gaussian.WeilDescent.canonical_mixed
+#print axioms ReturnComparison.Gaussian.WeilDescent.canonical_quotients
+#print axioms ReturnComparison.Gaussian.WeilDescent.cancels_at
+#print axioms ReturnComparison.Gaussian.WeilDescent.telescopes
+#print axioms ReturnComparison.Gaussian.WeilDescent.generator_under
+#print axioms ReturnComparison.Gaussian.WeilDescent.transfer_generator
+#print axioms ReturnComparison.Gaussian.WeilDescent.fixed_as_powers
+#print axioms ReturnComparison.Gaussian.WeilDescent.fixed_pos
+#print axioms ReturnComparison.Gaussian.WeilDescent.coset_coboundary
+#print axioms ReturnComparison.Gaussian.WeilDescent.descend_circle
+#print axioms ReturnComparison.Gaussian.WeilDescent.pull_derived
+#print axioms ReturnComparison.Gaussian.WeilDescent.at_artin
+#print axioms ReturnComparison.Gaussian.WeilDescent.map_field
+#print axioms ReturnComparison.Gaussian.WeilDescent.class_onto
+#print axioms ReturnComparison.Gaussian.WeilDescent.class_proper
+#print axioms ReturnComparison.Gaussian.WeilDescent.rank_one_descent
+#print axioms ReturnComparison.Gaussian.WeilDescent.open_fixed_field
+#print axioms ReturnComparison.Gaussian.WeilDescent.fixed_automorphism
+#print axioms ReturnComparison.Gaussian.WeilDescent.open_image
+#print axioms ReturnComparison.Gaussian.WeilDescent.prime_coset
+#print axioms ReturnComparison.Gaussian.WeilDescent.in_section
+#print axioms ReturnComparison.Gaussian.WeilDescent.powers_killed
+#print axioms ReturnComparison.Gaussian.WeilDescent.section_char
+#print axioms ReturnComparison.Gaussian.WeilDescent.coset_pow
+#print axioms ReturnComparison.Gaussian.WeilDescent.hilbert_step
+#print axioms ReturnComparison.Gaussian.WeilDescent.weil_hilbert
+#print axioms ReturnComparison.Gaussian.WeilDescent.original_hilbert
+#print axioms ReturnComparison.Gaussian.CentralKernel.simple_cover
+#print axioms ReturnComparison.Gaussian.CentralKernel.simple_factor
+#print axioms ReturnComparison.Gaussian.CentralKernel.radical_projective
+#print axioms ReturnComparison.Gaussian.CentralKernel.radical_central
+#print axioms ReturnComparison.Gaussian.CentralKernel.separated_of_kernel
+#print axioms ReturnComparison.Gaussian.CentralKernel.separation_iff
+#print axioms ReturnComparison.Gaussian.CentralKernel.separated_of_lifts
+#print axioms ReturnComparison.Gaussian.OpenGroups.pair_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.classes_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.match_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.strong_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.limit_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.same_theory
+#print axioms ReturnComparison.Gaussian.OpenGroups.isogeny_theory
+#print axioms ReturnComparison.Gaussian.WeilDescent.rat_below
+#print axioms ReturnComparison.Gaussian.WeilDescent.frob_weil
+#print axioms ReturnComparison.Gaussian.WeilDescent.one_test
+#print axioms ReturnComparison.Gaussian.WeilDescent.from_compact_rep
+#print axioms ReturnComparison.Gaussian.WeilDescent.power_at
+#print axioms ReturnComparison.Gaussian.WeilDescent.test_at
+#print axioms ReturnComparison.Gaussian.WeilDescent.place_at
+#print axioms ReturnComparison.Gaussian.WeilDescent.at_table
+#print axioms ReturnComparison.Gaussian.WeilDescent.frobenius_nonempty
+#print axioms ReturnComparison.Gaussian.WeilDescent.table_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.automatic_galois
+#print axioms ReturnComparison.Gaussian.WeilDescent.gives_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.alike_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.galQ_generic
+#print axioms ReturnComparison.Gaussian.WeilDescent.same_tables
+#print axioms ReturnComparison.Gaussian.WeilDescent.isogeny_tables
+#print axioms ReturnComparison.Gaussian.WeilDescent.direct_single_field
+#print axioms ReturnComparison.Gaussian.WeilDescent.direct_kernel
+#print axioms ReturnComparison.Gaussian.WeilDescent.tables_quotients
+#print axioms ReturnComparison.Gaussian.WeilDescent.norm_inc_auto
+#print axioms ReturnComparison.Gaussian.WeilDescent.norm_auto
+#print axioms ReturnComparison.Gaussian.WeilDescent.norm_galois
+#print axioms ReturnComparison.Gaussian.WeilDescent.full_descent
+#print axioms ReturnComparison.Gaussian.WeilDescent.tick_val
+#print axioms ReturnComparison.Gaussian.WeilDescent.tick_sec
+#print axioms ReturnComparison.Gaussian.WeilDescent.pairing
+#print axioms ReturnComparison.Gaussian.WeilDescent.pair_retract
+#print axioms ReturnComparison.Gaussian.WeilDescent.divided
+#print axioms ReturnComparison.Gaussian.WeilDescent.time_char
+#print axioms ReturnComparison.Gaussian.WeilDescent.pair_divisible
+#print axioms ReturnComparison.Gaussian.WeilDescent.pairing_action
+#print axioms ReturnComparison.Gaussian.WeilDescent.complex_of_root
+#print axioms ReturnComparison.Gaussian.WeilDescent.complex_refinement
+#print axioms ReturnComparison.Gaussian.WeilDescent.grading_constant
+#print axioms ReturnComparison.Gaussian.WeilDescent.grade_val
+#print axioms ReturnComparison.Gaussian.WeilDescent.grade_action
+#print axioms ReturnComparison.Gaussian.WeilDescent.refine_action
+#print axioms ReturnComparison.Gaussian.WeilDescent.weil_types
+#print axioms ReturnComparison.Gaussian.WeilDescent.original_types
+#print axioms ReturnComparison.Gaussian.WeilDescent.finite_characters
+#print axioms ReturnComparison.Gaussian.WeilDescent.det_circle
+#print axioms ReturnComparison.Gaussian.WeilDescent.det_torsion
+#print axioms ReturnComparison.Gaussian.WeilDescent.det_weights
+#print axioms ReturnComparison.Gaussian.WeilDescent.det_match
+#print axioms ReturnComparison.Gaussian.WeilDescent.at_one_zero
+#print axioms ReturnComparison.Gaussian.WeilDescent.atom_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.pull_zero
+#print axioms ReturnComparison.Gaussian.WeilDescent.inflate_atom
+#print axioms ReturnComparison.Gaussian.WeilDescent.transfer_atom
+#print axioms ReturnComparison.Gaussian.WeilDescent.restrict_atom
+#print axioms ReturnComparison.Gaussian.WeilDescent.atom_schur
+#print axioms ReturnComparison.Gaussian.WeilDescent.scalar_exponent
+#print axioms ReturnComparison.Gaussian.WeilDescent.kill_central_line
+#print axioms ReturnComparison.Gaussian.WeilDescent.base_split
+#print axioms ReturnComparison.Gaussian.WeilDescent.base_retract
+#print axioms ReturnComparison.Gaussian.WeilDescent.base_central
+#print axioms ReturnComparison.Gaussian.WeilDescent.centering
+#print axioms ReturnComparison.Gaussian.WeilDescent.char_power
+#print axioms ReturnComparison.Gaussian.WeilDescent.centering_transfer
+#print axioms ReturnComparison.Gaussian.WeilDescent.atom_table
+#print axioms ReturnComparison.Gaussian.WeilDescent.table_zero
+#print axioms ReturnComparison.Gaussian.WeilDescent.table_add
+#print axioms ReturnComparison.Gaussian.WeilDescent.tables_subset
+#print axioms ReturnComparison.Gaussian.WeilDescent.automatic_tables
+#print axioms ReturnComparison.Gaussian.WeilDescent.quotient_characters
+#print axioms ReturnComparison.Gaussian.WeilDescent.quotient_tables
+#print axioms ReturnComparison.Gaussian.WeilDescent.compare_quotients
+#print axioms ReturnComparison.Gaussian.WeilDescent.raw_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.same_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.transfer_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.circle_of_one
+#print axioms ReturnComparison.Gaussian.WeilDescent.transfer_line
+#print axioms ReturnComparison.Gaussian.WeilDescent.compact_exponent
+#print axioms ReturnComparison.Gaussian.WeilDescent.inherit_finiteness
+#print axioms ReturnComparison.Gaussian.WeilDescent.universal_tables
+#print axioms ReturnComparison.Gaussian.WeilDescent.closed_rel
+#print axioms ReturnComparison.Gaussian.WeilDescent.clopen_rel
+#print axioms ReturnComparison.Gaussian.WeilDescent.connected_rel
+#print axioms ReturnComparison.Gaussian.WeilDescent.related_projection
+#print axioms ReturnComparison.Gaussian.WeilDescent.inherit_components
+#print axioms ReturnComparison.Gaussian.WeilDescent.invert_preservation
+#print axioms ReturnComparison.Gaussian.WeilDescent.one_side_compact
+#print axioms ReturnComparison.Gaussian.WeilDescent.automatic_onto
+#print axioms ReturnComparison.Gaussian.WeilDescent.one_side_preserves
+#print axioms ReturnComparison.Gaussian.WeilDescent.one_side_exact
+#print axioms ReturnComparison.Gaussian.WeilDescent.one_side_mixed
+#print axioms ReturnComparison.Gaussian.WeilDescent.pull_trace
+#print axioms ReturnComparison.Gaussian.WeilDescent.simple_table
+#print axioms ReturnComparison.Gaussian.WeilDescent.span_transfer
+#print axioms ReturnComparison.Gaussian.WeilDescent.class_bump
+#print axioms ReturnComparison.Gaussian.WeilDescent.frequent_bound
+#print axioms ReturnComparison.Gaussian.WeilDescent.mean_bound
+#print axioms ReturnComparison.Gaussian.WeilDescent.class_vanish
+#print axioms ReturnComparison.Gaussian.WeilDescent.density_from_means
+#print axioms ReturnComparison.Gaussian.WeilDescent.inherit_density
+#print axioms ReturnComparison.Gaussian.WeilDescent.inherit_all
+#print axioms ReturnComparison.Gaussian.WeilDescent.calibrated_density
+#print axioms ReturnComparison.Gaussian.WeilDescent.calibrated_rational
+#print axioms ReturnComparison.Gaussian.WeilDescent.calibrated
+#print axioms ReturnComparison.Gaussian.WeilDescent.calibrated_mixed
+#print axioms ReturnComparison.Gaussian.WeilDescent.calibrated_quotients
+#print axioms ReturnComparison.Gaussian.WeilDescent.rational_place
+#print axioms ReturnComparison.Gaussian.WeilDescent.positive_weight
+#print axioms ReturnComparison.Gaussian.WeilDescent.finite_weight
+#print axioms ReturnComparison.Gaussian.WeilDescent.split_at
+#print axioms ReturnComparison.Gaussian.WeilDescent.weigh_split
+#print axioms ReturnComparison.Gaussian.WeilDescent.split_gal
+#print axioms ReturnComparison.Gaussian.WeilDescent.local_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.normalize_clock
+#print axioms ReturnComparison.Gaussian.WeilDescent.quotient_clock
+#print axioms ReturnComparison.Gaussian.WeilDescent.quotient_with_clock
+#print axioms ReturnComparison.Gaussian.WeilDescent.in_all_fields
+#print axioms ReturnComparison.Gaussian.WeilDescent.pull_below
+#print axioms ReturnComparison.Gaussian.WeilDescent.recover_projection
+#print axioms ReturnComparison.Gaussian.WeilDescent.mixed_with_kernel
+#print axioms ReturnComparison.Gaussian.WeilDescent.from_original
+#print axioms ReturnComparison.Gaussian.WeilDescent.compare_prescribed

@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Single-field extension and one-sided reconstruction
+
+[Single-field rigidity](SingleField.zh.md) treats a **specified** map of open subgroups over a fixed Weil group. It classifies its global extensions by a centralizer quotient. An arbitrary family has one simultaneous extension exactly when every finite subfamily has one. Directedness here is by inclusion of subgroups, which reverses the usual field direction.
+
+[One-sided reconstruction](OneModel.zh.md) transfers compact character torsion, density, and connectedness to the other side. It distinguishes the pullback projection from a prescribed projection. For the latter it proves a criterion on an unbounded set of levels, including a description of the kernel. This route uses the local datum's automorphic laws and hypotheses on the reference model.
+
 ## Independent marks and fixed Weil projections
 
 [Independent marks](IndependentTests.zh.md) gives an all-prime first-return theorem from an arithmetic realization after extension. Within the stated rational frame, approximation one algebraic scalar at a time is equivalent to exact accuracy. A failed test gives one scalar separating every trial and every Galois relabeling. The countermodel has a matrix rule on an auxiliary trial. A matrix rule for the altered marking itself remains open.
