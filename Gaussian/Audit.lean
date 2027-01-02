@@ -744,6 +744,29 @@ import Gaussian.CyclicPullback
 import Gaussian.CyclicDetection
 import Gaussian.CyclicNative
 import Gaussian.CyclicLifts
+import Gaussian.TupleDensity
+import Gaussian.MixedTests
+import Gaussian.MixedInclusion
+import Gaussian.MixedNecessary
+import Gaussian.MixedErrors
+import Gaussian.MixedCompact
+import Gaussian.MixedHom
+import Gaussian.MixedSurjection
+import Gaussian.MixedKernels
+import Gaussian.WreathCode
+import Gaussian.WreathConjugacy
+import Gaussian.WreathRigidity
+import Gaussian.MixedEquivalence
+import Gaussian.RationalRigidity
+import Gaussian.MixedProbes
+import Gaussian.MixedAlignment
+import Gaussian.MixedPreserves
+import Gaussian.MixedFrobenius
+import Gaussian.MixedGlobal
+import Gaussian.MixedRational
+import Gaussian.MixedCriterion
+import Gaussian.TraceInclusion
+import Gaussian.TraceGap
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -2953,3 +2976,55 @@ import Gaussian.CyclicLifts
 #print axioms ReturnComparison.Gaussian.Reduction.all_values
 #print axioms ReturnComparison.Gaussian.Reduction.lifts
 #print axioms ReturnComparison.Gaussian.Reduction.conjugate_lift
+#print axioms ReturnComparison.Gaussian.MixedMoments.distinct
+#print axioms ReturnComparison.Gaussian.MixedMoments.dense
+#print axioms ReturnComparison.Gaussian.MixedMoments.error_cont
+#print axioms ReturnComparison.Gaussian.MixedMoments.closed_fits
+#print axioms ReturnComparison.Gaussian.MixedMoments.all_fits
+#print axioms ReturnComparison.Gaussian.MixedMoments.Inclusion.dense_target
+#print axioms ReturnComparison.Gaussian.MixedMoments.Inclusion.pull
+#print axioms ReturnComparison.Gaussian.MixedMoments.inclusion_of_hom
+#print axioms ReturnComparison.Gaussian.MixedMoments.necessary
+#print axioms ReturnComparison.Gaussian.MixedMoments.tolerance
+#print axioms ReturnComparison.Gaussian.MixedMoments.compact_errors
+#print axioms ReturnComparison.Gaussian.MixedMoments.exact_mixed
+#print axioms ReturnComparison.Gaussian.MixedMoments.Exact.hom
+#print axioms ReturnComparison.Gaussian.MixedMoments.inject
+#print axioms ReturnComparison.Gaussian.MixedMoments.automatic
+#print axioms ReturnComparison.Gaussian.MixedMoments.shifted
+#print axioms ReturnComparison.Gaussian.MixedMoments.recur
+#print axioms ReturnComparison.Gaussian.MixedMoments.onto_all
+#print axioms ReturnComparison.Gaussian.MixedMoments.onto
+#print axioms ReturnComparison.Gaussian.WreathRigidity.shift
+#print axioms ReturnComparison.Gaussian.WreathRigidity.recover
+#print axioms ReturnComparison.Gaussian.WreathRigidity.word_image
+#print axioms ReturnComparison.Gaussian.WreathRigidity.word_ker
+#print axioms ReturnComparison.Gaussian.WreathRigidity.Marker.translate
+#print axioms ReturnComparison.Gaussian.WreathRigidity.Marker.word
+#print axioms ReturnComparison.Gaussian.WreathRigidity.single_quotient
+#print axioms ReturnComparison.Gaussian.WreathRigidity.simultaneous
+#print axioms ReturnComparison.Gaussian.MixedMoments.gives_equiv
+#print axioms ReturnComparison.Gaussian.WreathRigidity.markers
+#print axioms ReturnComparison.Gaussian.WreathRigidity.galois_markers
+#print axioms ReturnComparison.Gaussian.WreathRigidity.rational
+#print axioms ReturnComparison.Gaussian.MixedMoments.continuous_char
+#print axioms ReturnComparison.Gaussian.MixedMoments.char_invariant
+#print axioms ReturnComparison.Gaussian.MixedMoments.detect_left
+#print axioms ReturnComparison.Gaussian.MixedMoments.detect_right
+#print axioms ReturnComparison.Gaussian.MixedMoments.rich
+#print axioms ReturnComparison.Gaussian.MixedMoments.conjugate
+#print axioms ReturnComparison.Gaussian.MixedMoments.on_kernel
+#print axioms ReturnComparison.Gaussian.MixedMoments.probe_rel
+#print axioms ReturnComparison.Gaussian.MixedMoments.preserves
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.mixed_compact
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.mixed_global
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.twin_table
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.from_rational
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.mixed_needed
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.mixed_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.abstract_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.from_inclusion
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.trace_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.trace_failure
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.obstruction_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.gap_symmetry

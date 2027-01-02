@@ -84,3 +84,7 @@ $$
 * 商群上代表任取仍能读取标签，当且仅当它下降。提升定理选出的原群配对多了一条强对应约束，所以能保留更多标签。二者相容。
 * 只用不同数域各自的同构，不能推出上述共同限制。证明中的 $\Phi$、强对应和最后的两个共轭校正都是统一选取的。按 $\sigma$ 改变的是包含 $\Phi$ 的闭子群。
 * [ATC X 的比较目标](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex#L281-L318) 还讨论指定局部映射在单个 Weil 元素与整个 Deligne 群上的共轭、分歧处的惯性以及有限个因子上的同时共轭。本节没有将 Galois 逆像的比较等同于这些局部结论。[X 中的固定 Weil 商](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex#L406-L430) 解释了为何这里坚持投影逐点相等。要实际应用于两份来源，仍须构造使 ATC 文本满足本节各项原生 Lean 输入的翻译。
+
+## 全群检验
+
+[有限元组判据](MixedTests.zh.md) 直接检验全群乘法。它没有假定本页构造的提升族互相拼接。

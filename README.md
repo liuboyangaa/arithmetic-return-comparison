@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## A finite tuple criterion for the full group
+
+[The mixed trace theorem](Gaussian/TraceInclusion.lean) characterizes existence of a compatible topological isomorphism by one-sided approximation of finite tuples, using the original rational labels on products of the form $xy z^{-1}$. Under the stated native hypotheses this needs no separation assumption on either derived group. [The equivalent obstruction](Gaussian/TraceGap.lean) would exclude every compatible map. No nonzero gap between the two source theories has been exhibited.
+
+The [sparse version](Gaussian/MixedCriterion.lean) permits arbitrary finite exclusions and distinct primes in each tuple. An independent [Galois rigidity lemma](Gaussian/RationalRigidity.lean) turns elementwise conjugacy into simultaneous conjugacy without a continuity assumption on the two homomorphisms. [Proof, assumptions and scope](MixedTests.zh.md).
+
 ## Lifting to the original groups over every closed procyclic Galois subgroup
 
 [The lifting theorem](Gaussian/CyclicLifts.lean) produces a quotient comparison with a whole family of lifts. A single conjugation transports the family to every quotient comparison passing the rational tests. No kernel separation is required. Its lifts to the full inverse images of all closed procyclic Galois subgroups agree on the identity component and preserve the specified Weil projection. They preserve all labels over every eligible field, including labels for which no descent hypothesis is imposed. [Proof and limitations](CyclicLifts.zh.md).
