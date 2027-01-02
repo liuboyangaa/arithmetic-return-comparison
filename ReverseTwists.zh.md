@@ -42,3 +42,7 @@ $$ H\otimes F(x\otimes y)\simeq Fx\otimes Fy. $$
 对目标任意可逆 $V$，选 $y$ 使 $Fy\simeq H\otimes V$。上式给出对每个 $x$ 都有 $F(x\otimes y)\simeq Fx\otimes V$。再对 $V^{-1}$ 作一次，用充分忠实性可证 $y$ 可逆。故像之间的任意可逆扭曲都能提回，见 [ReflectTwists](Gaussian/ReflectTwists.lean)。[inverse](Gaussian/InverseTwists.lean) 将它用于准逆，再由正向两条链的障碍得到矛盾。
 
 本结论仍局限于上述辅助范畴和秩零商。任意扩大码的实现、改用别的 Serre 商或取下降子范畴均须重新检查输入。
+
+## 后续结果
+
+在相对闭包提供所有正实秩的可逆对象时，[普通范畴比较](PlainCategories.zh.md) 已排除忘掉张量的等价，并且给出只比较丛的结果。本文较早的结论保留其较弱的对象存在假设。

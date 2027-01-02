@@ -815,6 +815,30 @@ import Gaussian.DescendingReadings
 import Gaussian.IntegerEquivalence
 import Gaussian.TiedEquivalence
 import Gaussian.IntegerWitnesses
+import Gaussian.SimpleOccurrences
+import Gaussian.FiniteSimpleSpectrum
+import Gaussian.CountablePresentation
+import Gaussian.CountableClasses
+import Gaussian.GaussianPresentation
+import Gaussian.SimpleInvertibles
+import Gaussian.RelativeAbundance
+import Gaussian.CoveredSubcategory
+import Gaussian.BundleReconstruction
+import Gaussian.GaussianBundlePresentation
+import Gaussian.SubcategoryTransport
+import Gaussian.RelativeSystem
+import Gaussian.PlainSeparation
+import Gaussian.TorsionQuotients
+import Gaussian.CommonSource
+import Gaussian.SurvivingSimple
+import Gaussian.LiftSimple
+import Gaussian.CountSurvivors
+import Gaussian.TensorIdealQuotients
+import Gaussian.UnitSubobjects
+import Gaussian.LossOfIdeal
+import Gaussian.TorsionCollapse
+import Gaussian.QuotientComparison
+import Gaussian.CommonMissingRank
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -3190,3 +3214,85 @@ import Gaussian.IntegerWitnesses
 #print axioms ReturnComparison.Gaussian.ScalarActions.finite_obstruction
 #print axioms ReturnComparison.Gaussian.ScalarActions.wrong_marking
 #print axioms ReturnComparison.Gaussian.ScalarActions.fixed_failure
+#print axioms ReturnComparison.Gaussian.Counted.split
+#print axioms ReturnComparison.Gaussian.Counted.split_mono
+#print axioms ReturnComparison.Gaussian.Counted.split_kernel
+#print axioms ReturnComparison.Gaussian.Counted.simple_iso
+#print axioms ReturnComparison.Gaussian.Counted.cut
+#print axioms ReturnComparison.Gaussian.Counted.finite_below
+#print axioms ReturnComparison.Gaussian.Counted.finite_spectrum
+#print axioms ReturnComparison.Gaussian.Counted.Occurs.trans
+#print axioms ReturnComparison.Gaussian.Counted.Occurs.map
+#print axioms ReturnComparison.Gaussian.Counted.Occurs.iso
+#print axioms ReturnComparison.Gaussian.Counted.of_surj
+#print axioms ReturnComparison.Gaussian.Counted.Presented.push
+#print axioms ReturnComparison.Gaussian.Counted.Presented.transport
+#print axioms ReturnComparison.Gaussian.Counted.invariant
+#print axioms ReturnComparison.Gaussian.Counted.countable_values
+#print axioms ReturnComparison.Gaussian.Counted.class_eq
+#print axioms ReturnComparison.Gaussian.Counted.countable_classes
+#print axioms ReturnComparison.Gaussian.Counted.onto
+#print axioms ReturnComparison.Gaussian.Counted.presentation
+#print axioms ReturnComparison.Gaussian.Counted.gaussian
+#print axioms ReturnComparison.Gaussian.Counted.gaussian_generic
+#print axioms ReturnComparison.Gaussian.Counted.simple_invertible
+#print axioms ReturnComparison.Gaussian.Counted.scarce
+#print axioms ReturnComparison.Gaussian.Counted.misses
+#print axioms ReturnComparison.Gaussian.Counted.map_unit
+#print axioms ReturnComparison.Gaussian.Counted.generic_abundance
+#print axioms ReturnComparison.Gaussian.Counted.unpresented
+#print axioms ReturnComparison.Gaussian.Counted.generic_unpresented
+#print axioms ReturnComparison.Gaussian.Counted.covered_mono
+#print axioms ReturnComparison.Gaussian.Counted.reflect_extremal
+#print axioms ReturnComparison.Gaussian.Counted.to_epi
+#print axioms ReturnComparison.Gaussian.Counted.from_bundles
+#print axioms ReturnComparison.Gaussian.Counted.to_bundles
+#print axioms ReturnComparison.Gaussian.Counted.bundle_reconstruction
+#print axioms ReturnComparison.Gaussian.Counted.gaussian_covers
+#print axioms ReturnComparison.Gaussian.Counted.gaussian_hereditary
+#print axioms ReturnComparison.Gaussian.Counted.gaussian_bundles
+#print axioms ReturnComparison.Gaussian.Counted.Covers.pre
+#print axioms ReturnComparison.Gaussian.Counted.Hereditary.pre
+#print axioms ReturnComparison.Gaussian.Counted.Presented.dual
+#print axioms ReturnComparison.Gaussian.Counted.tf_closed
+#print axioms ReturnComparison.Gaussian.Counted.Relative.normalized
+#print axioms ReturnComparison.Gaussian.Counted.no_generic_presentation
+#print axioms ReturnComparison.Gaussian.Counted.no_coherent_presentation
+#print axioms ReturnComparison.Gaussian.Counted.no_bundle_presentation
+#print axioms ReturnComparison.Gaussian.Counted.exclude_bundles
+#print axioms ReturnComparison.Gaussian.Counted.separate
+#print axioms ReturnComparison.Gaussian.Counted.no_plain_equivalence
+#print axioms ReturnComparison.Gaussian.Counted.no_bundle_equivalence
+#print axioms ReturnComparison.Gaussian.Counted.no_dense_comparison
+#print axioms ReturnComparison.Gaussian.Counted.no_serre_quotient
+#print axioms ReturnComparison.Gaussian.Counted.intermediate
+#print axioms ReturnComparison.Gaussian.Counted.rank_kernel
+#print axioms ReturnComparison.Gaussian.Counted.torsion_quotient
+#print axioms ReturnComparison.Gaussian.Counted.clear_source
+#print axioms ReturnComparison.Gaussian.Counted.common_source
+#print axioms ReturnComparison.Gaussian.Counted.vanishes
+#print axioms ReturnComparison.Gaussian.Counted.survives
+#print axioms ReturnComparison.Gaussian.Counted.lift_detected
+#print axioms ReturnComparison.Gaussian.Counted.lift_simple
+#print axioms ReturnComparison.Gaussian.Counted.discrete
+#print axioms ReturnComparison.Gaussian.Counted.family
+#print axioms ReturnComparison.Gaussian.Counted.countable_survivors
+#print axioms ReturnComparison.Gaussian.Counted.avoids
+#print axioms ReturnComparison.Gaussian.Counted.generic_ideal
+#print axioms ReturnComparison.Gaussian.Counted.above_torsion
+#print axioms ReturnComparison.Gaussian.Counted.comparable_ideal
+#print axioms ReturnComparison.Gaussian.Counted.zero_into_unit
+#print axioms ReturnComparison.Gaussian.Counted.generic_ideal_rule
+#print axioms ReturnComparison.Gaussian.Counted.faithful_line
+#print axioms ReturnComparison.Gaussian.Counted.intact_lift
+#print axioms ReturnComparison.Gaussian.Counted.intact_obstruction
+#print axioms ReturnComparison.Gaussian.Counted.necessary_loss
+#print axioms ReturnComparison.Gaussian.Counted.ideal_generic
+#print axioms ReturnComparison.Gaussian.Counted.rank_one_loss
+#print axioms ReturnComparison.Gaussian.Counted.torsion_representatives
+#print axioms ReturnComparison.Gaussian.Counted.Presented.quotient
+#print axioms ReturnComparison.Gaussian.Counted.generic_quotients
+#print axioms ReturnComparison.Gaussian.Counted.coherent_quotients
+#print axioms ReturnComparison.Gaussian.Counted.price
+#print axioms ReturnComparison.Gaussian.Counted.common_gap
+#print axioms ReturnComparison.Gaussian.Counted.coherent_gap

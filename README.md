@@ -4,6 +4,14 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## The specified categories differ even as ordinary categories
+
+For each original Gaussian World, use the realization G in the converse of hasCode_iff. On the arithmetic side take A and C after the relative closure used in ATC I. [PlainSeparation](Gaussian/PlainSeparation.lean) rules out ordinary equivalence of the coherent categories, the generic categories and the full subcategories of bundles. For the first two comparisons it rules out contravariant equivalence too. The comparison need not preserve rank, degree, tensor, marks or an exact structure.
+
+Every Gaussian object is a subquotient of one of countably many objects. An additive strictly positive real rank gives only [finitely many simple factors above each positive threshold](Gaussian/FiniteSimpleSpectrum.lean) in a fixed object. The arithmetic generic category has invertibles of uncountably many ranks, all simple. [Extremal epimorphisms](Gaussian/BundleReconstruction.lean) recover the relevant property from bundles alone. [QuotientComparison](Gaussian/QuotientComparison.lean) identifies which Serre quotients preserve the obstruction and gives necessary conditions on the remaining tensor ideals.
+
+The Gaussian side uses the original implementation. The [ATC interface](Gaussian/RelativeSystem.lean) is instantiated from the paper in [the proof and scope note](PlainCategories.zh.md). The Lean project does not reprove existence of the arithmetic system. This separates the chosen whole auxiliary categories. Whether the underlying geometries determine those categories, and whether smaller common realizations agree, remain open.
+
 ## Integer scalar tests recover the marking
 
 The [moving test](Gaussian/RelativeTests.lean) allows fresh extensions, matrix rules and a nonzero divisor-bounded intertwiner for every finite family of admissible integer diagonal sequences. Given a rule on the first marking and the stated ambient hypotheses, this is [equivalent](Gaussian/IntegerEquivalence.lean) to one Galois alignment of all weighted readings, including infinity. It constructs a matrix rule on the second marking preserving the entire rational matrix action.
