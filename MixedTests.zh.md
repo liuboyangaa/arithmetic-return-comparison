@@ -89,3 +89,7 @@ $$
 * 没有从紧群的连续单射直接推出满射，也没有假设所有逐点共轭自动由同一个元素实现。上面两项分别使用核上的同构以及有理 Galois 群的特殊性质。
 * 若另有分离条件，则 [早先的比较](Gaussian/NativeIntrinsic.lean) 直接给出通过检验的证明。OpenAI [第 X 篇关于 Weil 核的推论](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex#L742-L766) 针对该文的同时标记曲线。要在这里使用它，仍须把那里的群、标记、局部公式和投影落实到 gln 的相应输入，并校验余下的简单群条件。
 * [第 X 篇的局部定理](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex#L283-L318) 区分无穷位、有限位的单个 Weil 元素与整个惯性群。本轮全群判据没有解决指定局部映射的同时共轭。也没有把两篇原文的完整几何等价约化成这个群判据。
+
+## 保持额外的图
+
+[同时判据](JointDiagrams.zh.md) 将目标值限制在同一个紧参数控制的族内，覆盖全部有限处与实处映射。

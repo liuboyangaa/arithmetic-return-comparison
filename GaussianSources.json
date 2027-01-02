@@ -774,7 +774,23 @@
     "Gaussian.MixedRational",
     "Gaussian.MixedCriterion",
     "Gaussian.TraceInclusion",
-    "Gaussian.TraceGap"
+    "Gaussian.TraceGap",
+    "Gaussian.CyclicUniversality",
+    "Gaussian.JointErrors",
+    "Gaussian.JointTests",
+    "Gaussian.JointLimit",
+    "Gaussian.JointRecover",
+    "Gaussian.JointRecognises",
+    "Gaussian.JointProjection",
+    "Gaussian.JointLift",
+    "Gaussian.JointRecognition",
+    "Gaussian.JointDiagrams",
+    "Gaussian.JointCompact",
+    "Gaussian.JointArguments",
+    "Gaussian.JointPlaces",
+    "Gaussian.JointRotations",
+    "Gaussian.JointOnePlace",
+    "Gaussian.JointObstruction"
   ],
   "upstream": {
     "AutomorphicForms.GeneralLinear.AdelicAnalysis.Statement": {

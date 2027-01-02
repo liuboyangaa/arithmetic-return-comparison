@@ -25,7 +25,7 @@ $$
 $$
 这里也包括**不要求下降的标签**。取 $E=\mathbb Q$ 时不需要新假设。所有域和标签共用上述同一族映射。
 
-本版 Lean 验收覆盖了某个商同构的整族提升和逐点共轭公式。将两者与单轨道结论合并到上面的全称表述，这一步在下文作书面推导。见 [lifts 和 conjugate_lift](Gaussian/CyclicLifts.lean) 以及 [Family 的精确量词](Gaussian/CyclicFamily.lean)。在 $W$ 上相等还说明这族映射在 $\ker\phi$ 上限制为同一个到 $\ker\psi$ 的同构。给定一个闭单生成子群，它的逆像中任意多的元素都可以同时比较，包括极限点。
+见 [lift_each](Gaussian/CyclicUniversality.lean)、[lifts](Gaussian/CyclicLifts.lean) 以及 [Family 的精确量词](Gaussian/CyclicFamily.lean)。在 $W$ 上相等还说明这族映射在 $\ker\phi$ 上限制为同一个到 $\ker\psi$ 的同构。给定一个闭单生成子群，它的逆像中任意多的元素都可以同时比较，包括极限点。
 
 **边界。** 如果 $\sigma,\tau$ 各自生成的闭子群有非平凡交，定理没有要求 $f_\sigma$ 和 $f_\tau$ 在整个交的逆像上一致。即便有这样的相容性，还须检验不在同一闭单生成子群中的两个元素的乘法。有限位的完整分解群一般不能当成闭单生成群。定理没有给出所有指定局部嵌入的逐点相等，也没有证明未取商的两个全群不等价。
 

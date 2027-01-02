@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Testing all pointed local maps together
+
+Under the stated native hypotheses, [finite joint tests](Gaussian/JointDiagrams.lean) characterize a single compatible isomorphism satisfying any family of point constraints with continuous targets and a shared compact parameter. [Recognition](Gaussian/JointRecognition.lean) preserves the limiting function itself. [Compactness](Gaussian/JointCompact.lean) of the set of compatible functions requires no separation hypothesis on the derived group.
+
+This includes every original [finite and real local map](Gaussian/JointPlaces.lean), with one conjugator per place. Both kernel conjugators and [unrestricted conjugators](Gaussian/JointRotations.lean) are covered. Under an extra separation hypothesis and assuming a global comparison exists, failure for the pointed version has a [finite witness at one place](Gaussian/JointObstruction.lean), uniform over all compatible comparisons. [Scope and the unresolved ramified case](JointDiagrams.zh.md).
+
 ## A finite tuple criterion for the full group
 
 [The mixed trace theorem](Gaussian/TraceInclusion.lean) characterizes existence of a compatible topological isomorphism by one-sided approximation of finite tuples, using the original rational labels on products of the form $xy z^{-1}$. Under the stated native hypotheses this needs no separation assumption on either derived group. [The equivalent obstruction](Gaussian/TraceGap.lean) would exclude every compatible map. No nonzero gap between the two source theories has been exhibited.
@@ -12,7 +18,7 @@ The [sparse version](Gaussian/MixedCriterion.lean) permits arbitrary finite excl
 
 ## Lifting to the original groups over every closed procyclic Galois subgroup
 
-[The lifting theorem](Gaussian/CyclicLifts.lean) produces a quotient comparison with a whole family of lifts. A single conjugation transports the family to every quotient comparison passing the rational tests. No kernel separation is required. Its lifts to the full inverse images of all closed procyclic Galois subgroups agree on the identity component and preserve the specified Weil projection. They preserve all labels over every eligible field, including labels for which no descent hypothesis is imposed. [Proof and limitations](CyclicLifts.zh.md).
+[The lifting theorem](Gaussian/CyclicLifts.lean) produces a quotient comparison with a whole family of lifts. [A single conjugation](Gaussian/CyclicUniversality.lean) transports the family to every quotient comparison passing the rational tests. No kernel separation is required. Its lifts to the full inverse images of all closed procyclic Galois subgroups agree on the identity component and preserve the specified Weil projection. They preserve all labels over every eligible field, including labels for which no descent hypothesis is imposed. [Proof and limitations](CyclicLifts.zh.md).
 
 [The space of quotient comparisons](Gaussian/QuotientCompact.lean) is a compact orbit under the original target Weil kernel. [Closed diagrams](Gaussian/QuotientDiagrams.lean) can be imposed simultaneously exactly when each finite subfamily can be imposed jointly. This compactness statement concerns maps of the quotients. Compatibility of the lifts on larger intersections, multiplication across distinct procyclic subgroups and prescribed local maps require additional arguments.
 

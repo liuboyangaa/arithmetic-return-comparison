@@ -767,6 +767,22 @@ import Gaussian.MixedRational
 import Gaussian.MixedCriterion
 import Gaussian.TraceInclusion
 import Gaussian.TraceGap
+import Gaussian.CyclicUniversality
+import Gaussian.JointErrors
+import Gaussian.JointTests
+import Gaussian.JointLimit
+import Gaussian.JointRecover
+import Gaussian.JointRecognises
+import Gaussian.JointProjection
+import Gaussian.JointLift
+import Gaussian.JointRecognition
+import Gaussian.JointDiagrams
+import Gaussian.JointCompact
+import Gaussian.JointArguments
+import Gaussian.JointPlaces
+import Gaussian.JointRotations
+import Gaussian.JointOnePlace
+import Gaussian.JointObstruction
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -3028,3 +3044,33 @@ import Gaussian.TraceGap
 #print axioms ReturnComparison.Gaussian.WeilDescent.Native.trace_failure
 #print axioms ReturnComparison.Gaussian.WeilDescent.Native.obstruction_iff
 #print axioms ReturnComparison.Gaussian.WeilDescent.Native.gap_symmetry
+#print axioms ReturnComparison.Gaussian.Reduction.conjugate_family
+#print axioms ReturnComparison.Gaussian.Reduction.lift_each
+#print axioms ReturnComparison.Gaussian.JointDiagrams.closed_errors
+#print axioms ReturnComparison.Gaussian.JointDiagrams.extend
+#print axioms ReturnComparison.Gaussian.JointDiagrams.err_continuous
+#print axioms ReturnComparison.Gaussian.JointDiagrams.compact_section
+#print axioms ReturnComparison.Gaussian.JointDiagrams.limit
+#print axioms ReturnComparison.Gaussian.JointDiagrams.finite
+#print axioms ReturnComparison.Gaussian.JointDiagrams.recover
+#print axioms ReturnComparison.Gaussian.MixedMoments.recognises
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.compact_exact
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.compact_over
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.clock_at
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.exact_lift
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.detects_map
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.label_continuous
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.compact_fibres
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.joint_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.simultaneous_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.compact_all
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.closed_family
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.at_first
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.sample_places
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.places_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.pinned_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.drop_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.all_places
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.at_one_place
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.place_by_place
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.single_bad_place
