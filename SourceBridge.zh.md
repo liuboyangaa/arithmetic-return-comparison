@@ -165,3 +165,11 @@ $$
 ## 从一个模型和单个数域出发
 
 [单域延拓](SingleField.zh.md) 分析任意给定数域上的同构及延拓的歧义，包含 [single_field_unique](Gaussian/SingleField.lean)、[simultaneous_iff](Gaussian/SimultaneousExtension.lean)。[单边重建](OneModel.zh.md) 从 [inherit_all](Gaussian/InheritDensity.lean) 到 [compare_prescribed](Gaussian/PrescribedCriterion.lean) 说明如何避免预设另一侧的紧特征性质、稠密性及分支条件。请分别核对两套接口的假设。
+
+## 原生群、有限位与中心时间
+
+[原生比较](NativeComparison.zh.md) 给出 [compare_finite](Gaussian/NativeIntrinsic.lean) 的精确条件、由密度得到的剩余域下降和紧性步骤。固定 Weil 商上的同构保持中心时间直线，见 [over_time](Gaussian/NativeClock.lean)。四个节选模块在本地生成，核对方法见 [验证记录](Verification.md)。
+
+## 具体凝聚范畴比较
+
+[范畴分离定理](CategorySeparation.zh.md) 直接使用 GaussianFoundations.Converse.Obj，求出分次秩和一个内在的正秩检验，排除一整类张量相容的等价。ATC 相对闭包的输入仍需在论文一侧核对。

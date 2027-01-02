@@ -98,6 +98,17 @@ else:
     for name in modules:
         check((updir / relative(name, ".olean")).is_file(), "Missing compiled module " + name)
 
+from prepare_pinned import DIGESTS, PROJECTED, compile_pinned
+
+check(lock["pinnedViews"] == DIGESTS, "Projection inputs differ from source manifest")
+compile_pinned(source, outdir / "views", ourdir, env)
+views = subprocess.run(["leanchecker", "-v", "PinnedUnits"], env=env, stdout=subprocess.PIPE,
+                       stderr=subprocess.STDOUT, encoding="utf-8", errors="replace")
+print(views.stdout, end="", flush=True)
+check(views.returncode == 0, "Projection replay failed")
+check(sorted(re.findall(r"(?m)^replaying (\S+)$", views.stdout)) == sorted(PROJECTED),
+      "Projection replay list differs from specification")
+
 audit = (root / "Gaussian/Audit.lean").read_text(encoding="utf-8-sig")
 names = re.findall(r"(?m)^import (Gaussian\.\w+)$", audit)
 targets = re.findall(r"(?m)^#print axioms (\S+)$", audit)

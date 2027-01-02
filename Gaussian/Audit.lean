@@ -551,6 +551,93 @@ import Gaussian.QuotientClock
 import Gaussian.DerivedProjection
 import Gaussian.MixedWithKernel
 import Gaussian.PrescribedCriterion
+import Gaussian.UniformLifts
+import Gaussian.UniformSheets
+import Gaussian.DetectUniform
+import Gaussian.TiedLifts
+import Gaussian.UniformSupport
+import Gaussian.UniformCorrection
+import Gaussian.RationalWeil
+import Gaussian.BottomModulus
+import Gaussian.BottomTime
+import Gaussian.TiedClock
+import Gaussian.RationalSources
+import Gaussian.SatakeUnique
+import Gaussian.UniformLabels
+import Gaussian.RealizedSupport
+import Gaussian.NativeFinite
+import Gaussian.NativeLocal
+import Gaussian.NativeRecords
+import Gaussian.NativeRoots
+import Gaussian.NativeSpectrum
+import Gaussian.NativeMatching
+import Gaussian.NativeDeterminant
+import Gaussian.NativeTables
+import Gaussian.NativePowers
+import Gaussian.NativeIsogeny
+import Gaussian.NativeRead
+import Gaussian.NativeDetection
+import Gaussian.NativeCorrection
+import Gaussian.NativeLabels
+import Gaussian.NativeShape
+import Gaussian.NativeDensity
+import Gaussian.NativeTate
+import Gaussian.NativeExact
+import Gaussian.NativeComparison
+import Gaussian.NativeSingle
+import Gaussian.AbsoluteDensity
+import Gaussian.Avoidance
+import Gaussian.ResidueField
+import Gaussian.IntegralDescent
+import Gaussian.RationalDescent
+import Gaussian.NativeIntrinsic
+import Gaussian.NativeAuxiliary
+import Gaussian.NativeKernel
+import Gaussian.NativeCentered
+import Gaussian.NativeCompatible
+import Gaussian.NativeOrbit
+import Gaussian.NativeRational
+import Gaussian.NativeCompact
+import Gaussian.NativeDiagrams
+import Gaussian.NativeTime
+import Gaussian.NativeClock
+import Gaussian.GenericUnit
+import Gaussian.AtomlessCuts
+import Gaussian.TiltIntervals
+import Gaussian.ThreeLines
+import Gaussian.PackedLines
+import Gaussian.DiamondCuts
+import Gaussian.DistributiveCollapse
+import Gaussian.MissingUnit
+import Gaussian.CoherentUnit
+import Gaussian.CoherentBlock
+import Gaussian.BlockOrder
+import Gaussian.BlockEvaluation
+import Gaussian.BlockDiamond
+import Gaussian.PairSum
+import Gaussian.ComplementRetracts
+import Gaussian.CommutingImage
+import Gaussian.UnitEndomorphisms
+import Gaussian.TensorCancellation
+import Gaussian.BlockObstruction
+import Gaussian.GradeSeparation
+import Gaussian.TensorTowers
+import Gaussian.RelativeClosure
+import Gaussian.FiniteGrading
+import Gaussian.BlockMeasure
+import Gaussian.NeutralComparison
+import Gaussian.GradeRank
+import Gaussian.GradeIntegral
+import Gaussian.SmallRank
+import Gaussian.GradeProduct
+import Gaussian.RankThreshold
+import Gaussian.IdealTest
+import Gaussian.DoubleBound
+import Gaussian.PlaceLine
+import Gaussian.NeutralLowerBound
+import Gaussian.NoCoherentEmbedding
+import Gaussian.CoherentSeparation
+import Gaussian.WorldSeparation
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -2278,3 +2365,214 @@ import Gaussian.PrescribedCriterion
 #print axioms ReturnComparison.Gaussian.WeilDescent.mixed_with_kernel
 #print axioms ReturnComparison.Gaussian.WeilDescent.from_original
 #print axioms ReturnComparison.Gaussian.WeilDescent.compare_prescribed
+#print axioms ReturnComparison.Gaussian.Parameters.move_uniform
+#print axioms ReturnComparison.Gaussian.Parameters.sheets_uniform
+#print axioms ReturnComparison.Gaussian.Parameters.uniform_returns
+#print axioms ReturnComparison.Gaussian.Parameters.uniform_transfer
+#print axioms ReturnComparison.Gaussian.Parameters.detect_uniform
+#print axioms ReturnComparison.Gaussian.WeilDescent.tied_lift
+#print axioms ReturnComparison.Gaussian.WeilDescent.unramified_read
+#print axioms ReturnComparison.Gaussian.WeilDescent.tied_lifts
+#print axioms ReturnComparison.Gaussian.WeilDescent.linked_lifts
+#print axioms ReturnComparison.Gaussian.WeilDescent.uniform_rank
+#print axioms ReturnComparison.Gaussian.WeilDescent.full_agrees
+#print axioms ReturnComparison.Gaussian.WeilDescent.correct_uniform
+#print axioms ReturnComparison.Gaussian.WeilDescent.rational_over_weil
+#print axioms ReturnComparison.Gaussian.WeilDescent.bottom_place
+#print axioms ReturnComparison.Gaussian.WeilDescent.bottom_negative
+#print axioms ReturnComparison.Gaussian.WeilDescent.loc_inv_law
+#print axioms ReturnComparison.Gaussian.WeilDescent.bottom_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.compact_modulus
+#print axioms ReturnComparison.Gaussian.WeilDescent.tied_clock
+#print axioms ReturnComparison.Gaussian.WeilDescent.from_ties
+#print axioms ReturnComparison.Gaussian.WeilDescent.from_quotients
+#print axioms ReturnComparison.Gaussian.WeilDescent.parameter_ext
+#print axioms ReturnComparison.Gaussian.WeilDescent.sat_unique
+#print axioms ReturnComparison.Gaussian.WeilDescent.isobaric_unique
+#print axioms ReturnComparison.Gaussian.WeilDescent.uniform_attached
+#print axioms ReturnComparison.Gaussian.WeilDescent.attached_trace
+#print axioms ReturnComparison.Gaussian.WeilDescent.carry_label
+#print axioms ReturnComparison.Gaussian.WeilDescent.reflect_label
+#print axioms ReturnComparison.Gaussian.WeilDescent.support_necessary
+#print axioms ReturnComparison.Gaussian.WeilDescent.support_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.of_laws
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.of_model
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.mem_native
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.same_group
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.conjugate_native
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_inverse_degree
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.positive_value
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_translate
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_place
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_at_inverse
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_records
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.records_native
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.char_inv
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_value
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.unramified
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_uniform
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_spherical
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.rational_place_surj
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_injective
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_complete
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_range
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_matching
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.complete_det
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.complete_center
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.complete_atom
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.complete_tables
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_tables
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_at
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_table
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_gives
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_galois
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_isogeny
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_collapse
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_rational
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_separation
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_bridge
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_transfer
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_detect
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.adjust_tests
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_agrees
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.test_correct
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_labels
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.shape_over
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.frob_inverse
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.shape_dense
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.tate_retract
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.tate_separates
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_preserves
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_exact
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.compare_models
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.compare_all_fields
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.classes_at
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.single_native
+#print axioms ReturnComparison.Gaussian.WeilDescent.Arithmetic.dense_lifts
+#print axioms ReturnComparison.Gaussian.WeilDescent.Arithmetic.original_dense
+#print axioms ReturnComparison.Gaussian.WeilDescent.Arithmetic.avoid
+#print axioms ReturnComparison.Gaussian.WeilDescent.Arithmetic.residue_fixed
+#print axioms ReturnComparison.Gaussian.WeilDescent.Arithmetic.residue_field
+#print axioms ReturnComparison.Gaussian.WeilDescent.Arithmetic.integral_power
+#print axioms ReturnComparison.Gaussian.WeilDescent.Arithmetic.power_of_density
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.shape_weil
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.compare_finite
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.native_exchange
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.auxiliary_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.auxiliary_product
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.realizes_centered
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.centered_inner
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.auxiliary_comparison
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.inner_character
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.inner_compatible
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.correct_orbit
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.extend_centered
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.rational_orbit
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.rational_iff
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.compact_compatible
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.closed_tests
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.diagrams
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.literal
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.no_central_line
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.preserve_line
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.original_weight
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.over_time
+#print axioms ReturnComparison.Gaussian.WeilDescent.Native.splitting_unique
+#print axioms ReturnComparison.Gaussian.GenericUnit.orthogonal
+#print axioms ReturnComparison.Gaussian.GenericUnit.simple
+#print axioms ReturnComparison.Gaussian.Cuts.scale
+#print axioms ReturnComparison.Gaussian.Cuts.interpolate
+#print axioms ReturnComparison.Gaussian.Cuts.between
+#print axioms ReturnComparison.Gaussian.Cuts.degree
+#print axioms ReturnComparison.Gaussian.Cuts.all_tilts
+#print axioms ReturnComparison.Gaussian.Cuts.diagonal_rank
+#print axioms ReturnComparison.Gaussian.Cuts.axes
+#print axioms ReturnComparison.Gaussian.Cuts.diag_eq
+#print axioms ReturnComparison.Gaussian.Cuts.first_diag
+#print axioms ReturnComparison.Gaussian.Cuts.second_diag
+#print axioms ReturnComparison.Gaussian.Cuts.line_class
+#print axioms ReturnComparison.Gaussian.Cuts.packed_class
+#print axioms ReturnComparison.Gaussian.Cuts.packed
+#print axioms ReturnComparison.Gaussian.Cuts.complement
+#print axioms ReturnComparison.Gaussian.Cuts.diamond
+#print axioms ReturnComparison.Gaussian.Cuts.image_diamond
+#print axioms ReturnComparison.Gaussian.Cuts.collapse
+#print axioms ReturnComparison.Gaussian.Cuts.no_simple
+#print axioms ReturnComparison.Gaussian.Cuts.excludes_simple
+#print axioms ReturnComparison.Gaussian.Cuts.misses_unit
+#print axioms ReturnComparison.Gaussian.Coherent.bit
+#print axioms ReturnComparison.Gaussian.Coherent.unit_rank
+#print axioms ReturnComparison.Gaussian.Coherent.tensor_rank
+#print axioms ReturnComparison.Gaussian.Coherent.values
+#print axioms ReturnComparison.Gaussian.Coherent.realizes
+#print axioms ReturnComparison.Gaussian.Coherent.actual
+#print axioms ReturnComparison.Gaussian.Coherent.block_le
+#print axioms ReturnComparison.Gaussian.Coherent.evaluate_le
+#print axioms ReturnComparison.Gaussian.Coherent.supported
+#print axioms ReturnComparison.Gaussian.Coherent.eval_inj
+#print axioms ReturnComparison.Gaussian.Coherent.eval_sup
+#print axioms ReturnComparison.Gaussian.Coherent.eval_inf
+#print axioms ReturnComparison.Gaussian.Coherent.eval_top
+#print axioms ReturnComparison.Gaussian.Coherent.eval_bot
+#print axioms ReturnComparison.Gaussian.Coherent.profile
+#print axioms ReturnComparison.Gaussian.Coherent.pair
+#print axioms ReturnComparison.Gaussian.Coherent.block_diamond
+#print axioms ReturnComparison.Gaussian.Direct.joint
+#print axioms ReturnComparison.Gaussian.Direct.iso
+#print axioms ReturnComparison.Gaussian.Direct.retract
+#print axioms ReturnComparison.Gaussian.Direct.sum_one
+#print axioms ReturnComparison.Gaussian.Direct.mapped_joint
+#print axioms ReturnComparison.Gaussian.Direct.kill
+#print axioms ReturnComparison.Gaussian.Direct.collapse
+#print axioms ReturnComparison.Gaussian.Direct.unit_comm
+#print axioms ReturnComparison.Gaussian.Direct.comm_of_iso
+#print axioms ReturnComparison.Gaussian.Direct.excludes_unit
+#print axioms ReturnComparison.Gaussian.Direct.cancel_tensor
+#print axioms ReturnComparison.Gaussian.Direct.comm_of_inverse
+#print axioms ReturnComparison.Gaussian.Coherent.commutative_image
+#print axioms ReturnComparison.Gaussian.Coherent.not_unit
+#print axioms ReturnComparison.Gaussian.Coherent.not_invertible
+#print axioms ReturnComparison.Gaussian.Coherent.block_shift
+#print axioms ReturnComparison.Gaussian.Coherent.separated_hom
+#print axioms ReturnComparison.Gaussian.Factor.transport
+#print axioms ReturnComparison.Gaussian.Factor.divisible
+#print axioms ReturnComparison.Gaussian.Coherent.above_tensor
+#print axioms ReturnComparison.Gaussian.Coherent.high_presentation
+#print axioms ReturnComparison.Gaussian.Coherent.finite_grading
+#print axioms ReturnComparison.Gaussian.Coherent.block_finite
+#print axioms ReturnComparison.Gaussian.Coherent.block_measure
+#print axioms ReturnComparison.Gaussian.Coherent.no_neutral_lift
+#print axioms ReturnComparison.Gaussian.Coherent.no_neutral_cover
+#print axioms ReturnComparison.Gaussian.Profile.monotone
+#print axioms ReturnComparison.Gaussian.Profile.nonneg
+#print axioms ReturnComparison.Gaussian.Profile.fiber_exact
+#print axioms ReturnComparison.Gaussian.Profile.split
+#print axioms ReturnComparison.Gaussian.Profile.exact_arrow
+#print axioms ReturnComparison.Gaussian.Profile.invariant
+#print axioms ReturnComparison.Gaussian.Profile.discrete
+#print axioms ReturnComparison.Gaussian.Profile.constant_integer
+#print axioms ReturnComparison.Gaussian.Profile.mass_le_rank
+#print axioms ReturnComparison.Gaussian.Profile.small
+#print axioms ReturnComparison.Gaussian.Profile.rank_vanish
+#print axioms ReturnComparison.Gaussian.Profile.split_full
+#print axioms ReturnComparison.Gaussian.Profile.tensor_zero
+#print axioms ReturnComparison.Gaussian.Profile.tensor_lower
+#print axioms ReturnComparison.Gaussian.Profile.split_card
+#print axioms ReturnComparison.Gaussian.Profile.shift
+#print axioms ReturnComparison.Gaussian.Profile.disappears
+#print axioms ReturnComparison.Gaussian.Profile.threshold
+#print axioms ReturnComparison.Gaussian.Profile.ideal
+#print axioms ReturnComparison.Gaussian.Profile.mono_strict
+#print axioms ReturnComparison.Gaussian.Profile.test
+#print axioms ReturnComparison.Gaussian.Profile.mono_bound
+#print axioms ReturnComparison.Gaussian.Profile.double_bound
+#print axioms ReturnComparison.Gaussian.Factor.proper
+#print axioms ReturnComparison.Gaussian.Factor.nonzero_line
+#print axioms ReturnComparison.Gaussian.Profile.positive_image
+#print axioms ReturnComparison.Gaussian.Profile.neutral_bound
+#print axioms ReturnComparison.Gaussian.Profile.upper_bound
+#print axioms ReturnComparison.Gaussian.Profile.no_embedding
+#print axioms ReturnComparison.Gaussian.Profile.no_equivalence
+#print axioms ReturnComparison.Gaussian.Profile.no_reverse
+#print axioms ReturnComparison.Gaussian.Profile.separation
+#print axioms ReturnComparison.Gaussian.Profile.separation_reverse

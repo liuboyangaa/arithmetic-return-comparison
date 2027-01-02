@@ -4,6 +4,14 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## A separation theorem for the two auxiliary categories
+
+There is **no equivalence in either direction matching binary tensor products even up to independently chosen object isomorphisms** between the concrete gln finite-shape coherent category and a category satisfying the stated consequences of relative closure with a positive finite place. No rank, degree, marking or comparison map is fixed. [WorldSeparation](Gaussian/WorldSeparation.lean) specializes to the original Gaussian types. [Proof and scope](CategorySeparation.zh.md) give the paper-to-hypothesis argument for the ATC side. This comparison concerns the specified auxiliary categories, leaving open what descends to the underlying geometry and what happens for other realizations of the same code.
+
+## Fixed Weil quotient and native labels
+
+[Native comparison](NativeComparison.zh.md) uses the original gln group and label types. With the rational finite-place laws, shape, rational foundations, a common prescribed Weil quotient and a separation condition on one derived group, one comparison matches all field labels for which the stated finite-place inputs hold. The arithmetic power criterion is derived inside Lean. [Closed diagrams](Gaussian/NativeDiagrams.lean) explain the extra compatibility needed across levels. Applying the result to the tensor-curve paper still requires a translation of its data.
+
 ## Single-field extension and one-sided reconstruction
 
 [Single-field rigidity](SingleField.zh.md) treats a **specified** map of open subgroups over a fixed Weil group. It classifies its global extensions by a centralizer quotient. An arbitrary family has one simultaneous extension exactly when every finite subfamily has one. Directedness here is by inclusion of subgroups, which reverses the usual field direction.
