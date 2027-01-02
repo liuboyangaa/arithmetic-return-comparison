@@ -783,6 +783,38 @@ import Gaussian.JointPlaces
 import Gaussian.JointRotations
 import Gaussian.JointOnePlace
 import Gaussian.JointObstruction
+import Gaussian.ScalarSylvester
+import Gaussian.ScalarFactors
+import Gaussian.ScalarBound
+import Gaussian.ScalarIterate
+import Gaussian.ScalarSpectra
+import Gaussian.ScalarSequences
+import Gaussian.ScalarSizes
+import Gaussian.ScalarHom
+import Gaussian.IntegralPacket
+import Gaussian.IntegerSamples
+import Gaussian.IntegralSpectrum
+import Gaussian.IntegerCriterion
+import Gaussian.IntegerTrials
+import Gaussian.IntegerReference
+import Gaussian.IntegerModels
+import Gaussian.CornerMatrices
+import Gaussian.CornerDiagonal
+import Gaussian.SampleWindow
+import Gaussian.SampleSizes
+import Gaussian.SampleRanks
+import Gaussian.SampleRule
+import Gaussian.WindowParity
+import Gaussian.ParityActions
+import Gaussian.MovingOverlap
+import Gaussian.MarkedSizes
+import Gaussian.ConjugateMatrices
+import Gaussian.TransportRule
+import Gaussian.RelativeTests
+import Gaussian.DescendingReadings
+import Gaussian.IntegerEquivalence
+import Gaussian.TiedEquivalence
+import Gaussian.IntegerWitnesses
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -3074,3 +3106,87 @@ import Gaussian.JointObstruction
 #print axioms ReturnComparison.Gaussian.WeilDescent.Native.at_one_place
 #print axioms ReturnComparison.Gaussian.WeilDescent.Native.place_by_place
 #print axioms ReturnComparison.Gaussian.WeilDescent.Native.single_bad_place
+#print axioms ReturnComparison.Gaussian.Sylvester.pow_right
+#print axioms ReturnComparison.Gaussian.Sylvester.transfer
+#print axioms ReturnComparison.Gaussian.Sylvester.extract
+#print axioms ReturnComparison.Gaussian.Sylvester.root_acts
+#print axioms ReturnComparison.Gaussian.ScalarActions.meet_nonneg
+#print axioms ReturnComparison.Gaussian.ScalarActions.sandwich
+#print axioms ReturnComparison.Gaussian.ScalarActions.iterate_bound
+#print axioms ReturnComparison.Gaussian.ScalarActions.meet_shift
+#print axioms ReturnComparison.Gaussian.ScalarActions.unbounded_shift
+#print axioms ReturnComparison.Gaussian.ScalarActions.no_distortion
+#print axioms ReturnComparison.Gaussian.ScalarActions.sum_control
+#print axioms ReturnComparison.Gaussian.ScalarActions.Moderate.add
+#print axioms ReturnComparison.Gaussian.ScalarActions.Moderate.mul
+#print axioms ReturnComparison.Gaussian.ScalarActions.admissible
+#print axioms ReturnComparison.Gaussian.ScalarActions.diag_add
+#print axioms ReturnComparison.Gaussian.ScalarActions.diag_mul
+#print axioms ReturnComparison.Gaussian.ScalarActions.support_iff
+#print axioms ReturnComparison.Gaussian.ScalarActions.fixed
+#print axioms ReturnComparison.Gaussian.ScalarActions.integer_coeff
+#print axioms ReturnComparison.Gaussian.ScalarActions.packet_exists
+#print axioms ReturnComparison.Gaussian.ScalarActions.root_intertwines
+#print axioms ReturnComparison.Gaussian.ScalarActions.integral_comparison
+#print axioms ReturnComparison.Gaussian.ScalarActions.clear_denominator
+#print axioms ReturnComparison.Gaussian.ScalarActions.tests_for
+#print axioms ReturnComparison.Gaussian.ScalarActions.align
+#print axioms ReturnComparison.Gaussian.ScalarActions.match_tied
+#print axioms ReturnComparison.Gaussian.ScalarActions.exact_transfer
+#print axioms ReturnComparison.Gaussian.ScalarActions.barrier
+#print axioms ReturnComparison.Gaussian.ScalarActions.from_trials
+#print axioms ReturnComparison.Gaussian.ScalarActions.same_primes
+#print axioms ReturnComparison.Gaussian.ScalarActions.from_reference
+#print axioms ReturnComparison.Gaussian.ScalarActions.integer_reference
+#print axioms ReturnComparison.Gaussian.ScalarActions.one_nonzero
+#print axioms ReturnComparison.Gaussian.ScalarActions.shared_of_agreement
+#print axioms ReturnComparison.Gaussian.ScalarActions.overlap_of_agreement
+#print axioms ReturnComparison.Gaussian.ScalarActions.absolute_test
+#print axioms ReturnComparison.Gaussian.Corner.inc_val
+#print axioms ReturnComparison.Gaussian.Corner.either_entry
+#print axioms ReturnComparison.Gaussian.Corner.pad_add
+#print axioms ReturnComparison.Gaussian.Corner.pad_mul
+#print axioms ReturnComparison.Gaussian.Corner.full
+#print axioms ReturnComparison.Gaussian.Corner.pad_projector
+#print axioms ReturnComparison.Gaussian.Corner.pad_scalar
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.sample_mul
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.sample_add
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.scale
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.size
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.adm
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.sample_projector
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.top_filter
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.rank
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.full_rank
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.sample_one
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.op_diag
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.even_mod
+#print axioms ReturnComparison.Gaussian.ScalarActions.Window.odd_mod
+#print axioms ReturnComparison.Gaussian.ScalarActions.bit_sizes
+#print axioms ReturnComparison.Gaussian.ScalarActions.on_even
+#print axioms ReturnComparison.Gaussian.ScalarActions.off_odd
+#print axioms ReturnComparison.Gaussian.ScalarActions.parity_blocks
+#print axioms ReturnComparison.Gaussian.ScalarActions.parity_extension
+#print axioms ReturnComparison.Gaussian.ScalarActions.presentation_gap
+#print axioms ReturnComparison.Gaussian.ScalarActions.marked_sizes
+#print axioms ReturnComparison.Gaussian.ScalarActions.pull_size
+#print axioms ReturnComparison.Gaussian.ScalarActions.pull_admissible
+#print axioms ReturnComparison.Gaussian.ScalarActions.pull_rational
+#print axioms ReturnComparison.Gaussian.ScalarActions.transport_fixes
+#print axioms ReturnComparison.Gaussian.ScalarActions.cost_up
+#print axioms ReturnComparison.Gaussian.ScalarActions.global_cost
+#print axioms ReturnComparison.Gaussian.ScalarActions.ZeroCost.weight
+#print axioms ReturnComparison.Gaussian.ScalarActions.ZeroCost.selects
+#print axioms ReturnComparison.Gaussian.ScalarActions.ZeroCost.readings
+#print axioms ReturnComparison.Gaussian.ScalarActions.testable_of_overlap
+#print axioms ReturnComparison.Gaussian.ScalarActions.integer_rational
+#print axioms ReturnComparison.Gaussian.ScalarActions.FixedRational.overlap
+#print axioms ReturnComparison.Gaussian.ScalarActions.extend_rational
+#print axioms ReturnComparison.Gaussian.ScalarActions.integer_iff
+#print axioms ReturnComparison.Gaussian.ScalarActions.fixed_iff
+#print axioms ReturnComparison.Gaussian.ScalarActions.tied_integer
+#print axioms ReturnComparison.Gaussian.ScalarActions.same_operation
+#print axioms ReturnComparison.Gaussian.ScalarActions.exact_iff
+#print axioms ReturnComparison.Gaussian.ScalarActions.finite_obstruction
+#print axioms ReturnComparison.Gaussian.ScalarActions.wrong_marking
+#print axioms ReturnComparison.Gaussian.ScalarActions.fixed_failure

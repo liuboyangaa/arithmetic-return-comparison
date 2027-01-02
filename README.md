@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Integer scalar tests recover the marking
+
+The [moving test](Gaussian/RelativeTests.lean) allows fresh extensions, matrix rules and a nonzero divisor-bounded intertwiner for every finite family of admissible integer diagonal sequences. Given a rule on the first marking and the stated ambient hypotheses, this is [equivalent](Gaussian/IntegerEquivalence.lean) to one Galois alignment of all weighted readings, including infinity. It constructs a matrix rule on the second marking preserving the entire rational matrix action.
+
+Under a common Tied projection and an exact reference, the [exact price](Gaussian/TiedEquivalence.lean) is first-return stability with the rational weights at every finite prime and agreement at infinity. [Fixed rules](Gaussian/MovingOverlap.lean) can fail even on the same marking by a parity change of sample dimensions. [Proof and limits](IntegerTests.zh.md). The tests have not been deduced for arbitrary independent Base structures.
+
 ## Testing all pointed local maps together
 
 Under the stated native hypotheses, [finite joint tests](Gaussian/JointDiagrams.lean) characterize a single compatible isomorphism satisfying any family of point constraints with continuous targets and a shared compact parameter. [Recognition](Gaussian/JointRecognition.lean) preserves the limiting function itself. [Compactness](Gaussian/JointCompact.lean) of the set of compatible functions requires no separation hypothesis on the derived group.
