@@ -670,6 +670,45 @@ import Gaussian.NeutralAction
 import Gaussian.StrictObstruction
 import Gaussian.TorsionPresentation
 import Gaussian.WithoutPlaces
+import Gaussian.ProjectData
+import Gaussian.ProjectTests
+import Gaussian.ProjectClock
+import Gaussian.ProjectFrobenius
+import Gaussian.ProjectWeil
+import Gaussian.ProjectWeilSupport
+import Gaussian.ProjectComparison
+import Gaussian.ProjectCharacters
+import Gaussian.NativeFlat
+import Gaussian.ProjectRead
+import Gaussian.ProjectWeights
+import Gaussian.ProjectTransfer
+import Gaussian.ProjectSides
+import Gaussian.ReducedWeil
+import Gaussian.ProjectKernel
+import Gaussian.ReducedLabels
+import Gaussian.ReducedCriterion
+import Gaussian.KernelIntersection
+import Gaussian.IntrinsicDefect
+import Gaussian.OpenQuotient
+import Gaussian.KernelMaps
+import Gaussian.SeparatedQuotient
+import Gaussian.MaximalQuotient
+import Gaussian.UniversalLabels
+import Gaussian.UniversalCatalogue
+import Gaussian.UniversalComparison
+import Gaussian.CancelDivision
+import Gaussian.ManyCopies
+import Gaussian.CopyCapacity
+import Gaussian.InvertibleDivision
+import Gaussian.SpreadCopies
+import Gaussian.Amplification
+import Gaussian.CalibrateUnits
+import Gaussian.ReflectTwists
+import Gaussian.InverseTwists
+import Gaussian.UnitKernel
+import Gaussian.UnitDivision
+import Gaussian.GenericDivision
+import Gaussian.ReverseTwistObstruction
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -2705,3 +2744,110 @@ import Gaussian.WithoutPlaces
 #print axioms ReturnComparison.Gaussian.Profile.absolute_reverse
 #print axioms ReturnComparison.Gaussian.Profile.common_action
 #print axioms ReturnComparison.Gaussian.Profile.tail_excludes
+#print axioms ReturnComparison.Gaussian.Reduction.Map.surj
+#print axioms ReturnComparison.Gaussian.Reduction.Map.gal
+#print axioms ReturnComparison.Gaussian.Reduction.Map.below
+#print axioms ReturnComparison.Gaussian.Reduction.Map.local_map
+#print axioms ReturnComparison.Gaussian.Reduction.Map.subgroup
+#print axioms ReturnComparison.Gaussian.Reduction.Map.weil
+#print axioms ReturnComparison.Gaussian.Reduction.Map.pull
+#print axioms ReturnComparison.Gaussian.Reduction.Map.spherical
+#print axioms ReturnComparison.Gaussian.Reduction.Map.complete
+#print axioms ReturnComparison.Gaussian.Reduction.surj
+#print axioms ReturnComparison.Gaussian.Reduction.time
+#print axioms ReturnComparison.Gaussian.Reduction.second
+#print axioms ReturnComparison.Gaussian.Reduction.down_frob
+#print axioms ReturnComparison.Gaussian.Reduction.down_eq
+#print axioms ReturnComparison.Gaussian.Reduction.factor_value
+#print axioms ReturnComparison.Gaussian.Reduction.factor_onto
+#print axioms ReturnComparison.Gaussian.Reduction.factor_gal
+#print axioms ReturnComparison.Gaussian.Reduction.factor_support
+#print axioms ReturnComparison.Gaussian.Reduction.proj_gal
+#print axioms ReturnComparison.Gaussian.Reduction.comparison
+#print axioms ReturnComparison.Gaussian.Reduction.char_iff
+#print axioms ReturnComparison.Gaussian.Reduction.Map.onto_field
+#print axioms ReturnComparison.Gaussian.Reduction.Map.open_field
+#print axioms ReturnComparison.Gaussian.Reduction.kills
+#print axioms ReturnComparison.Gaussian.Reduction.invisible
+#print axioms ReturnComparison.Gaussian.Reduction.isogenous
+#print axioms ReturnComparison.Gaussian.Reduction.Map.project_reads
+#print axioms ReturnComparison.Gaussian.Reduction.Map.across
+#print axioms ReturnComparison.Gaussian.Reduction.Map.cross_gal
+#print axioms ReturnComparison.Gaussian.Reduction.Map.cross_field
+#print axioms ReturnComparison.Gaussian.Reduction.Map.cross_char
+#print axioms ReturnComparison.Gaussian.Reduction.Map.branch_weight
+#print axioms ReturnComparison.Gaussian.Reduction.Map.cross_total
+#print axioms ReturnComparison.Gaussian.Reduction.Map.transferred
+#print axioms ReturnComparison.Gaussian.Reduction.Map.one_side
+#print axioms ReturnComparison.Gaussian.Reduction.Map.right
+#print axioms ReturnComparison.Gaussian.Reduction.Map.flip
+#print axioms ReturnComparison.Gaussian.Reduction.Map.back
+#print axioms ReturnComparison.Gaussian.Reduction.Map.compare_one
+#print axioms ReturnComparison.Gaussian.Reduction.over_weil
+#print axioms ReturnComparison.Gaussian.Reduction.project_open
+#print axioms ReturnComparison.Gaussian.Reduction.null
+#print axioms ReturnComparison.Gaussian.Reduction.forced
+#print axioms ReturnComparison.Gaussian.Reduction.on_right
+#print axioms ReturnComparison.Gaussian.Reduction.agreement_iff
+#print axioms ReturnComparison.Gaussian.CentralKernel.iff_invisible
+#print axioms ReturnComparison.Gaussian.CentralKernel.carry
+#print axioms ReturnComparison.Gaussian.Reduction.defect_eq
+#print axioms ReturnComparison.Gaussian.Reduction.defect_le
+#print axioms ReturnComparison.Gaussian.Reduction.flat_normal
+#print axioms ReturnComparison.Gaussian.Reduction.defect_normal
+#print axioms ReturnComparison.Gaussian.Reduction.by_kernel
+#print axioms ReturnComparison.Gaussian.Reduction.invisible_closed
+#print axioms ReturnComparison.Gaussian.Reduction.defect_closed
+#print axioms ReturnComparison.Gaussian.Reduction.onKernel_onto
+#print axioms ReturnComparison.Gaussian.Reduction.onKernel_open
+#print axioms ReturnComparison.Gaussian.Reduction.blind_map
+#print axioms ReturnComparison.Gaussian.Reduction.natural
+#print axioms ReturnComparison.Gaussian.Reduction.minimal
+#print axioms ReturnComparison.Gaussian.Reduction.via
+#print axioms ReturnComparison.Gaussian.Reduction.separated
+#print axioms ReturnComparison.Gaussian.Reduction.projects
+#print axioms ReturnComparison.Gaussian.Reduction.projects_open
+#print axioms ReturnComparison.Gaussian.Reduction.projects_kernel
+#print axioms ReturnComparison.Gaussian.Reduction.embodies
+#print axioms ReturnComparison.Gaussian.Reduction.universal
+#print axioms ReturnComparison.Gaussian.Reduction.descends_iff
+#print axioms ReturnComparison.Gaussian.Reduction.present
+#print axioms ReturnComparison.Gaussian.Reduction.detects_both
+#print axioms ReturnComparison.Gaussian.Reduction.labels
+#print axioms ReturnComparison.Gaussian.Reduction.compare
+#print axioms ReturnComparison.Gaussian.Rigid.cut
+#print axioms ReturnComparison.Gaussian.Rigid.through
+#print axioms ReturnComparison.Gaussian.Rigid.count
+#print axioms ReturnComparison.Gaussian.Rigid.combine
+#print axioms ReturnComparison.Gaussian.Rigid.other
+#print axioms ReturnComparison.Gaussian.Rigid.through_many
+#print axioms ReturnComparison.Gaussian.Rigid.cancel_copies
+#print axioms ReturnComparison.Gaussian.Rigid.capacity
+#print axioms ReturnComparison.Gaussian.Rigid.enough
+#print axioms ReturnComparison.Gaussian.Rigid.compare_sizes
+#print axioms ReturnComparison.Gaussian.Rigid.base
+#print axioms ReturnComparison.Gaussian.Rigid.UnitObj.mul
+#print axioms ReturnComparison.Gaussian.Rigid.UnitObj.congr
+#print axioms ReturnComparison.Gaussian.Rigid.Division.congr
+#print axioms ReturnComparison.Gaussian.Rigid.Division.transport
+#print axioms ReturnComparison.Gaussian.Rigid.UnitObj.division
+#print axioms ReturnComparison.Gaussian.Rigid.multiply
+#print axioms ReturnComparison.Gaussian.Rigid.Scale.pos_unit
+#print axioms ReturnComparison.Gaussian.Rigid.amplify
+#print axioms ReturnComparison.Gaussian.Rigid.calibrate
+#print axioms ReturnComparison.Gaussian.Rigid.normalize
+#print axioms ReturnComparison.Gaussian.Rigid.remove_unit
+#print axioms ReturnComparison.Gaussian.Rigid.translate
+#print axioms ReturnComparison.Gaussian.Rigid.lift_unit
+#print axioms ReturnComparison.Gaussian.Rigid.reflect
+#print axioms ReturnComparison.Gaussian.Rigid.opposite
+#print axioms ReturnComparison.Gaussian.Rigid.inverse
+#print axioms ReturnComparison.Gaussian.Rigid.kernel_action
+#print axioms ReturnComparison.Gaussian.Rigid.disjoint
+#print axioms ReturnComparison.Gaussian.Rigid.division
+#print axioms ReturnComparison.Gaussian.Rigid.sums
+#print axioms ReturnComparison.Gaussian.Rigid.descend_sums
+#print axioms ReturnComparison.Gaussian.Profile.sums
+#print axioms ReturnComparison.Gaussian.Profile.generic_sums
+#print axioms ReturnComparison.Gaussian.Profile.reverse_twists
+#print axioms ReturnComparison.Gaussian.Profile.reverse_generic_twists

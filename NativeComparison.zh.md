@@ -36,3 +36,7 @@
 [prepare_pinned.py](prepare_pinned.py) 从锁定的 gln 文本生成四份证明节选。脚本核对源文件的 SHA-256，发布检查再逐字节核对两个构建中的生成结果，移除会连带引入 EveryPlace.Assembly 的路径，把相应的幂判据改为显式参数。该参数由本项目的下降证明提供。生成模块参与严格编译、普通重放以及全导入图重放。原始上游文件未被覆盖。重现步骤见 [Verification](Verification.md)。
 
 要用于原始的两套理论，还要把 [X 篇的构造](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex#L742-L766) 逐项送到这里的原生类型，验证标签、局部映射、两个指定 Weil 商及分离条件。特征函数相合与逐个给定的局部群嵌入相合是两个命题。[X 篇的群比较](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex#L406-L423) 和 gln [原生唯一性接口](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AutomorphicForms/GeneralLinear/NumberFields/Statements/LanglandsGroup/UniquenessStatement.lean#L105-L110) 可以用来检查接口差异。以上结果没有提供把两篇原文自动识别为同一模型的构造。
+
+## 不使用第四项假设
+
+[最大分离商](Reduction.zh.md) 给出不需要分离输入的版本，结论改为指定 Weil 群上两个内蕴商的比较。并且对每个可用数域，仅一侧标签下降就足以在两侧比较同一标签。

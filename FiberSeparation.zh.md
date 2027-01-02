@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | 整个凝聚范畴 | A → G 的范畴等价，允许每个二元张量积相差任意独立的可逆因子 | 只用秩一中性丛的张量作用，无须有限位 |
 | 一般纤维 | C → Gη 保非零且在同构、二重直和和二元张量积上满足下述扭曲规则的任意对象指派 | 无位线要求，甚至不要求给态射的像 |
-| 反方向 | G → A 及 Gη → C 在对象上逐对匹配张量积的等价 | 反方向的任意独立扭曲未由本证明排除 |
+| 反方向 | G → A 及 Gη → C 在对象上逐对匹配张量积的等价 | [后续证明](ReverseTwists.zh.md) 在指定的秩和正合性输入下也排除逐对独立扭曲 |
 
 同向结论只要求扭曲对象有右逆。双向的结论允许每个乘积的同构独立选择。见 [WithoutPlaces](Gaussian/WithoutPlaces.lean)、[WorldFibers](Gaussian/WorldFibers.lean)、[TwoTowers](Gaussian/TwoTowers.lean)、[GenericInvariant](Gaussian/GenericInvariant.lean)。形式化直接量化 gln 的 G。A、C 端形式化的是下列原文接口，尚未形式化 ATC 的系统存在性证明。关于这些范畴与底层几何的区别，见 [上一章](CategorySeparation.zh.md)。
 
