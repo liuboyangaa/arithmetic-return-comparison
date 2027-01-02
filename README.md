@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## Lifting to the original groups over every closed procyclic Galois subgroup
+
+[The lifting theorem](Gaussian/CyclicLifts.lean) produces a quotient comparison with a whole family of lifts. A single conjugation transports the family to every quotient comparison passing the rational tests. No kernel separation is required. Its lifts to the full inverse images of all closed procyclic Galois subgroups agree on the identity component and preserve the specified Weil projection. They preserve all labels over every eligible field, including labels for which no descent hypothesis is imposed. [Proof and limitations](CyclicLifts.zh.md).
+
+[The space of quotient comparisons](Gaussian/QuotientCompact.lean) is a compact orbit under the original target Weil kernel. [Closed diagrams](Gaussian/QuotientDiagrams.lean) can be imposed simultaneously exactly when each finite subfamily can be imposed jointly. This compactness statement concerns maps of the quotients. Compatibility of the lifts on larger intersections, multiplication across distinct procyclic subgroups and prescribed local maps require additional arguments.
+
 ## Canonical quotient over Weil and two-sided twist obstruction
 
 [Reduction.compare](Gaussian/UniversalComparison.lean) no longer requires a separated kernel or an auxiliary model. It identifies the largest separated-kernel quotients of the specified native models over their fixed Weil group. For every eligible field a label descends on one side exactly when it descends on the other, exactly when all paired representatives read the same value. [Proof and remaining inputs](Reduction.zh.md).

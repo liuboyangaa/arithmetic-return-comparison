@@ -709,6 +709,41 @@ import Gaussian.UnitKernel
 import Gaussian.UnitDivision
 import Gaussian.GenericDivision
 import Gaussian.ReverseTwistObstruction
+import Gaussian.QuotientOver
+import Gaussian.QuotientSeparated
+import Gaussian.QuotientCentered
+import Gaussian.QuotientInner
+import Gaussian.QuotientOrbit
+import Gaussian.QuotientTests
+import Gaussian.QuotientFull
+import Gaussian.QuotientCompact
+import Gaussian.QuotientDiagrams
+import Gaussian.CyclicKernel
+import Gaussian.CyclicClosure
+import Gaussian.CyclicPieces
+import Gaussian.CyclicAdapted
+import Gaussian.CyclicIsogeny
+import Gaussian.CyclicProjection
+import Gaussian.CyclicGraph
+import Gaussian.CyclicFamily
+import Gaussian.CyclicAdjust
+import Gaussian.NativePieces
+import Gaussian.CyclicWeil
+import Gaussian.CyclicCoordinates
+import Gaussian.CyclicExtension
+import Gaussian.CyclicRepresentatives
+import Gaussian.CyclicInduction
+import Gaussian.CyclicTime
+import Gaussian.CyclicValues
+import Gaussian.CyclicCosets
+import Gaussian.CyclicWeights
+import Gaussian.CyclicSums
+import Gaussian.CyclicTotals
+import Gaussian.CyclicRelations
+import Gaussian.CyclicPullback
+import Gaussian.CyclicDetection
+import Gaussian.CyclicNative
+import Gaussian.CyclicLifts
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -2851,3 +2886,70 @@ import Gaussian.ReverseTwistObstruction
 #print axioms ReturnComparison.Gaussian.Profile.generic_sums
 #print axioms ReturnComparison.Gaussian.Profile.reverse_twists
 #print axioms ReturnComparison.Gaussian.Profile.reverse_generic_twists
+#print axioms ReturnComparison.Gaussian.Reduction.quotient_over
+#print axioms ReturnComparison.Gaussian.Reduction.quotient_below
+#print axioms ReturnComparison.Gaussian.Reduction.quotient_gal
+#print axioms ReturnComparison.Gaussian.Reduction.quotient_hilbert
+#print axioms ReturnComparison.Gaussian.Reduction.quotient_separated
+#print axioms ReturnComparison.Gaussian.Reduction.quotient_centered
+#print axioms ReturnComparison.Gaussian.Reduction.recover_class
+#print axioms ReturnComparison.Gaussian.Reduction.quotient_inner
+#print axioms ReturnComparison.Gaussian.Reduction.kernel_orbit
+#print axioms ReturnComparison.Gaussian.Reduction.one_orbit
+#print axioms ReturnComparison.Gaussian.Reduction.screen
+#print axioms ReturnComparison.Gaussian.Reduction.conjugate_full
+#print axioms ReturnComparison.Gaussian.Reduction.test_iff
+#print axioms ReturnComparison.Gaussian.Reduction.compact_full
+#print axioms ReturnComparison.Gaussian.Reduction.closed
+#print axioms ReturnComparison.Gaussian.Reduction.diagrams
+#print axioms ReturnComparison.Gaussian.CyclicLift.small
+#print axioms ReturnComparison.Gaussian.CyclicLift.closure_pair
+#print axioms ReturnComparison.Gaussian.CyclicLift.zero_fiber
+#print axioms ReturnComparison.Gaussian.CyclicLift.closure_same
+#print axioms ReturnComparison.Gaussian.CyclicLift.kernel_pair
+#print axioms ReturnComparison.Gaussian.CyclicLift.covers_right
+#print axioms ReturnComparison.Gaussian.CyclicLift.on_closed
+#print axioms ReturnComparison.Gaussian.CyclicLift.piece
+#print axioms ReturnComparison.Gaussian.CyclicLift.synchronized
+#print axioms ReturnComparison.Gaussian.CyclicLift.joint
+#print axioms ReturnComparison.Gaussian.CyclicLift.adapted
+#print axioms ReturnComparison.Gaussian.CyclicLift.joint_adapted
+#print axioms ReturnComparison.Gaussian.CyclicLift.hits
+#print axioms ReturnComparison.Gaussian.CyclicLift.both
+#print axioms ReturnComparison.Gaussian.CyclicLift.graph_on
+#print axioms ReturnComparison.Gaussian.CyclicLift.on_cyclic
+#print axioms ReturnComparison.Gaussian.CyclicLift.move_source
+#print axioms ReturnComparison.Gaussian.Reduction.native_pieces
+#print axioms ReturnComparison.Gaussian.Reduction.cyclic_weil
+#print axioms ReturnComparison.Gaussian.Reduction.at_place
+#print axioms ReturnComparison.Gaussian.Reduction.extended
+#print axioms ReturnComparison.Gaussian.Reduction.take_time
+#print axioms ReturnComparison.Gaussian.Reduction.first_family
+#print axioms ReturnComparison.Gaussian.CyclicLift.at_unit
+#print axioms ReturnComparison.Gaussian.CyclicLift.atom_induction
+#print axioms ReturnComparison.Gaussian.CyclicLift.tick_scalar
+#print axioms ReturnComparison.Gaussian.CyclicLift.time_split
+#print axioms ReturnComparison.Gaussian.CyclicLift.time_value
+#print axioms ReturnComparison.Gaussian.CyclicLift.compact_value
+#print axioms ReturnComparison.Gaussian.CyclicLift.label_value
+#print axioms ReturnComparison.Gaussian.CyclicLift.coset_iff
+#print axioms ReturnComparison.Gaussian.CyclicLift.index_pair
+#print axioms ReturnComparison.Gaussian.CyclicLift.term_conj
+#print axioms ReturnComparison.Gaussian.CyclicLift.change_out
+#print axioms ReturnComparison.Gaussian.CyclicLift.sum_at
+#print axioms ReturnComparison.Gaussian.CyclicLift.reindex
+#print axioms ReturnComparison.Gaussian.CyclicLift.sums_uniform
+#print axioms ReturnComparison.Gaussian.CyclicLift.at_link
+#print axioms ReturnComparison.Gaussian.CyclicLift.sum_link
+#print axioms ReturnComparison.Gaussian.CyclicLift.linked_onto
+#print axioms ReturnComparison.Gaussian.CyclicLift.linked_gal
+#print axioms ReturnComparison.Gaussian.CyclicLift.linked_conj
+#print axioms ReturnComparison.Gaussian.CyclicLift.linked_unique
+#print axioms ReturnComparison.Gaussian.CyclicLift.linked_continuous
+#print axioms ReturnComparison.Gaussian.CyclicLift.pulled_value
+#print axioms ReturnComparison.Gaussian.CyclicLift.match_pulled
+#print axioms ReturnComparison.Gaussian.CyclicLift.label_at
+#print axioms ReturnComparison.Gaussian.Reduction.records_extension
+#print axioms ReturnComparison.Gaussian.Reduction.all_values
+#print axioms ReturnComparison.Gaussian.Reduction.lifts
+#print axioms ReturnComparison.Gaussian.Reduction.conjugate_lift

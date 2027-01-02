@@ -51,3 +51,7 @@ $$
 ## 和两份来源的距离
 
 同源、中心核和 Weil 投影在本节中都按 gln 的 Lean 定义解释。[ATC X 的群条件](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.tex#L742-L763) 提供了相关的乘积描述。若其核在上述接口下有相应的拓扑群乘积分解，并验证因子的简单商条件，则分离性可由 [product](Gaussian/Subdirect.lean) 所在的试验理论推出。缺口仍是逐项识别该论文的模型、指定 Weil 投影、有限位标签及原生律。没有用比较定理的结论补足这些输入。
+
+## 对原群的提升
+
+[提升定理](CyclicLifts.zh.md) 给出商群上单一共轭轨道、同时满足闭条件的判据，以及原群在所有闭单生成 Galois 子群上的同构。所选提升保留全部可用标签，仍须检验它们在不同子群之间的乘法相容性。
