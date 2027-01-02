@@ -638,6 +638,38 @@ import Gaussian.NeutralLowerBound
 import Gaussian.NoCoherentEmbedding
 import Gaussian.CoherentSeparation
 import Gaussian.WorldSeparation
+import Gaussian.NeutralSubobjects
+import Gaussian.AdditiveMeasures
+import Gaussian.TwoTowers
+import Gaussian.ClosureWitness
+import Gaussian.GenericChains
+import Gaussian.LiftChains
+import Gaussian.RankSerre
+import Gaussian.SerreDescent
+import Gaussian.GradedTensor
+import Gaussian.GradedExclusion
+import Gaussian.GradedQuotient
+import Gaussian.IndependentTwists
+import Gaussian.TwistedObjects
+import Gaussian.QuotientTwists
+import Gaussian.TensorLocalization
+import Gaussian.CanonicalFiber
+import Gaussian.InvertibleAction
+import Gaussian.TwistedTowers
+import Gaussian.GenericInvariant
+import Gaussian.MovingDoubles
+import Gaussian.ActualGrading
+import Gaussian.IntrinsicLimits
+import Gaussian.ExactConvolution
+import Gaussian.CoherentTwists
+import Gaussian.SharedMeasures
+import Gaussian.CommonShift
+import Gaussian.WorldFibers
+import Gaussian.StrictWitness
+import Gaussian.NeutralAction
+import Gaussian.StrictObstruction
+import Gaussian.TorsionPresentation
+import Gaussian.WithoutPlaces
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -2576,3 +2608,100 @@ import Gaussian.WorldSeparation
 #print axioms ReturnComparison.Gaussian.Profile.no_reverse
 #print axioms ReturnComparison.Gaussian.Profile.separation
 #print axioms ReturnComparison.Gaussian.Profile.separation_reverse
+#print axioms ReturnComparison.Gaussian.Arithmetic.kernel_mono
+#print axioms ReturnComparison.Gaussian.Arithmetic.neutral_sum
+#print axioms ReturnComparison.Gaussian.Arithmetic.no_torsion
+#print axioms ReturnComparison.Gaussian.Arithmetic.plus
+#print axioms ReturnComparison.Gaussian.Arithmetic.vacuous
+#print axioms ReturnComparison.Gaussian.Arithmetic.value_iso
+#print axioms ReturnComparison.Gaussian.Arithmetic.pieces
+#print axioms ReturnComparison.Gaussian.Arithmetic.iso_unit
+#print axioms ReturnComparison.Gaussian.Arithmetic.invariant
+#print axioms ReturnComparison.Gaussian.Arithmetic.source_at_one
+#print axioms ReturnComparison.Gaussian.Arithmetic.source
+#print axioms ReturnComparison.Gaussian.Arithmetic.generic_source
+#print axioms ReturnComparison.Gaussian.Serre.epi_value
+#print axioms ReturnComparison.Gaussian.Serre.mono_value
+#print axioms ReturnComparison.Gaussian.Serre.is_serre
+#print axioms ReturnComparison.Gaussian.Serre.fraction
+#print axioms ReturnComparison.Gaussian.Serre.descend
+#print axioms ReturnComparison.Gaussian.Grading.high_zero
+#print axioms ReturnComparison.Gaussian.Grading.high_tensor
+#print axioms ReturnComparison.Gaussian.Grading.high_one
+#print axioms ReturnComparison.Gaussian.Grading.lower
+#print axioms ReturnComparison.Gaussian.Grading.iso
+#print axioms ReturnComparison.Gaussian.Grading.descend
+#print axioms ReturnComparison.Gaussian.Grading.divisor
+#print axioms ReturnComparison.Gaussian.Grading.no_diagram
+#print axioms ReturnComparison.Gaussian.Grading.no_chains
+#print axioms ReturnComparison.Gaussian.Grading.representative
+#print axioms ReturnComparison.Gaussian.Grading.no_lift
+#print axioms ReturnComparison.Gaussian.Grading.no_quotient_chains
+#print axioms ReturnComparison.Gaussian.Grading.chain
+#print axioms ReturnComparison.Gaussian.Grading.low_unit
+#print axioms ReturnComparison.Gaussian.Grading.right_weight
+#print axioms ReturnComparison.Gaussian.Grading.attach
+#print axioms ReturnComparison.Gaussian.Grading.descend_adjust
+#print axioms ReturnComparison.Gaussian.Grading.no_adjusted
+#print axioms ReturnComparison.Gaussian.Grading.twist_iso
+#print axioms ReturnComparison.Gaussian.Grading.lift_twist
+#print axioms ReturnComparison.Gaussian.Grading.no_assignment
+#print axioms ReturnComparison.Gaussian.Grading.defect
+#print axioms ReturnComparison.Gaussian.Grading.left_closed
+#print axioms ReturnComparison.Gaussian.Grading.monoidal
+#print axioms ReturnComparison.Gaussian.Serre.zero
+#print axioms ReturnComparison.Gaussian.Grading.right_mono
+#print axioms ReturnComparison.Gaussian.Grading.right_nonzero
+#print axioms ReturnComparison.Gaussian.Grading.unit_twist
+#print axioms ReturnComparison.Gaussian.Grading.untwist
+#print axioms ReturnComparison.Gaussian.Grading.twist_congr
+#print axioms ReturnComparison.Gaussian.Grading.rank_loss
+#print axioms ReturnComparison.Gaussian.Grading.no_twisted_functor
+#print axioms ReturnComparison.Gaussian.Grading.no_twisted_equivalence
+#print axioms ReturnComparison.Gaussian.Grading.canonical
+#print axioms ReturnComparison.Gaussian.Grading.canonical_twists
+#print axioms ReturnComparison.Gaussian.Grading.both
+#print axioms ReturnComparison.Gaussian.Grading.shifted_pair
+#print axioms ReturnComparison.Gaussian.Grading.no_moving
+#print axioms ReturnComparison.Gaussian.Profile.mass_additive
+#print axioms ReturnComparison.Gaussian.Profile.mass_card
+#print axioms ReturnComparison.Gaussian.Profile.zero_iff
+#print axioms ReturnComparison.Gaussian.Profile.mass_integer
+#print axioms ReturnComparison.Gaussian.Profile.no_towers
+#print axioms ReturnComparison.Gaussian.Profile.no_quotient
+#print axioms ReturnComparison.Gaussian.Profile.no_twists
+#print axioms ReturnComparison.Gaussian.Profile.no_grade
+#print axioms ReturnComparison.Gaussian.Profile.total_rank
+#print axioms ReturnComparison.Gaussian.Profile.convolution
+#print axioms ReturnComparison.Gaussian.Profile.multiply
+#print axioms ReturnComparison.Gaussian.Profile.unit_weight
+#print axioms ReturnComparison.Gaussian.Profile.invertible_weight
+#print axioms ReturnComparison.Gaussian.Profile.no_small_ideal
+#print axioms ReturnComparison.Gaussian.Profile.invertible_bundle
+#print axioms ReturnComparison.Gaussian.Profile.detects
+#print axioms ReturnComparison.Gaussian.Common.constant
+#print axioms ReturnComparison.Gaussian.Common.of_tail
+#print axioms ReturnComparison.Gaussian.Common.half
+#print axioms ReturnComparison.Gaussian.Common.towers
+#print axioms ReturnComparison.Gaussian.Profile.coherent_twists
+#print axioms ReturnComparison.Gaussian.Profile.quotient_twists
+#print axioms ReturnComparison.Gaussian.Profile.moving_generic
+#print axioms ReturnComparison.Gaussian.Profile.quotient_reverse
+#print axioms ReturnComparison.Gaussian.Profile.fails_tail
+#print axioms ReturnComparison.Gaussian.Profile.incompatible
+#print axioms ReturnComparison.Gaussian.Arithmetic.strict_map
+#print axioms ReturnComparison.Gaussian.Arithmetic.transfer
+#print axioms ReturnComparison.Gaussian.Arithmetic.intrinsic
+#print axioms ReturnComparison.Gaussian.Arithmetic.strict_numbers
+#print axioms ReturnComparison.Gaussian.Arithmetic.amplify
+#print axioms ReturnComparison.Gaussian.Arithmetic.witness
+#print axioms ReturnComparison.Gaussian.Grading.head_vanish
+#print axioms ReturnComparison.Gaussian.Grading.no_from_witness
+#print axioms ReturnComparison.Gaussian.Profile.presentation
+#print axioms ReturnComparison.Gaussian.Profile.twisted_size
+#print axioms ReturnComparison.Gaussian.Profile.detects_strict
+#print axioms ReturnComparison.Gaussian.Profile.absent
+#print axioms ReturnComparison.Gaussian.Profile.absolute
+#print axioms ReturnComparison.Gaussian.Profile.absolute_reverse
+#print axioms ReturnComparison.Gaussian.Profile.common_action
+#print axioms ReturnComparison.Gaussian.Profile.tail_excludes
