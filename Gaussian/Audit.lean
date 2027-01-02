@@ -839,6 +839,18 @@ import Gaussian.LossOfIdeal
 import Gaussian.TorsionCollapse
 import Gaussian.QuotientComparison
 import Gaussian.CommonMissingRank
+import Gaussian.CountableHull
+import Gaussian.HullUniversal
+import Gaussian.HullBundles
+import Gaussian.HullTensor
+import Gaussian.AllSubobjects
+import Gaussian.HullCuts
+import Gaussian.HullRestriction
+import Gaussian.ProperHull
+import Gaussian.HullLists
+import Gaussian.PairedRestriction
+import Gaussian.FreeBlock
+import Gaussian.TensorGeneration
 
 #print axioms ReturnComparison.Gaussian.two_infinite
 #print axioms ReturnComparison.Gaussian.finite_lt_one
@@ -3296,3 +3308,43 @@ import Gaussian.CommonMissingRank
 #print axioms ReturnComparison.Gaussian.Counted.price
 #print axioms ReturnComparison.Gaussian.Counted.common_gap
 #print axioms ReturnComparison.Gaussian.Counted.coherent_gap
+#print axioms ReturnComparison.Gaussian.Window.word
+#print axioms ReturnComparison.Gaussian.Window.entry
+#print axioms ReturnComparison.Gaussian.Window.downward
+#print axioms ReturnComparison.Gaussian.Window.sum
+#print axioms ReturnComparison.Gaussian.Window.abelian
+#print axioms ReturnComparison.Gaussian.Window.presented
+#print axioms ReturnComparison.Gaussian.Window.minimal
+#print axioms ReturnComparison.Gaussian.Window.exact_limits
+#print axioms ReturnComparison.Gaussian.Window.exact_colimits
+#print axioms ReturnComparison.Gaussian.Window.subbundle
+#print axioms ReturnComparison.Gaussian.Window.from_torsion
+#print axioms ReturnComparison.Gaussian.Window.sum_bundle
+#print axioms ReturnComparison.Gaussian.Window.eval_bundle
+#print axioms ReturnComparison.Gaussian.Window.covers
+#print axioms ReturnComparison.Gaussian.Window.mul
+#print axioms ReturnComparison.Gaussian.Window.monoidal
+#print axioms ReturnComparison.Gaussian.Window.outside_mk
+#print axioms ReturnComparison.Gaussian.Window.outside_le
+#print axioms ReturnComparison.Gaussian.Window.outside_bijective
+#print axioms ReturnComparison.Gaussian.Window.generic_rules
+#print axioms ReturnComparison.Gaussian.Window.generic_free
+#print axioms ReturnComparison.Gaussian.Window.generic_monoidal
+#print axioms ReturnComparison.Gaussian.Window.restricts
+#print axioms ReturnComparison.Gaussian.Window.restrict_limits
+#print axioms ReturnComparison.Gaussian.Window.restrict_colimits
+#print axioms ReturnComparison.Gaussian.Window.trimmed
+#print axioms ReturnComparison.Gaussian.Window.induced_add
+#print axioms ReturnComparison.Gaussian.Window.coherent_rules
+#print axioms ReturnComparison.Gaussian.Window.missed_rank
+#print axioms ReturnComparison.Gaussian.Window.proper
+#print axioms ReturnComparison.Gaussian.Window.both_lists
+#print axioms ReturnComparison.Gaussian.Window.all_shifts
+#print axioms ReturnComparison.Gaussian.Window.same_bundles
+#print axioms ReturnComparison.Gaussian.Window.restriction
+#print axioms ReturnComparison.Gaussian.Window.product_free
+#print axioms ReturnComparison.Gaussian.Window.sum_inclusion
+#print axioms ReturnComparison.Gaussian.Window.block_generates
+#print axioms ReturnComparison.Gaussian.Window.gaussian_generator
+#print axioms ReturnComparison.Gaussian.Window.generic_not_generated
+#print axioms ReturnComparison.Gaussian.Window.coherent_not_generated

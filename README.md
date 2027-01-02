@@ -4,6 +4,12 @@
 
 A comparison of the Gaussian arithmetic curve in [constantterm/gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L28896-L28929) and the marked arithmetic tensor curve of [OpenAI, volume I](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L26342-L26365). This repository contains a relative mathematical argument and a standalone Lean 4 verification of the comparison steps under explicit hypotheses. **Full geometric equivalence remains open here.** An additional [source-level Lean development](SourceBridge.zh.md) imports the pinned Gaussian modules directly. The tensor-curve inputs are read from the paper.
 
+## How much of the category is forced by given objects?
+
+One [free block](Gaussian/FreeBlock.lean) generates the chosen Gaussian category under finite sums, tensor products, the unit and subquotients. [No countable list](Gaussian/TensorGeneration.lean) generates the whole relatively closed arithmetic system on either side of the generic fiber functor.
+
+Conversely, inside that system [paired full subcategories](Gaussian/PairedRestriction.lean) can retain any two countable lists and all their subquotients, finite sums, tensor products, subobject orders and morphisms. The restricted generic fiber functor is exact. These proper subcategories satisfy the same countable presentation test as the Gaussian category. This identifies a limit of the obstruction. It gives no equivalence of the smaller categories. See the [proof and source checks](GeneratedCategories.zh.md).
+
 ## The specified categories differ even as ordinary categories
 
 For each original Gaussian World, use the realization G in the converse of hasCode_iff. On the arithmetic side take A and C after the relative closure used in ATC I. [PlainSeparation](Gaussian/PlainSeparation.lean) rules out ordinary equivalence of the coherent categories, the generic categories and the full subcategories of bundles. For the first two comparisons it rules out contravariant equivalence too. The comparison need not preserve rank, degree, tensor, marks or an exact structure.

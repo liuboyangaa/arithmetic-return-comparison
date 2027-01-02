@@ -33,8 +33,8 @@ The audit proves the precise Lean statements, including all their explicit hypot
 | Check | Result |
 |---|---|
 | Original gln source graph | 5537 files, pinned to [9924a35](https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451) |
-| New source-specific modules | 841 proof modules plus their audit |
-| Strict compilation and dependency reports | 2456 of 2456 pass, only the three standard dependencies above |
+| New source-specific modules | 853 proof modules plus their audit |
+| Strict compilation and dependency reports | 2496 of 2496 pass, only the three standard dependencies above |
 | Kernel replay | All bridge modules passed, plus a fresh replay of Gaussian.Audit and its full import graph |
 | Separate build | Byte-checked independent build with the same pinned upstream objects. Recompiled the new modules and audit. Replayed every comparison module |
 
@@ -55,7 +55,7 @@ The standard command in the README builds all comparison modules. Our second bui
 
 ### Ordinary kernel replay coverage
 
-The independent build replayed the exact set of 842 Gaussian modules, including the audit, with the standard Lean checker. The working build directly replayed 25 new modules including its new audit. For 817 previously replayed modules we verified byte equality of source and all compiled object parts against the preceding 2374-theorem working build and checked the same object bytes in its independent tree. Both the import prefix and the locked upstream graph were checked before crediting those records. The two disjoint lists must exhaust the release. The full fresh check of this version starts with an empty kernel environment and uses no replay records from earlier versions.
+The independent build replayed the exact set of 854 Gaussian modules, including the audit, with the standard Lean checker. The working build directly replayed 13 new modules including its new audit. For 841 previously replayed modules we verified byte equality of source and all compiled object parts against the preceding 2456-theorem working build and checked the same object bytes in its independent tree. Both the import prefix and the locked upstream graph were checked before crediting those records. The two disjoint lists must exhaust the release. The full fresh check of this version starts with an empty kernel environment and uses no replay records from earlier versions.
 
 The public verifier uses ordinary replay of every module, without a replay cache. The optional `--fresh` flag adds the full fresh check.
 
@@ -101,6 +101,7 @@ e3f392b5c7f7fb22f2157e19150e3e449f0189cf70937b44420f03f392f5da04  Gaussian/AllFi
 8d8656334a9900a868b8bdf42a1f98bf02df051701c8b9a8920338a0fbe52c55  Gaussian/AllLifts.lean
 7a6278644ce0e9c855ebcfc718c0ea112964e0a6a5fa685e9d8e6d588cddb8fa  Gaussian/AllModels.lean
 8b932ed4b538088cae6b927a3ed375396c1ea48311d7bf43ff9affd7b9c9fb78  Gaussian/AllReal.lean
+c46f2213eb58eac4f420bcfa54d1742e643fbdc2257932033496def1b65235a3  Gaussian/AllSubobjects.lean
 bdac1eaea522c593cb53be6bc9f4995b307e6b4a21486d0359515d2056699ef6  Gaussian/AmbientObstruction.lean
 f3f37db95a68958c963fba24e9624fcab6d802ddc6045647a141bbf18fd28827  Gaussian/Ambiguity.lean
 f2a3af4d208bc1164443b3b521c563e016ac4e5fe59ec0607d3bad6d2e292ed0  Gaussian/Amplification.lean
@@ -119,7 +120,7 @@ d32292de5e15a5d6659c6a1c6a955eda2d3cc1c2ab8aff40caab972169dbdea5  Gaussian/Arith
 9b96090f7df8287835f0ae218eb1621e6d9b88de61f7e6f7bffe1bc0694fee24  Gaussian/AtomicTerms.lean
 5cfc7286e4d21932148fa9e191a4076e56a2b9450534b18f474537c0db1d8825  Gaussian/AtomlessCuts.lean
 322d653ecbab2110bc862daae92862210ad715253d8b67d68411a709c1f4e1c8  Gaussian/AtomSchur.lean
-8537eed9b4fb996d68728cc2ee5dd041b5e2e27ebadf8c7535f6b8d7e9542697  Gaussian/Audit.lean
+1824e25c07512226d34fb42744a46f46f6a569f8e311203d2808415cc8faa30a  Gaussian/Audit.lean
 6c435832d15716381c030f45737070d6d7890cf838989d28539283f2b91d7606  Gaussian/AutomaticOnto.lean
 7b83c3c59abafcaf75f9df83fbe56a2d679b260a00e3c755ab250ef524de6c04  Gaussian/AutomaticTables.lean
 a172683e5ac65c9cb539fbe0a4881cd26d5f63a4ba0780090ca54e12c5968465  Gaussian/Averaging.lean
@@ -228,6 +229,7 @@ f21461e272acc64b65d10db5ccc80c4c19888eb6f06267b46bab4b0ccc0286c2  Gaussian/CopyC
 9099b6e6365fa3cb4c058b90d69ff9f6112f4d0ddc7734aea4248f8763b39982  Gaussian/CornerMatrices.lean
 1acaab627ba1ea71604595ac43f82b025e4298aeafdceded2eb9d8013dc6056a  Gaussian/Correspondence.lean
 e173977ad98e3cf696754a4501f2beec70bb1e14e0c8b269642f587b479c4b82  Gaussian/CountableClasses.lean
+3764b333f29d97811c6e55d7aaa89587df755e642bf259ef29f4efae21769163  Gaussian/CountableHull.lean
 a4f95e2d648d5180b2da8b9946453b3cae5a1d18b532a39c26e13cda28fdadbf  Gaussian/CountablePresentation.lean
 650edfc7254f76f03d3b1d34ad92a8382bfe4510958881222ced391ad2ac3603  Gaussian/CountSurvivors.lean
 849e11269bb83c035d66c878263a6124c7a2a3669343d18a82531110560a227c  Gaussian/Cover.lean
@@ -335,6 +337,7 @@ b42f3db760eadaaf7d3e0eb29fb3cc09285a360e24e2b5d9bde7531cb3008636  Gaussian/Fixed
 2d6643f780e6a08038c0fe0ec70d33ea322cc7a9585bafa48b0d1fefe3903908  Gaussian/ForcedOrientation.lean
 c694d71624bf9469d863e65a8f36da8510ecaa6e87bf64a5713743d733be354f  Gaussian/ForgetsTime.lean
 15459ae8a2b8347125a3226ac79d383b12464fd2a2c9a6ca8c7b5a1b807a0cd8  Gaussian/FramePrimes.lean
+7206aba865ea57ba7e1ce14930d89152f9830f17699c43c133d60cfe90ab4408  Gaussian/FreeBlock.lean
 f01d74604baf34f59edcf9915a07e0df129a641fd6b89e0cf47afcabcb321c60  Gaussian/FrequentBound.lean
 7e4b5072880ce99df90259042772e3cdc5c94310817458d72a04dad401524776  Gaussian/FreshOperators.lean
 fb847a8aca6c019800d048b6af4661acb6d6b06799fa5883fde3c578a680ac88  Gaussian/FromModulus.lean
@@ -369,6 +372,12 @@ a7055e626102163a48f4f4384e15abe94ca7821053479ab106d42177c9ef1f85  Gaussian/Haar.
 da6d38375841468f146267dba55cc98fbfbc638ed25771cd48ba9e9e0777c675  Gaussian/HeightSeminorm.lean
 f977a6366285f001bc5ff75c38a9235ecc1510ae5ae9bc132eeb5d5e2be8ff18  Gaussian/HilbertStep.lean
 6f6dd9e9ff57633e2192c10e4a8533aaa420d757ef26601a97f55d441039c740  Gaussian/Hits.lean
+6de5ea2b0e05de7d3b0be149bb5ce23c6f0ce5eea8e21294a7bdfc4e6e0a2dfa  Gaussian/HullBundles.lean
+0d2ce7bee9a376d51e8d05dfa4fbb12410f91cf77f323bdbd36ef645dfe8de96  Gaussian/HullCuts.lean
+a26eb9f2e5e3b0a879d65b8bbce918e33f7e7d5452c549e483a4841e3f3db10a  Gaussian/HullLists.lean
+ff3917813f423a3eeed6da2a28f2bdf62be34366530a1033d582a3b81ffb22bb  Gaussian/HullRestriction.lean
+a8388c645f46d25836ce3580b2904839157ec28b31373b1808bda8047fcb47d0  Gaussian/HullTensor.lean
+370e22d8b86b0310049563a754ab873a1b4bbafb22deebf93e5ef3866a76d9b2  Gaussian/HullUniversal.lean
 eac96b11b94d4d1d5839331017db0952fb2ee0a1e5d20f20e74ea0cd2fb19beb  Gaussian/IdealCut.lean
 22aec1c8f8e98d38c59da54a94de5c4dc6a91f4870eb64487a34e619115f6ae7  Gaussian/IdealTest.lean
 22b8275fa2c1529d5f6edbcae745881a6e513ed5fb83a781c3b0e34b02e86164  Gaussian/IdeleCross.lean
@@ -576,6 +585,7 @@ bf2356d1621929bc397fdf827bf8a5b056d3f4f55ac10844a799b4d0df72782a  Gaussian/Padic
 926b0f417326c43de2726ee76856d0422a9f3ce36977710bbe7505b806c0c606  Gaussian/Pair.lean
 742eacacf2d8d72faa8adc299e8548157d05805a2d25247b8510a97f55e00686  Gaussian/PairDivisible.lean
 c8cd5d527f0af86b902687fbb5e2ba6a7aab7cb76af0eb86bb08dc427c339f9b  Gaussian/PairedLevel.lean
+939d75c4203c5ce37f2754b8cac45e4de51f06bbb25428faac1fc71e9210a97f  Gaussian/PairedRestriction.lean
 c38b0569318c4aecdc96143ea1e5487503fd003e0efd1878fee4e4ecc11e00f7  Gaussian/PairingAction.lean
 6e7b2a314eb6a654763ece06eab6547204bd8fe5ee5027d92b517c13cd18ed68  Gaussian/PairSum.lean
 22f01b7506a0274bb0cffd0976acd8ebb379567c06aaf27c8330023bc03d987d  Gaussian/PairTest.lean
@@ -618,6 +628,7 @@ d784cfde11d41ae914a7ddbe6c403a7cb99fc81f565fd4733be26e934100cee4  Gaussian/Proje
 f9d5cdd9a70bb5404a3ec23bd99315768c921fb617627dc2f87c05de904dafc4  Gaussian/ProjectWeights.lean
 3d6ce9a779e4ce939039fcc6ad23eb3a2679f7a16e3d7d2beaff36801682bf49  Gaussian/ProjectWeil.lean
 33ab7cd8b0c8ab55801e5431d97fab6725d6f81d52f59eb87f40123cb22cab20  Gaussian/ProjectWeilSupport.lean
+049aaf1bcdae38663b2e2cb11f7301223e9e6729804030255a3498f33cd8f2a4  Gaussian/ProperHull.lean
 bc75de9a953dcd2a5b41ed4b979d269d3136e13724c0cbdc2048915e3ac42940  Gaussian/PullDatum.lean
 a9657ae2b45c1932547ac24b830b1f1c6c54c323ebb7c147c7dfeebe3bed0d20  Gaussian/PulledCharacters.lean
 811bff44c3b4ec5aedaa61266a3cd16448b25737624f1d7dc3e2a727ef67d9eb  Gaussian/PullFactors.lean
@@ -780,6 +791,7 @@ bc13a85091e4cd2cddd9e9ca3012ddf23cd5c3a6b52434001f4f88d8dcf2ec60  Gaussian/Subdi
 9830a834a13924a73b6a77ec3d88807b75ba3e330cc2811dc591c4149f2211f8  Gaussian/TablePowers.lean
 d9446355ce884c364dafdc46d8287a1c20ce0142ea85ada8d705093b030dbc58  Gaussian/TableQuotients.lean
 2a14b42cd4616028972de166933d57c8ba15fa2838d1dbe00cfe3256a0039118  Gaussian/TensorCancellation.lean
+8a32c1851eb6cc078c5c493eb664fc29d37edf5da13556f47284fe2d26d0e95a  Gaussian/TensorGeneration.lean
 2688d00cd4011d168151ba41b77ec154169dd7967fc5eb03efe9a897eb7211f4  Gaussian/TensorIdealQuotients.lean
 40a58c37fae23163aa563d12b4a007249f77a815db70d484578ae327675c1c0f  Gaussian/TensorLocalization.lean
 f1170b180d18290889e6530a88638dbf87e1599f6ba56df1f4b2ce812113cdd8  Gaussian/TensorTowers.lean
@@ -921,7 +933,8 @@ caafa575b42e5b44f9602e8725c51902322e498e7d62d9b002f63d0a69c721ce  Gaussian/Witho
 a59591e03f35672fb1e36f9fb16e7c4e9dd0e1de4154e4ed15d615b94f168727  Gaussian/WreathFibre.lean
 fefc3a46b3c5d89fe223cc0fb73a3ffa34395bf22c9c211097919e97510d80a7  Gaussian/WreathRigidity.lean
 69789957e4e7c0244a735d1c199eeb88ea6d348501e82a61fb67d373d626ef22  Gaussian/Zones.lean
-790ba7c9cfd3c7191e5df4537083647e38c6be710e33ad423a86062d293963b0  GaussianSources.json
+06352ffc1135486bb2e4a27b416b447ee49de43a2bdbef9756a30d8b183a0674  GaussianSources.json
+dfaba46a0559a193bbf424bd919ab4ad03ab64491bf85acea963916755b5b1ce  GeneratedCategories.zh.md
 493499c38af78faceafd2de9cf9e561c285994856081a02444143f1bbc0c9108  GeometricPoints.zh.md
 80f035bf6caeeb6f53a7b4190863c0125a5b5fed6ada0b9090d67a5a63c22755  Global.lean
 bedf310fc5b3d5d862ad694ad50d304eb9ab8c8f03feea5478ab7b1cc1b8da43  GlobalLabels.zh.md
@@ -937,13 +950,13 @@ e9394e039de112de1472a13ce981c4f84393c613c4ae12a4acfb5af2709576fd  Measured.zh.md
 23464aa3195fa0471e6123a2c52704a7e3bcdf124b559526dfc3fb9a6e7ca87a  NativeComparison.zh.md
 97a86dd1c055d7a572fb92db40d998dd7c5abe473dd1eb9a434b6fb711f196e5  Obstructions.lean
 8d59489743827a85cdce04269515e6704610583648178d8bb59e69a78f0e3080  OneModel.zh.md
-94844e9d735b1ca53cadd21258a9781d67c48f4639448300d2c18788bc0ccc8f  PlainCategories.zh.md
+c78ab8f898d4faeda217ede83a6b00066fa18eb4e9e2baaca44f60cbcb38f1e9  PlainCategories.zh.md
 6c633f27d24a919be01cd576b0ce002cbdcac60dae7a68251462e3d0b8559783  prepare_pinned.py
 69d0cfbdf8cfd8928667f308cff608fbc4400f4ac19a008192c63cc5c000c8da  Profiles.lean
 612469d17818701d0dd344f9708692d025b7c3d2643800b456c960ad12708fa0  Ramification.zh.md
-eacceaeb848c61ae77b14f00d7f9aedc29f0c3fd8c907f46b80f89fd2a4d3575  README.md
+bbdf0558e12ac89d8a4f8c370d15436e169b2c4328ecb0205f106f9c941d1b7c  README.md
 7d2f8aab899200931274ab53639de21c0e0552c099b62e73b5242358f1c3bc14  Reduction.zh.md
-a81546e65203f305cc6ba020549901cf43a2f3b4584d81156a69e4419652cc03  ResearchLog.zh.md
+123b13e2e756cca037c2d6bcb9ddf910f679651a8434dfe432e9fe6e5f27c049  ResearchLog.zh.md
 9ff1b58a9a9ea972215494957580cff8b92b3e4ea0e72b354e2492dfde3ee942  ReverseTwists.zh.md
 00da43731f2e7ecdadfac82c2e870437efb260b609fab8390be5e7ed6a19e922  Rigidity.lean
 2e6a3b7790471d55518d9fd47b2bc3efee072f5fb86072d2447e556f21c207ed  Rigidity.zh.md

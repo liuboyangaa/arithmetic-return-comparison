@@ -846,7 +846,19 @@
     "Gaussian.LossOfIdeal",
     "Gaussian.TorsionCollapse",
     "Gaussian.QuotientComparison",
-    "Gaussian.CommonMissingRank"
+    "Gaussian.CommonMissingRank",
+    "Gaussian.CountableHull",
+    "Gaussian.HullUniversal",
+    "Gaussian.HullBundles",
+    "Gaussian.HullTensor",
+    "Gaussian.AllSubobjects",
+    "Gaussian.HullCuts",
+    "Gaussian.HullRestriction",
+    "Gaussian.ProperHull",
+    "Gaussian.HullLists",
+    "Gaussian.PairedRestriction",
+    "Gaussian.FreeBlock",
+    "Gaussian.TensorGeneration"
   ],
   "upstream": {
     "AutomorphicForms.GeneralLinear.AdelicAnalysis.Statement": {
